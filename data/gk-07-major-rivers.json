@@ -1,0 +1,678 @@
+[
+  {
+    "name": "Indus",
+    "type": "River",
+    "props": {
+      "Region": "India",
+      "Origin": "Tibetan plateau near Lake Mansarovar",
+      "Mouth": "Arabian Sea"
+    },
+    "links": []
+  },
+  {
+    "name": "Jhelum",
+    "type": "River",
+    "props": {
+      "Region": "India",
+      "Origin": "Sheshnag Lake near Berinag, Jammu and Kashmir",
+      "Mouth": "Chenab River"
+    },
+    "links": [
+      {
+        "rel": "tributary_of",
+        "to": "Chenab"
+      }
+    ]
+  },
+  {
+    "name": "Chenab",
+    "type": "River",
+    "props": {
+      "Region": "India",
+      "Origin": "Baralacha Pass in Himachal Pradesh",
+      "Mouth": "Indus River"
+    },
+    "links": [
+      {
+        "rel": "tributary_of",
+        "to": "Indus"
+      }
+    ]
+  },
+  {
+    "name": "Ravi",
+    "type": "River",
+    "props": {
+      "Region": "India",
+      "Origin": "Rohtang Pass in Himachal Pradesh",
+      "Mouth": "Chenab River"
+    },
+    "links": [
+      {
+        "rel": "tributary_of",
+        "to": "Chenab"
+      }
+    ]
+  },
+  {
+    "name": "Sutlej",
+    "type": "River",
+    "props": {
+      "Region": "India",
+      "Origin": "Lake Rakshastal near Mansarovar Lake in Tibet",
+      "Mouth": "Chenab River"
+    },
+    "links": [
+      {
+        "rel": "tributary_of",
+        "to": "Chenab"
+      }
+    ]
+  },
+  {
+    "name": "Ganga",
+    "type": "River",
+    "props": {
+      "Region": "India",
+      "Origin": "Gomukh Glacier near Gangotri",
+      "Mouth": "Bay of Bengal"
+    },
+    "links": []
+  },
+  {
+    "name": "Yamuna",
+    "type": "River",
+    "props": {
+      "Region": "India",
+      "Origin": "Yamunotri glacier of Bandarpunch",
+      "Mouth": "Ganga River in Prayag"
+    },
+    "links": [
+      {
+        "rel": "tributary_of",
+        "to": "Ganga",
+        "note": "Confluence at Prayag"
+      }
+    ]
+  },
+  {
+    "name": "Brahmaputra",
+    "type": "River",
+    "props": {
+      "Region": "India",
+      "Origin": "Chemayungdung Glacier near Lake Mansarovar, Tibet",
+      "Mouth": "Bay of Bengal"
+    },
+    "links": []
+  },
+  {
+    "name": "Chambal",
+    "type": "River",
+    "props": {
+      "Region": "India",
+      "Origin": "Janapav hill near Mhow in Madhya Pradesh",
+      "Mouth": "Yamuna river in Etawah (UP)"
+    },
+    "links": [
+      {
+        "rel": "tributary_of",
+        "to": "Yamuna",
+        "note": "Confluence at Etawah (UP)"
+      }
+    ]
+  },
+  {
+    "name": "Ramganga",
+    "type": "River",
+    "props": {
+      "Region": "India",
+      "Origin": "Dudhatoli hill of Chamoli district",
+      "Mouth": "Ganga river in Kannauj"
+    },
+    "links": [
+      {
+        "rel": "tributary_of",
+        "to": "Ganga",
+        "note": "Confluence at Kannauj"
+      }
+    ]
+  },
+  {
+    "name": "Gandak",
+    "type": "River",
+    "props": {
+      "Region": "India",
+      "Origin": "Nepal (from Shaligram and plains)",
+      "Mouth": "Ganga near Patna"
+    },
+    "links": [
+      {
+        "rel": "tributary_of",
+        "to": "Ganga",
+        "note": "Near Patna"
+      }
+    ]
+  },
+  {
+    "name": "Kosi",
+    "type": "River",
+    "props": {
+      "Region": "India",
+      "Origin": "North of Gosainatha peak",
+      "Mouth": "Ganga near Katihar (Bihar)"
+    },
+    "links": [
+      {
+        "rel": "tributary_of",
+        "to": "Ganga",
+        "note": "Near Katihar (Bihar)"
+      }
+    ]
+  },
+  {
+    "name": "Son",
+    "type": "River",
+    "props": {
+      "Region": "India",
+      "Origin": "Hill of Amarkantak (Chhattisgarh)",
+      "Mouth": "Ganga near Patna"
+    },
+    "links": [
+      {
+        "rel": "tributary_of",
+        "to": "Ganga",
+        "note": "Near Patna"
+      }
+    ]
+  },
+  {
+    "name": "Narmada",
+    "type": "River",
+    "props": {
+      "Region": "India",
+      "Origin": "Amarkantak peak of Maikal mountain (Madhya Pradesh)",
+      "Mouth": "Arabian Sea (Gulf of Khambhat)"
+    },
+    "links": []
+  },
+  {
+    "name": "Tapti (Tapi)",
+    "type": "River",
+    "props": {
+      "Region": "India",
+      "Origin": "Multai in Betul district of Madhya Pradesh",
+      "Mouth": "Gulf of Khambhat near Surat"
+    },
+    "links": []
+  },
+  {
+    "name": "Sabarmati",
+    "type": "River",
+    "props": {
+      "Region": "India",
+      "Origin": "Hills of Mewar in Rajasthan (Dhebar Lake)",
+      "Mouth": "Gulf of Khambhat"
+    },
+    "links": []
+  },
+  {
+    "name": "Mahi",
+    "type": "River",
+    "props": {
+      "Region": "India",
+      "Origin": "Vindhya Range of Madhya Pradesh",
+      "Mouth": "Gulf of Khambhat"
+    },
+    "links": []
+  },
+  {
+    "name": "Mahanadi",
+    "type": "River",
+    "props": {
+      "Region": "India",
+      "Origin": "Chhattisgarh's Nagari Singhawan range",
+      "Mouth": "Bay of Bengal"
+    },
+    "links": []
+  },
+  {
+    "name": "Godavari",
+    "type": "River",
+    "props": {
+      "Region": "India",
+      "Origin": "Trimbakeshwar in Nasik (Maharashtra)",
+      "Mouth": "Bay of Bengal"
+    },
+    "links": []
+  },
+  {
+    "name": "Krishna",
+    "type": "River",
+    "props": {
+      "Region": "India",
+      "Origin": "Mahabaleshwar in the Western Ghats",
+      "Mouth": "Bay of Bengal"
+    },
+    "links": []
+  },
+  {
+    "name": "Kaveri",
+    "type": "River",
+    "props": {
+      "Region": "India",
+      "Origin": "Bramhagiri hill in the Coorg district of Karnataka",
+      "Mouth": "Bay of Bengal"
+    },
+    "links": []
+  },
+  {
+    "name": "Kshipra",
+    "type": "River",
+    "props": {
+      "Region": "India",
+      "Origin": "Kakri Bardi hill in Indore district",
+      "Mouth": "Chambal river"
+    },
+    "links": [
+      {
+        "rel": "tributary_of",
+        "to": "Chambal"
+      }
+    ]
+  },
+  {
+    "name": "Tungabhadra",
+    "type": "River",
+    "props": {
+      "Region": "India",
+      "Origin": "Western Ghats of Karnataka",
+      "Mouth": "Krishna River"
+    },
+    "links": [
+      {
+        "rel": "tributary_of",
+        "to": "Krishna"
+      }
+    ]
+  },
+  {
+    "name": "Gomati",
+    "type": "River",
+    "props": {
+      "Region": "India",
+      "Origin": "Gomat Tall (Pellibhit UP)",
+      "Mouth": "Ganga River"
+    },
+    "links": [
+      {
+        "rel": "tributary_of",
+        "to": "Ganga"
+      }
+    ]
+  },
+  {
+    "name": "Ghaghara",
+    "type": "River",
+    "props": {
+      "Region": "India",
+      "Origin": "Mansarowar Lake",
+      "Mouth": "Ganga"
+    },
+    "links": [
+      {
+        "rel": "tributary_of",
+        "to": "Ganga"
+      }
+    ]
+  },
+  {
+    "name": "Nile",
+    "type": "River",
+    "props": {
+      "Region": "World",
+      "Origin": "Lake Victoria (Burundi)",
+      "Mouth": "Mediterranean Sea"
+    },
+    "links": []
+  },
+  {
+    "name": "Amazon",
+    "type": "River",
+    "props": {
+      "Region": "World",
+      "Origin": "Andes Mountains of Peru",
+      "Mouth": "Atlantic Ocean"
+    },
+    "links": []
+  },
+  {
+    "name": "Mississippi / Missouri",
+    "type": "River",
+    "props": {
+      "Region": "World",
+      "Origin": "Lake Itasca (USA)",
+      "Mouth": "Gulf of Mexico"
+    },
+    "links": []
+  },
+  {
+    "name": "Yangtze",
+    "type": "River",
+    "props": {
+      "Region": "World",
+      "Origin": "Tibetan Plateau",
+      "Mouth": "China Sea"
+    },
+    "links": []
+  },
+  {
+    "name": "Ob",
+    "type": "River",
+    "props": {
+      "Region": "World",
+      "Origin": "Altai Mountains (Bayan Har)",
+      "Mouth": "Gulf of Ob"
+    },
+    "links": []
+  },
+  {
+    "name": "Huang Ho",
+    "type": "River",
+    "props": {
+      "Region": "World",
+      "Origin": "Kunlun mountain",
+      "Mouth": "Gulf of Bohai"
+    },
+    "links": []
+  },
+  {
+    "name": "Yenisey",
+    "type": "River",
+    "props": {
+      "Region": "World",
+      "Origin": "Tannu-Ola Mountains",
+      "Mouth": "Arctic Ocean (Ohio River)"
+    },
+    "links": []
+  },
+  {
+    "name": "Congo (Zaire)",
+    "type": "River",
+    "props": {
+      "Region": "World",
+      "Origin": "Confluence of the Lualaba river",
+      "Mouth": "Atlantic Ocean (Gulf of Guinea)"
+    },
+    "links": []
+  },
+  {
+    "name": "Amur",
+    "type": "River",
+    "props": {
+      "Region": "World",
+      "Origin": "Shilka Russia at the confluence of the Argun",
+      "Mouth": "Tartary Strait"
+    },
+    "links": []
+  },
+  {
+    "name": "Lena",
+    "type": "River",
+    "props": {
+      "Region": "World",
+      "Origin": "Baikal Mountains (Russia)",
+      "Mouth": "Arctic Ocean"
+    },
+    "links": []
+  },
+  {
+    "name": "Mackenzie",
+    "type": "River",
+    "props": {
+      "Region": "World",
+      "Origin": "Mouth of the Finley River",
+      "Mouth": "Beaufort Sea (Arctic Ocean)"
+    },
+    "links": []
+  },
+  {
+    "name": "Niger",
+    "type": "River",
+    "props": {
+      "Region": "World",
+      "Origin": "Guinea Highlands",
+      "Mouth": "Gulf of Guinea"
+    },
+    "links": []
+  },
+  {
+    "name": "Mekong",
+    "type": "River",
+    "props": {
+      "Region": "World",
+      "Origin": "Tibetan Plateau",
+      "Mouth": "South China Sea"
+    },
+    "links": []
+  },
+  {
+    "name": "Volga",
+    "type": "River",
+    "props": {
+      "Region": "World",
+      "Origin": "Valdai Plateau (Russia)",
+      "Mouth": "Caspian Sea"
+    },
+    "links": []
+  },
+  {
+    "name": "San Francisco",
+    "type": "River",
+    "props": {
+      "Region": "World",
+      "Origin": "Minas Gittes (Brazil)",
+      "Mouth": "Atlantic Ocean"
+    },
+    "links": []
+  },
+  {
+    "name": "St. Lawrence",
+    "type": "River",
+    "props": {
+      "Region": "World",
+      "Origin": "Lake Ontario",
+      "Mouth": "Gulf of St-Lawrence"
+    },
+    "links": []
+  },
+  {
+    "name": "Danube",
+    "type": "River",
+    "props": {
+      "Region": "World",
+      "Origin": "Black Forest (Germany)",
+      "Mouth": "Black Sea"
+    },
+    "links": []
+  },
+  {
+    "name": "Euphrates",
+    "type": "River",
+    "props": {
+      "Region": "World",
+      "Origin": "Confluence of Karasu and Murat rivers",
+      "Mouth": "Shatt al-Arab (Persian Gulf)"
+    },
+    "links": []
+  },
+  {
+    "name": "Murray",
+    "type": "River",
+    "props": {
+      "Region": "World",
+      "Origin": "Australian Alps",
+      "Mouth": "Indian Ocean"
+    },
+    "links": []
+  },
+  {
+    "name": "Nelson",
+    "type": "River",
+    "props": {
+      "Region": "World",
+      "Origin": "Winnipeg",
+      "Mouth": "Hudson's Bay"
+    },
+    "links": []
+  },
+  {
+    "name": "Paraguay",
+    "type": "River",
+    "props": {
+      "Region": "World",
+      "Origin": "Mato Grosso (Brazil)",
+      "Mouth": "Parana River"
+    },
+    "links": []
+  },
+  {
+    "name": "Ural",
+    "type": "River",
+    "props": {
+      "Region": "World",
+      "Origin": "The Ural Mountains (Russia)",
+      "Mouth": "Caspian Sea"
+    },
+    "links": []
+  },
+  {
+    "name": "Amu Darya",
+    "type": "River",
+    "props": {
+      "Region": "World",
+      "Origin": "Nicholas Range (Pamir)",
+      "Mouth": "Aral Sea"
+    },
+    "links": []
+  },
+  {
+    "name": "Salween",
+    "type": "River",
+    "props": {
+      "Region": "World",
+      "Origin": "Tibet south of the Kunlun Mountains",
+      "Mouth": "Gulf of Matawan"
+    },
+    "links": []
+  },
+  {
+    "name": "Arkansas",
+    "type": "River",
+    "props": {
+      "Region": "World",
+      "Origin": "Central Colorado",
+      "Mouth": "Mississippi River"
+    },
+    "links": [
+      {
+        "rel": "tributary_of",
+        "to": "Mississippi / Missouri"
+      }
+    ]
+  },
+  {
+    "name": "Colorado",
+    "type": "River",
+    "props": {
+      "Region": "World",
+      "Origin": "La Poudre Pass",
+      "Mouth": "Gulf of California"
+    },
+    "links": []
+  },
+  {
+    "name": "Dnieper",
+    "type": "River",
+    "props": {
+      "Region": "World",
+      "Origin": "Valdai Mountains (Russia)",
+      "Mouth": "Black Sea"
+    },
+    "links": []
+  },
+  {
+    "name": "Ohio",
+    "type": "River",
+    "props": {
+      "Region": "World",
+      "Origin": "Potter County (Pennsylvania)",
+      "Mouth": "Mississippi River"
+    },
+    "links": [
+      {
+        "rel": "tributary_of",
+        "to": "Mississippi / Missouri"
+      }
+    ]
+  },
+  {
+    "name": "Irrawaddy (Myanmar)",
+    "type": "River",
+    "props": {
+      "Region": "World",
+      "Origin": "Confluence of Mali and Nmai River",
+      "Mouth": "Bay of Bengal"
+    },
+    "links": []
+  },
+  {
+    "name": "Orange",
+    "type": "River",
+    "props": {
+      "Region": "World",
+      "Origin": "Lesotho (Maloti Hills)",
+      "Mouth": "Atlantic Ocean (Alexander Bay)"
+    },
+    "links": []
+  },
+  {
+    "name": "Orinoco",
+    "type": "River",
+    "props": {
+      "Region": "World",
+      "Origin": "Sierra Parima Mountains",
+      "Mouth": "Atlantic Ocean"
+    },
+    "links": []
+  },
+  {
+    "name": "Columbia",
+    "type": "River",
+    "props": {
+      "Region": "World",
+      "Origin": "Columbia Lake (Canada)",
+      "Mouth": "Pacific Ocean"
+    },
+    "links": []
+  },
+  {
+    "name": "Don",
+    "type": "River",
+    "props": {
+      "Region": "World",
+      "Origin": "Tula (Russia)",
+      "Mouth": "Azov Sea"
+    },
+    "links": []
+  },
+  {
+    "name": "Tigris",
+    "type": "River",
+    "props": {
+      "Region": "World",
+      "Origin": "Taurus Mountains (Turkey)",
+      "Mouth": "Shatt al-Arab (Euphrates River, Qurana)"
+    },
+    "links": []
+  }
+]
