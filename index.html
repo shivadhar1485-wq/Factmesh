@@ -1,0 +1,1885 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Static GK Web Mastery Module</title>
+    <style>
+        :root {
+            --bg: #0c1214;
+            --card-bg: #162024;
+            --panel-bg: #10181b;
+            --border: #26363d;
+            --text: #e6f0f2;
+            --text-light: #8ca3ab;
+            --primary: #0d9488;
+            --primary-dark: #0f766e;
+            --accent: #f59e0b;
+            --cyan: #38bdf8;
+            --correct: #10b981;
+            --wrong: #f43f5e;
+            --warn: #fbbf24;
+            --purple: #c084fc;
+        }
+
+        * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+
+        body {
+            font-family: 'Segoe UI', system-ui, -apple-system, Roboto, sans-serif;
+            background-color: var(--bg);
+            color: var(--text);
+            margin: 0;
+            padding: 12px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            min-height: 100vh;
+            touch-action: manipulation;
+        }
+
+        .nav-tabs {
+            display: flex;
+            background: var(--panel-bg);
+            padding: 5px;
+            border-radius: 8px;
+            margin-bottom: 12px;
+            width: 100%;
+            max-width: 600px;
+            border: 1px solid var(--border);
+            gap: 4px;
+        }
+        .tab-btn {
+            flex: 1;
+            padding: 11px 6px;
+            border: none;
+            background: none;
+            font-size: 0.9rem;
+            font-weight: 600;
+            color: var(--text-light);
+            cursor: pointer;
+            border-radius: 6px;
+            transition: all 0.2s;
+        }
+        .tab-btn.active {
+            background: var(--card-bg);
+            color: var(--accent);
+            box-shadow: 0 2px 8px rgba(0,0,0,0.35);
+        }
+
+        .view-panel { display: none; width: 100%; max-width: 600px; }
+        .view-panel.active { display: block; }
+
+        .card {
+            background: var(--card-bg);
+            padding: 16px 13px;
+            border-radius: 12px;
+            box-shadow: 0 6px 20px rgba(0,0,0,0.45);
+            text-align: center;
+            border: 1px solid var(--border);
+        }
+
+        .controls-container {
+            margin-bottom: 11px;
+            display: flex;
+            flex-direction: column;
+            gap: 8px;
+        }
+
+        .direction-toggle {
+            display: flex;
+            width: 97%;
+            margin: 0 auto;
+            background: var(--panel-bg);
+            padding: 4px;
+            border-radius: 6px;
+            border: 2px solid var(--border);
+        }
+        .dir-btn {
+            flex: 1;
+            padding: 7px 6px;
+            border: none;
+            background: none;
+            color: var(--text-light);
+            font-size: 0.84rem;
+            font-weight: 600;
+            cursor: pointer;
+            border-radius: 4px;
+        }
+        .dir-btn.active { background: var(--primary); color: #fff; }
+
+        .learn-row {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 7px;
+            width: 97%;
+            margin: 0 auto;
+        }
+        .learn-row select { flex: 1; margin: 0; width: auto; }
+
+        select, input[type="text"], input[type="password"], textarea {
+            width: 97%;
+            padding: 9px 10px;
+            font-size: 0.89rem;
+            border: 2px solid var(--border);
+            border-radius: 6px;
+            outline: none;
+            background: var(--panel-bg);
+            color: var(--text);
+            margin: 0 auto;
+            font-family: inherit;
+        }
+        select { text-align: center; }
+        textarea {
+            text-align: left;
+            resize: vertical;
+            min-height: 120px;
+            line-height: 1.4;
+            font-size: 0.81rem;
+            font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+        }
+        input:focus, select:focus, textarea:focus { border-color: var(--accent); }
+
+        .drone-container {
+            display: flex;
+            align-items: center;
+            gap: 6px;
+            font-size: 0.8rem;
+            font-weight: 600;
+            color: var(--text-light);
+            background: var(--panel-bg);
+            padding: 7px 9px;
+            border-radius: 6px;
+            border: 2px solid var(--border);
+            white-space: nowrap;
+        }
+        .rate-btn {
+            background: #1a282d;
+            border: 1px solid var(--border);
+            color: var(--cyan);
+            font-size: 0.74rem;
+            font-weight: 700;
+            padding: 3px 6px;
+            border-radius: 4px;
+            cursor: pointer;
+        }
+        .switch { position: relative; display: inline-block; width: 36px; height: 20px; flex-shrink: 0; }
+        .switch input { opacity: 0; width: 0; height: 0; }
+        .slider {
+            position: absolute; cursor: pointer; top: 0; left: 0; right: 0; bottom: 0;
+            background-color: var(--bg); transition: .3s; border-radius: 20px; border: 1px solid var(--border);
+        }
+        .slider:before {
+            position: absolute; content: ""; height: 13px; width: 13px; left: 3px; bottom: 2.5px;
+            background-color: var(--text-light); transition: .3s; border-radius: 50%;
+        }
+        input:checked + .slider { background-color: var(--primary-dark); border-color: var(--primary); }
+        input:checked + .slider:before { transform: translateX(16px); background-color: var(--accent); }
+
+        .list-meta-bar {
+            width: 97%;
+            margin: 0 auto 6px auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            font-size: 0.77rem;
+            color: var(--text-light);
+        }
+
+        .gk-list-container {
+            display: flex;
+            flex-direction: column;
+            gap: 9px;
+            max-height: 58vh;
+            overflow-y: auto;
+            width: 97%;
+            margin: 0 auto;
+            padding-right: 2px;
+        }
+
+        .gk-item {
+            background: var(--panel-bg);
+            padding: 11px 12px;
+            border-radius: 8px;
+            border: 1px solid var(--border);
+            text-align: left;
+        }
+        .gk-item.speaking-highlight { background: #193238; border-color: var(--accent); }
+        .gk-item-top {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            gap: 6px;
+            margin-bottom: 6px;
+        }
+        .gk-top-right { display: flex; align-items: center; gap: 5px; flex-shrink: 0; }
+        .gk-title-group { display: flex; align-items: baseline; gap: 6px; flex-wrap: wrap; }
+        .gk-term { color: var(--accent); font-size: 1.05rem; font-weight: 700; cursor: pointer; }
+        .gk-term:hover { text-decoration: underline; }
+        .type-badge {
+            font-size: 0.65rem;
+            color: var(--cyan);
+            background: rgba(56, 189, 248, 0.1);
+            border: 1px solid rgba(56, 189, 248, 0.35);
+            padding: 1px 6px;
+            border-radius: 4px;
+            text-transform: uppercase;
+            font-weight: 700;
+        }
+        .gk-ch-tag {
+            font-size: 0.65rem;
+            text-transform: uppercase;
+            padding: 2px 6px;
+            border-radius: 4px;
+            background: #1c2b30;
+            color: var(--text-light);
+            font-weight: 700;
+            white-space: nowrap;
+        }
+        .edit-chip-btn {
+            background: rgba(245, 158, 11, 0.12);
+            border: 1px solid rgba(245, 158, 11, 0.4);
+            color: var(--accent);
+            font-size: 0.69rem;
+            font-weight: 700;
+            padding: 2px 7px;
+            border-radius: 4px;
+            cursor: pointer;
+        }
+
+        .props-grid {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 6px;
+            margin: 5px 0 7px 0;
+        }
+        .prop-chip {
+            font-size: 0.78rem;
+            background: #152126;
+            border: 1px solid var(--border);
+            padding: 3px 8px;
+            border-radius: 5px;
+            color: var(--text);
+        }
+        .prop-chip strong { color: var(--text-light); font-weight: 600; margin-right: 4px; }
+
+        .rel-group {
+            margin-top: 7px;
+            padding-top: 6px;
+            border-top: 1px dashed var(--border);
+        }
+        .rel-label {
+            font-size: 0.71rem;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            color: var(--text-light);
+            font-weight: 700;
+            margin-bottom: 4px;
+        }
+        .pill-row { display: flex; flex-wrap: wrap; gap: 5px; }
+        .node-pill {
+            font-size: 0.78rem;
+            background: rgba(13, 148, 136, 0.14);
+            border: 1px solid rgba(13, 148, 136, 0.45);
+            color: #5eead4;
+            padding: 3px 8px;
+            border-radius: 5px;
+            cursor: pointer;
+            transition: background 0.15s;
+            text-align: left;
+        }
+        .node-pill:hover { background: rgba(13, 148, 136, 0.28); }
+        .node-pill.rev {
+            background: rgba(192, 132, 252, 0.12);
+            border-color: rgba(192, 132, 252, 0.4);
+            color: #e9d5ff;
+        }
+        .pill-note { color: var(--text-light); font-size: 0.72rem; margin-left: 3px; }
+
+        .gk-hook {
+            margin-top: 7px;
+            font-size: 0.78rem;
+            color: var(--warn);
+            background: rgba(251, 191, 36, 0.08);
+            border-left: 2px solid var(--warn);
+            padding: 4px 8px;
+            border-radius: 0 4px 4px 0;
+        }
+
+        /* INLINE EDITOR */
+        .editor-box {
+            background: #0d1518;
+            border: 1px solid var(--accent);
+            border-radius: 7px;
+            padding: 10px;
+            margin-top: 6px;
+            display: flex;
+            flex-direction: column;
+            gap: 8px;
+        }
+        .editor-section-head {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            font-size: 0.72rem;
+            text-transform: uppercase;
+            color: var(--cyan);
+            font-weight: 700;
+            letter-spacing: 0.4px;
+            margin-top: 2px;
+        }
+        .editor-row {
+            display: flex;
+            gap: 5px;
+            align-items: center;
+        }
+        .editor-row input, .editor-row select {
+            width: 100%;
+            margin: 0;
+            padding: 6px 7px;
+            font-size: 0.8rem;
+            border-width: 1px;
+        }
+        .tiny-btn {
+            background: #1a282d;
+            border: 1px solid var(--border);
+            color: var(--cyan);
+            font-size: 0.7rem;
+            font-weight: 700;
+            padding: 3px 7px;
+            border-radius: 4px;
+            cursor: pointer;
+            white-space: nowrap;
+        }
+        .tiny-del-btn {
+            background: rgba(244, 63, 94, 0.14);
+            border: 1px solid rgba(244, 63, 94, 0.4);
+            color: var(--wrong);
+            width: 24px;
+            height: 24px;
+            border-radius: 4px;
+            font-weight: 700;
+            cursor: pointer;
+            flex-shrink: 0;
+        }
+        .editor-actions {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 6px;
+            margin-top: 4px;
+        }
+        .editor-actions button {
+            flex: 1;
+            min-width: 85px;
+            padding: 8px 6px;
+            border-radius: 5px;
+            font-size: 0.78rem;
+            font-weight: 700;
+            cursor: pointer;
+            border: 1px solid var(--border);
+            background: var(--panel-bg);
+            color: var(--text);
+        }
+        .editor-actions .save-local-btn { background: #1e2f36; border-color: var(--cyan); color: var(--cyan); }
+        .editor-actions .save-gh-btn { background: var(--primary); border-color: var(--primary); color: #fff; }
+        .editor-actions .del-node-btn { background: rgba(244, 63, 94, 0.14); border-color: rgba(244, 63, 94, 0.45); color: var(--wrong); }
+        .editor-status { font-size: 0.75rem; color: var(--warn); min-height: 14px; }
+
+        .hub-breadcrumb {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            width: 97%;
+            margin: 0 auto 7px auto;
+            font-size: 0.78rem;
+            color: var(--cyan);
+        }
+        .back-pill {
+            background: var(--panel-bg);
+            border: 1px solid var(--border);
+            color: var(--cyan);
+            padding: 4px 9px;
+            border-radius: 5px;
+            font-size: 0.76rem;
+            font-weight: 700;
+            cursor: pointer;
+        }
+
+        /* TEST VIEW */
+        .prompt-header { display: flex; align-items: center; justify-content: center; gap: 8px; min-height: 22px; }
+        #type-indicator { font-size: 0.75rem; color: var(--accent); text-transform: uppercase; letter-spacing: 1px; font-weight: 700; }
+        .audio-replay-btn {
+            background: var(--panel-bg); border: 1px solid var(--border); color: var(--cyan);
+            border-radius: 5px; padding: 3px 8px; font-size: 0.74rem; font-weight: 600; cursor: pointer;
+        }
+        #question {
+            font-size: 1.24rem; margin: 10px auto 6px auto; font-weight: 700; color: var(--text);
+            line-height: 1.35; width: 97%; min-height: 44px; display: flex; align-items: center; justify-content: center;
+        }
+        #sub-hint { font-size: 0.8rem; color: var(--text-light); min-height: 18px; margin-bottom: 10px; }
+
+        .mcq-grid { width: 97%; margin: 0 auto; display: flex; flex-direction: column; gap: 7px; }
+        .mcq-btn {
+            width: 100%; text-align: left; background: var(--panel-bg); border: 1.5px solid var(--border);
+            color: var(--text); padding: 11px 12px; border-radius: 7px; font-size: 0.91rem; line-height: 1.35; cursor: pointer;
+        }
+        .mcq-btn.selected { border-color: var(--accent); background: #1f2e33; color: var(--accent); font-weight: 600; }
+        .mcq-btn.reveal-correct { border-color: var(--correct); background: rgba(16, 185, 129, 0.16); color: var(--correct); }
+        .mcq-btn.reveal-wrong { border-color: var(--wrong); background: rgba(244, 63, 94, 0.16); color: var(--wrong); }
+
+        button.action-btn {
+            margin-top: 10px; padding: 12px 14px; font-size: 0.96rem; background-color: var(--primary);
+            color: white; border: none; border-radius: 6px; cursor: pointer; width: 97%; font-weight: 700;
+            box-shadow: 0 4px 10px rgba(13, 148, 136, 0.28);
+        }
+        button.action-btn.secondary {
+            background-color: var(--panel-bg); border: 1.5px solid var(--border); color: var(--text); box-shadow: none;
+        }
+
+        #feedback { margin-top: 11px; font-size: 0.9rem; font-weight: 600; min-height: 22px; line-height: 1.4; }
+        .correct { color: var(--correct); }
+        .slow { color: var(--warn); }
+        .wrong { color: var(--wrong); }
+
+        #stats {
+            margin-top: 13px; font-size: 0.77rem; color: var(--text-light); display: flex;
+            justify-content: space-between; align-items: center; border-top: 1px solid var(--border);
+            padding-top: 10px; width: 97%; margin-left: auto; margin-right: auto;
+        }
+        .reset-btn {
+            background: none; border: 1px solid var(--border); color: var(--text-light);
+            font-size: 0.73rem; padding: 4px 8px; border-radius: 4px; cursor: pointer;
+        }
+
+        .bank-section { text-align: left; width: 97%; margin: 0 auto 12px auto; }
+        .bank-label { display: block; font-size: 0.8rem; font-weight: 700; color: var(--accent); margin-bottom: 5px; text-transform: uppercase; letter-spacing: 0.6px; }
+        .bank-sub { font-size: 0.77rem; color: var(--text-light); margin-bottom: 7px; line-height: 1.35; }
+        .btn-row { display: flex; gap: 7px; width: 100%; margin-top: 8px; }
+        .btn-row .action-btn { margin-top: 0; flex: 1; font-size: 0.86rem; padding: 10px 6px; }
+        .preview-box {
+            background: var(--panel-bg); border: 1px solid var(--border); border-radius: 6px;
+            padding: 8px; margin-top: 8px; font-size: 0.78rem; max-height: 160px; overflow-y: auto;
+        }
+        .preview-row { padding: 4px 0; border-bottom: 1px solid var(--border); }
+        .preview-row:last-child { border-bottom: none; }
+        #sync-status { margin-top: 8px; font-size: 0.82rem; color: var(--cyan); font-weight: 600; min-height: 18px; line-height: 1.35; }
+
+        .hidden { display: none !important; }
+    </style>
+</head>
+<body>
+
+<div class="nav-tabs">
+    <button class="tab-btn active" onclick="switchView('learn')">Explore</button>
+    <button class="tab-btn" onclick="switchView('test')">Test Web</button>
+    <button class="tab-btn" onclick="switchView('bank')">GitHub Sync</button>
+</div>
+
+<!-- ================= EXPLORE VIEW (CHAPTER-WISE + RELATION-WISE + INLINE EDIT) ================= -->
+<div id="learn-view" class="view-panel active">
+    <div class="card">
+        <div class="controls-container">
+            <div class="direction-toggle">
+                <button class="dir-btn active" id="nav-mode-chapter" onclick="setBrowseMode('chapter')">By Chapter</button>
+                <button class="dir-btn" id="nav-mode-web" onclick="setBrowseMode('web')">By Web / Hub</button>
+            </div>
+
+            <div id="chapter-controls" class="learn-row" style="flex-direction: column;">
+                <select id="learn-chapter-select" style="width: 100%;" onchange="editingNodeKey=null; renderExplore()"></select>
+            </div>
+
+            <div id="web-controls" class="learn-row hidden">
+                <select id="web-type-select" onchange="onWebTypeChange()"></select>
+                <select id="web-hub-select" onchange="selectHubFromDropdown()"></select>
+            </div>
+
+            <div class="learn-row">
+                <input type="text" id="learn-search" placeholder="Search entity, state, river, note..." oninput="renderExplore()" style="flex: 1.4; width: auto; margin: 0;">
+                <div class="drone-container">
+                    <span>Drone</span>
+                    <button type="button" class="rate-btn" id="drone-rate-btn" onclick="cycleDroneRate()">1.0x</button>
+                    <label class="switch">
+                        <input type="checkbox" id="drone-audio-toggle" onchange="toggleDroneAudio()">
+                        <span class="slider"></span>
+                    </label>
+                </div>
+            </div>
+        </div>
+
+        <div id="hub-breadcrumb" class="hub-breadcrumb hidden">
+            <span id="hub-crumb-text">Viewing Hub</span>
+            <button type="button" class="back-pill" onclick="goBackHub()">◀ Back</button>
+        </div>
+
+        <div class="list-meta-bar">
+            <span id="visible-count-label">0 nodes</span>
+            <span id="graph-stats-badge">0 hubs · 0 links</span>
+        </div>
+
+        <div class="gk-list-container" id="learn-list"></div>
+    </div>
+</div>
+
+<!-- ================= TEST VIEW ================= -->
+<div id="test-view" class="view-panel">
+    <div class="card">
+        <div class="controls-container">
+            <div class="learn-row">
+                <select id="test-scope-select" onchange="handleTestScopeChange()">
+                    <option value="all">Full Web Random (All Loaded Facts)</option>
+                    <option value="chapter">Single Chapter Only</option>
+                    <option value="hub">Single Hub Only (e.g., Odisha / Mahanadi)</option>
+                </select>
+            </div>
+            <div id="test-chapter-wrap" class="learn-row hidden">
+                <select id="test-chapter-select" onchange="nextQuestion()"></select>
+            </div>
+            <div id="test-hub-wrap" class="learn-row hidden">
+                <select id="test-hub-select" onchange="nextQuestion()"></select>
+            </div>
+            <div class="direction-toggle">
+                <button class="dir-btn active" data-qtype="mixed" onclick="setQuizKind('mixed')">Mixed</button>
+                <button class="dir-btn" data-qtype="prop" onclick="setQuizKind('prop')">Properties</button>
+                <button class="dir-btn" data-qtype="link" onclick="setQuizKind('link')">Links</button>
+                <button class="dir-btn" data-qtype="odd" onclick="setQuizKind('odd')">Odd-One-Out</button>
+            </div>
+        </div>
+
+        <hr style="border: 0; border-top: 1px solid var(--border); margin-bottom: 10px;">
+
+        <div class="prompt-header">
+            <span id="type-indicator">Loading...</span>
+            <button type="button" class="audio-replay-btn" onclick="speakPrompt()">🔊 Speak</button>
+        </div>
+        <div id="question">?</div>
+        <div id="sub-hint"></div>
+
+        <div id="mcq-input-area" class="mcq-grid"></div>
+
+        <button id="submit-btn" class="action-btn" onclick="checkAnswer()">Submit</button>
+        <div id="feedback"></div>
+
+        <div id="stats">
+            <span>Pool: <span id="pool-size">0</span> questions</span>
+            <span>Weak: <span id="weak-count">0</span></span>
+            <button type="button" class="reset-btn" onclick="resetWeights()">Reset Weights</button>
+        </div>
+    </div>
+</div>
+
+<!-- ================= GITHUB SYNC & DYNAMIC CHAPTERS ================= -->
+<div id="bank-view" class="view-panel">
+    <div class="card">
+        <div class="bank-section">
+            <label class="bank-label">1. Target Chapter (or Add a New Topic)</label>
+            <select id="import-chapter-select" style="width: 100%; margin-bottom: 8px;" onchange="clearPreview()"></select>
+            <div class="bank-sub">Need a topic not in the list? Add it here and it saves to <code>data/manifest.json</code>.</div>
+            <div class="learn-row" style="width: 100%; margin-bottom: 4px;">
+                <input type="text" id="new-ch-code" placeholder="GK-51" style="max-width: 88px; margin: 0;">
+                <input type="text" id="new-ch-title" placeholder="Topic name (e.g., Assam History)" style="margin: 0;">
+            </div>
+            <div class="btn-row">
+                <button type="button" class="action-btn secondary" onclick="addCustomChapter()">+ Add Chapter</button>
+                <button type="button" class="action-btn secondary" onclick="pushManifestToGitHub()">Push Manifest</button>
+            </div>
+        </div>
+
+        <hr style="border: 0; border-top: 1px solid var(--border); margin: 12px 0;">
+
+        <div class="bank-section">
+            <label class="bank-label">2. Paste Extracted Node JSON (One Page at a Time)</label>
+            <div class="bank-sub">Paste the JSON array extracted from your book photo. Reverse links are auto-built by the site.</div>
+            <textarea id="json-paste-box" placeholder='[{"name":"Hirakud Dam","type":"Dam","props":{"Length":"25.79 km","Built":"1957"},"links":[{"rel":"river","to":"Mahanadi"},{"rel":"state","to":"Odisha"}],"hook":"Longest earthen dam in India"}]'></textarea>
+            <div class="btn-row">
+                <button type="button" class="action-btn secondary" onclick="previewPastedJson()">1. Validate &amp; Preview</button>
+                <button type="button" class="action-btn" onclick="commitChapterToGitHub()">2. Append &amp; Commit</button>
+            </div>
+            <div id="preview-box" class="preview-box hidden"></div>
+            <div id="sync-status"></div>
+        </div>
+
+        <hr style="border: 0; border-top: 1px solid var(--border); margin: 12px 0;">
+
+        <div class="bank-section">
+            <label class="bank-label">3. GitHub Repository Credentials (Local Only)</label>
+            <div class="bank-sub">Fine-grained PAT scoped strictly to this repo with <code>Contents: Read &amp; write</code>.</div>
+            <div class="learn-row" style="width: 100%; margin-bottom: 6px;">
+                <input type="text" id="gh-repo-input" placeholder="username/repo-name" style="margin: 0;">
+                <input type="text" id="gh-branch-input" placeholder="main" value="main" style="max-width: 90px; margin: 0;">
+            </div>
+            <div class="learn-row" style="width: 100%;">
+                <input type="password" id="gh-token-input" placeholder="github_pat_..." style="margin: 0;">
+                <button type="button" class="action-btn secondary" style="width: auto; margin: 0; padding: 9px 14px;" onclick="saveGitHubCreds()">Save</button>
+            </div>
+        </div>
+
+        <div id="stats" style="margin-top: 10px;">
+            <span>Chapters Loaded: <span id="loaded-ch-count">0</span></span>
+            <button type="button" class="reset-btn" onclick="downloadCurrentChapterJson()">Download Chapter JSON</button>
+        </div>
+    </div>
+</div>
+
+<script>
+    const DEFAULT_MANIFEST = [
+        { code: "GK-01", title: "GK-01: Memories (pp. 1–4)", file: "data/gk-01-memories.json" },
+        { code: "GK-02", title: "GK-02: Important Days & Weeks (pp. 5–13)", file: "data/gk-02-important-days-weeks.json" },
+        { code: "GK-03", title: "GK-03: Festivals & Fairs (pp. 14–15)", file: "data/gk-03-festivals-fairs.json" },
+        { code: "GK-04", title: "GK-04: Dances, Musical Instruments & Musicians (pp. 16–21)", file: "data/gk-04-dances-music-musicians.json" },
+        { code: "GK-05", title: "GK-05: Indian Tourist Attractions and their Location (pp. 22–24)", file: "data/gk-05-tourist-attractions.json" },
+        { code: "GK-06", title: "GK-06: Famous Temples of India (pp. 25–27)", file: "data/gk-06-famous-temples.json" },
+        { code: "GK-07", title: "GK-07: Major Rivers of India & the World (pp. 28–30)", file: "data/gk-07-major-rivers.json" },
+        { code: "GK-08", title: "GK-08: Transportation System (pp. 31–34)", file: "data/gk-08-transportation-system.json" },
+        { code: "GK-09", title: "GK-09: Major Ports & Railway Tunnels of India (pp. 35–36)", file: "data/gk-09-ports-railway-tunnels.json" },
+        { code: "GK-10", title: "GK-10: Important Research Institutes of India (pp. 37–38)", file: "data/gk-10-research-institutes.json" },
+        { code: "GK-11", title: "GK-11: Major Tribes: India and World (pp. 39–40)", file: "data/gk-11-major-tribes.json" },
+        { code: "GK-12", title: "GK-12: Lakes and Waterfalls: India and World (pp. 41–43)", file: "data/gk-12-lakes-waterfalls.json" },
+        { code: "GK-13", title: "GK-13: Important Dams and Projects (p. 44)", file: "data/gk-13-dams-projects.json" },
+        { code: "GK-14", title: "GK-14: National Parks, Bird Sanctuaries, Tiger Reserves (pp. 45–53)", file: "data/gk-14-national-parks-reserves.json" },
+        { code: "GK-15", title: "GK-15: Ramsar Sites of India (pp. 54–56)", file: "data/gk-15-ramsar-sites.json" },
+        { code: "GK-16", title: "GK-16: UNESCO World Heritage Sites in India (pp. 57–58)", file: "data/gk-16-unesco-heritage.json" },
+        { code: "GK-17", title: "GK-17: Nuclear and Thermal Power Plants (pp. 59–60)", file: "data/gk-17-nuclear-thermal-plants.json" },
+        { code: "GK-18", title: "GK-18: Inventions and Inventors (pp. 61–62)", file: "data/gk-18-inventions-inventors.json" },
+        { code: "GK-19", title: "GK-19: Mountains, Plateaus, Passes and Grasslands (pp. 63–67)", file: "data/gk-19-mountains-passes-grasslands.json" },
+        { code: "GK-20", title: "GK-20: Cities on the Banks of Rivers (pp. 68–70)", file: "data/gk-20-cities-on-rivers.json" },
+        { code: "GK-21", title: "GK-21: States, Capitals, Chief Ministers and Governors (pp. 71–73)", file: "data/gk-21-states-capitals-cm-gov.json" },
+        { code: "GK-22", title: "GK-22: Ocean Current (p. 74)", file: "data/gk-22-ocean-current.json" },
+        { code: "GK-23", title: "GK-23: Local Winds, Cyclones & Canals (p. 75)", file: "data/gk-23-local-winds-cyclones-canals.json" },
+        { code: "GK-24", title: "GK-24: Nicknames of the Famous Places (p. 76)", file: "data/gk-24-nicknames-famous-places.json" },
+        { code: "GK-25", title: "GK-25: Major Straits of the World (p. 77)", file: "data/gk-25-major-straits.json" },
+        { code: "GK-26", title: "GK-26: Countries, Capital and Currency (pp. 78–84)", file: "data/gk-26-countries-capital-currency.json" },
+        { code: "GK-27", title: "GK-27: Atmosphere (pp. 85–86)", file: "data/gk-27-atmosphere.json" },
+        { code: "GK-28", title: "GK-28: Important Historical Facts (pp. 87–108)", file: "data/gk-28-historical-facts.json" },
+        { code: "GK-29", title: "GK-29: Sources of Indian Constitution (pp. 109–110)", file: "data/gk-29-sources-constitution.json" },
+        { code: "GK-30", title: "GK-30: Schedules (p. 111)", file: "data/gk-30-schedules.json" },
+        { code: "GK-31", title: "GK-31: Important Articles (pp. 112–117)", file: "data/gk-31-important-articles.json" },
+        { code: "GK-32", title: "GK-32: Panchayati Raj (p. 118)", file: "data/gk-32-panchayati-raj.json" },
+        { code: "GK-33", title: "GK-33: Committees & their Functions (pp. 119–120)", file: "data/gk-33-committees-functions.json" },
+        { code: "GK-34", title: "GK-34: Important Constitutional Amendments (pp. 121–123)", file: "data/gk-34-constitutional-amendments.json" },
+        { code: "GK-35", title: "GK-35: National Symbols (pp. 124–125)", file: "data/gk-35-national-symbols.json" },
+        { code: "GK-36", title: "GK-36: Awards & Honours (pp. 126–137)", file: "data/gk-36-awards-honours.json" },
+        { code: "GK-37", title: "GK-37: Science (pp. 138–148)", file: "data/gk-37-science.json" },
+        { code: "GK-38", title: "GK-38: Important Agriculture Revolutions (pp. 149–150)", file: "data/gk-38-agriculture-revolutions.json" },
+        { code: "GK-39", title: "GK-39: Books and Authors (pp. 151–155)", file: "data/gk-39-books-authors.json" },
+        { code: "GK-40", title: "GK-40: Maharatna & Navratna Companies (pp. 156–157)", file: "data/gk-40-maharatna-navratna.json" },
+        { code: "GK-41", title: "GK-41: Intelligence Agencies (p. 158)", file: "data/gk-41-intelligence-agencies.json" },
+        { code: "GK-42", title: "GK-42: International Organisations & their Headquarters (pp. 159–165)", file: "data/gk-42-intl-organisations-hq.json" },
+        { code: "GK-43", title: "GK-43: Largest, Longest & Highest: India & World (pp. 166–169)", file: "data/gk-43-largest-longest-highest.json" },
+        { code: "GK-44", title: "GK-44: First Women & Men: India (pp. 170–174)", file: "data/gk-44-first-women-men-india.json" },
+        { code: "GK-45", title: "GK-45: First In The World (pp. 175–176)", file: "data/gk-45-first-in-world.json" },
+        { code: "GK-46", title: "GK-46: Game (pp. 177–189)", file: "data/gk-46-game.json" },
+        { code: "GK-47", title: "GK-47: Census (pp. 190–193)", file: "data/gk-47-census.json" },
+        { code: "GK-48", title: "GK-48: Important Schemes of Central Government (pp. 194–196)", file: "data/gk-48-central-schemes.json" },
+        { code: "GK-49", title: "GK-49: GI Tag (pp. 197–200)", file: "data/gk-49-gi-tag.json" },
+        { code: "GK-50", title: "GK-50: War Exercises (pp. 201–205)", file: "data/gk-50-war-exercises.json" }
+    ];
+
+    const STORAGE_MANIFEST_KEY = 'gk_web_manifest_v2';
+    const STORAGE_CACHE_KEY = 'gk_web_cache_v2';
+    const STORAGE_WEIGHTS_KEY = 'gk_web_weights_v1';
+    const STORAGE_GH_CREDS_KEY = 'gk_web_gh_creds_v1';
+    const MANIFEST_FILE = 'data/manifest.json';
+
+    const SEED_BY_CHAPTER = {
+        "GK-04": [
+            {
+                name: "Sattriya", type: "Dance",
+                props: { Classification: "Classical", Recognised: "2000", Founder: "Srimanta Sankardev" },
+                links: [{ rel: "state", to: "Assam" }]
+            },
+            {
+                name: "Odissi", type: "Dance",
+                props: { Classification: "Classical", Origin: "Natya Shastra / Odra" },
+                links: [{ rel: "state", to: "Odisha" }, { rel: "exponent", to: "Kelucharan Mohapatra" }]
+            }
+        ],
+        "GK-07": [
+            {
+                name: "Mahanadi", type: "River",
+                props: { Length: "851 km", Origin: "Sihawa Mountain, Chhattisgarh", Mouth: "Bay of Bengal" },
+                links: [
+                    { rel: "flows_through", to: "Chhattisgarh" },
+                    { rel: "flows_through", to: "Odisha" },
+                    { rel: "tributary", to: "Seonath", note: "Left, 383 km" },
+                    { rel: "tributary", to: "Tel", note: "Right, 296 km" },
+                    { rel: "dam", to: "Hirakud Dam", note: "Sambalpur" }
+                ],
+                hook: "Sihawa -> Seonath & Tel -> Hirakud in Odisha"
+            },
+            {
+                name: "Brahmaputra", type: "River",
+                props: { Length: "2900 km (916 km in India)", Origin: "Angsi Glacier, Tibet", Mouth: "Bay of Bengal" },
+                links: [
+                    { rel: "flows_through", to: "Arunachal Pradesh" },
+                    { rel: "flows_through", to: "Assam" },
+                    { rel: "tributary", to: "Subansiri", note: "Right bank, largest tributary" },
+                    { rel: "tributary", to: "Lohit", note: "Left bank" },
+                    { rel: "temple", to: "Kamakhya Temple", note: "Nilachal Hill, Guwahati" }
+                ]
+            }
+        ],
+        "GK-13": [
+            {
+                name: "Hirakud Dam", type: "Dam",
+                props: { Length: "25.79 km", Year: "1957", Note: "Longest earthen dam in India" },
+                links: [{ rel: "river", to: "Mahanadi" }, { rel: "state", to: "Odisha" }]
+            }
+        ],
+        "GK-14": [
+            {
+                name: "Kaziranga National Park", type: "Sanctuary",
+                props: { Status: "UNESCO (1985)", Famous_For: "One-horned rhinoceros" },
+                links: [{ rel: "state", to: "Assam" }, { rel: "river", to: "Brahmaputra" }]
+            },
+            {
+                name: "Simlipal National Park", type: "Sanctuary",
+                props: { Status: "Biosphere & Tiger Reserve" },
+                links: [{ rel: "state", to: "Odisha" }]
+            }
+        ],
+        "GK-17": [
+            {
+                name: "Digboi Refinery", type: "Refinery",
+                props: { Founded: "1901", Operator: "IOCL", Note: "Oldest operating refinery in Asia" },
+                links: [{ rel: "state", to: "Assam" }]
+            },
+            {
+                name: "Paradip Refinery", type: "Refinery",
+                props: { Operator: "IOCL", Capacity: "15 MMTPA" },
+                links: [{ rel: "state", to: "Odisha" }]
+            }
+        ]
+    };
+
+    const REVERSE_REL_MAP = {
+        state: "connected_items",
+        river: "on_this_river",
+        flows_through: "river",
+        tributary: "tributary_of",
+        dam: "dam_on",
+        refinery: "refinery_in",
+        sanctuary: "sanctuary_in",
+        dance: "dance_of",
+        exponent: "associated_with",
+        temple: "located_at",
+        sangam: "sangam_with"
+    };
+
+    let chapterManifest = [];
+    let chapterDataMap = {};
+    let graphNodes = {};
+    let questionBank = [];
+    let weightsMap = {};
+    let browseMode = 'chapter';
+    let activeHubKey = null;
+    let hubHistory = [];
+    let editingNodeKey = null;
+    let validatedPreview = null;
+    let quizKind = 'mixed';
+    let currentQ = null;
+    let selectedMcqIdx = -1;
+    let isShowingFeedback = false;
+    let questionStartTime = 0;
+
+    function normKey(s) { return String(s || '').toLowerCase().trim().replace(/\s+/g, ' '); }
+    function niceRel(r) { return String(r || 'related').replace(/_/g, ' ').replace(/\b\w/g, c => c.toUpperCase()); }
+    function slugify(s) { return String(s || '').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, ''); }
+    function escAttr(s) { return String(s || '').replace(/&/g, '&amp;').replace(/"/g, '&quot;').replace(/</g, '&lt;').replace(/>/g, '&gt;'); }
+
+    function loadLocalState() {
+        try {
+            const savedManifest = localStorage.getItem(STORAGE_MANIFEST_KEY);
+            chapterManifest = savedManifest ? JSON.parse(savedManifest) : JSON.parse(JSON.stringify(DEFAULT_MANIFEST));
+            if (!Array.isArray(chapterManifest) || !chapterManifest.length) {
+                chapterManifest = JSON.parse(JSON.stringify(DEFAULT_MANIFEST));
+            }
+        } catch (e) {
+            chapterManifest = JSON.parse(JSON.stringify(DEFAULT_MANIFEST));
+        }
+
+        try {
+            const cached = localStorage.getItem(STORAGE_CACHE_KEY);
+            chapterDataMap = cached ? JSON.parse(cached) : JSON.parse(JSON.stringify(SEED_BY_CHAPTER));
+        } catch (e) {
+            chapterDataMap = JSON.parse(JSON.stringify(SEED_BY_CHAPTER));
+        }
+        try {
+            weightsMap = JSON.parse(localStorage.getItem(STORAGE_WEIGHTS_KEY) || '{}');
+            const creds = JSON.parse(localStorage.getItem(STORAGE_GH_CREDS_KEY) || '{}');
+            if (creds.repo) document.getElementById('gh-repo-input').value = creds.repo;
+            if (creds.branch) document.getElementById('gh-branch-input').value = creds.branch;
+            if (creds.token) document.getElementById('gh-token-input').value = creds.token;
+        } catch (e) {}
+
+        initSelectors();
+        rebuildGraphAndQuestions();
+    }
+
+    function saveManifestLocal() { try { localStorage.setItem(STORAGE_MANIFEST_KEY, JSON.stringify(chapterManifest)); } catch (e) {} }
+    function saveCache() { try { localStorage.setItem(STORAGE_CACHE_KEY, JSON.stringify(chapterDataMap)); } catch (e) {} }
+    function saveWeights() { try { localStorage.setItem(STORAGE_WEIGHTS_KEY, JSON.stringify(weightsMap)); } catch (e) {} }
+
+    function ensureNode(name, fallbackType = "Entity") {
+        const k = normKey(name);
+        if (!graphNodes[k]) {
+            graphNodes[k] = {
+                key: k,
+                name: name.trim(),
+                type: fallbackType,
+                chapters: new Set(),
+                props: {},
+                outLinks: [],
+                inLinks: [],
+                hooks: []
+            };
+        } else if (graphNodes[k].type === "Entity" && fallbackType !== "Entity") {
+            graphNodes[k].type = fallbackType;
+        }
+        return graphNodes[k];
+    }
+
+    function guessTypeFromRel(rel) {
+        const r = String(rel || '').toLowerCase();
+        if (r === 'state' || r === 'flows_through') return 'State';
+        if (r === 'river') return 'River';
+        if (r === 'dam') return 'Dam';
+        if (r === 'refinery') return 'Refinery';
+        if (r === 'sanctuary') return 'Sanctuary';
+        if (r === 'dance') return 'Dance';
+        if (r === 'exponent') return 'Exponent';
+        if (r === 'temple') return 'Temple';
+        if (r === 'tributary') return 'Tributary';
+        if (r === 'sangam') return 'Sangam';
+        return 'Entity';
+    }
+
+    function rebuildGraphAndQuestions() {
+        graphNodes = {};
+        let totalEdges = 0;
+        let loadedChapters = 0;
+
+        chapterManifest.forEach(meta => {
+            const list = chapterDataMap[meta.code];
+            if (!Array.isArray(list) || list.length === 0) return;
+            loadedChapters++;
+
+            list.forEach(raw => {
+                if (!raw || !raw.name) return;
+                const node = ensureNode(raw.name, raw.type || "Entity");
+                node.chapters.add(meta.code);
+
+                if (raw.props && typeof raw.props === 'object') {
+                    Object.entries(raw.props).forEach(([pk, pv]) => {
+                        if (pv !== null && pv !== undefined && String(pv).trim() !== '') {
+                            node.props[pk] = String(pv).trim();
+                        }
+                    });
+                }
+
+                if (raw.hook && !node.hooks.includes(raw.hook)) {
+                    node.hooks.push(raw.hook);
+                }
+
+                if (Array.isArray(raw.links)) {
+                    raw.links.forEach(lk => {
+                        if (!lk || !lk.to) return;
+                        const rel = String(lk.rel || 'related').trim().toLowerCase();
+                        const target = ensureNode(lk.to, guessTypeFromRel(rel));
+                        target.chapters.add(meta.code);
+                        const note = lk.note ? String(lk.note).trim() : '';
+
+                        if (!node.outLinks.some(e => e.rel === rel && e.toKey === target.key)) {
+                            node.outLinks.push({ rel, toKey: target.key, toName: target.name, note, ch: meta.code });
+                            totalEdges++;
+                        }
+                        if (!target.inLinks.some(e => e.fromKey === node.key && e.rel === rel)) {
+                            target.inLinks.push({ rel, fromKey: node.key, fromName: node.name, fromType: node.type, note, ch: meta.code });
+                        }
+                    });
+                }
+            });
+        });
+
+        const nodeCount = Object.keys(graphNodes).length;
+        document.getElementById('graph-stats-badge').innerText = `${nodeCount} hubs · ${totalEdges} links`;
+        document.getElementById('loaded-ch-count').innerText = `${loadedChapters}/${chapterManifest.length}`;
+
+        populateWebDropdowns();
+        buildQuestionBank();
+        document.getElementById('pool-size').innerText = questionBank.length;
+        document.getElementById('weak-count').innerText = questionBank.filter(q => (weightsMap[q.id] || 1) > 1).length;
+    }
+
+    function populateWebDropdowns() {
+        const typeSel = document.getElementById('web-type-select');
+        const types = Array.from(new Set(Object.values(graphNodes).map(n => n.type))).sort();
+        const prevType = typeSel.value;
+        typeSel.innerHTML = `<option value="ALL">All Types</option>` + types.map(t => `<option value="${t}">${t}</option>`).join('');
+        if (types.includes(prevType)) typeSel.value = prevType;
+        onWebTypeChange(false);
+
+        const testHubSel = document.getElementById('test-hub-select');
+        const hubs = Object.values(graphNodes)
+            .filter(n => (n.outLinks.length + n.inLinks.length) >= 2)
+            .sort((a, b) => a.name.localeCompare(b.name));
+        testHubSel.innerHTML = hubs.map(h => `<option value="${h.key}">${h.name} (${h.type})</option>`).join('');
+    }
+
+    function onWebTypeChange(doRender = true) {
+        const selectedType = document.getElementById('web-type-select').value;
+        const hubSel = document.getElementById('web-hub-select');
+        const hubs = Object.values(graphNodes)
+            .filter(n => selectedType === 'ALL' || n.type === selectedType)
+            .sort((a, b) => a.name.localeCompare(b.name));
+
+        hubSel.innerHTML = `<option value="">Pick a Hub (${hubs.length})</option>` +
+            hubs.map(h => `<option value="${h.key}">${h.name}</option>`).join('');
+        if (activeHubKey && hubs.some(h => h.key === activeHubKey)) hubSel.value = activeHubKey;
+        if (doRender) renderExplore();
+    }
+
+    function selectHubFromDropdown() {
+        const key = document.getElementById('web-hub-select').value;
+        editingNodeKey = null;
+        if (key) openHub(key, false);
+        else { activeHubKey = null; renderExplore(); }
+    }
+
+    function openHub(key, pushHistory = true) {
+        if (!graphNodes[key]) return;
+        editingNodeKey = null;
+        if (pushHistory && activeHubKey && activeHubKey !== key) hubHistory.push(activeHubKey);
+        activeHubKey = key;
+        browseMode = 'web';
+        document.getElementById('nav-mode-chapter').classList.remove('active');
+        document.getElementById('nav-mode-web').classList.add('active');
+        document.getElementById('chapter-controls').classList.add('hidden');
+        document.getElementById('web-controls').classList.remove('hidden');
+        document.getElementById('web-type-select').value = 'ALL';
+        onWebTypeChange(false);
+        document.getElementById('web-hub-select').value = key;
+        renderExplore();
+    }
+
+    function goBackHub() {
+        editingNodeKey = null;
+        if (hubHistory.length > 0) {
+            activeHubKey = hubHistory.pop();
+            document.getElementById('web-hub-select').value = activeHubKey;
+        } else {
+            activeHubKey = null;
+            document.getElementById('web-hub-select').value = '';
+        }
+        renderExplore();
+    }
+
+    function setBrowseMode(mode) {
+        browseMode = mode;
+        editingNodeKey = null;
+        document.getElementById('nav-mode-chapter').classList.toggle('active', mode === 'chapter');
+        document.getElementById('nav-mode-web').classList.toggle('active', mode === 'web');
+        document.getElementById('chapter-controls').classList.toggle('hidden', mode !== 'chapter');
+        document.getElementById('web-controls').classList.toggle('hidden', mode !== 'web');
+        renderExplore();
+    }
+
+    // ================= INLINE NODE EDITOR (REFLECTS DIRECTLY IN DATA FILE) =================
+    function toggleEditNode(key) {
+        editingNodeKey = (editingNodeKey === key) ? null : key;
+        renderExplore();
+    }
+
+    function getTargetChapterForNode(node) {
+        if (browseMode === 'chapter') {
+            const sel = document.getElementById('learn-chapter-select').value;
+            if (sel && sel !== 'ALL') return sel;
+        }
+        for (const meta of chapterManifest) {
+            const arr = chapterDataMap[meta.code];
+            if (Array.isArray(arr) && arr.some(x => normKey(x.name) === node.key)) return meta.code;
+        }
+        return Array.from(node.chapters)[0] || (chapterManifest[0]?.code || 'GK-01');
+    }
+
+    function renderEditorHtml(node) {
+        const chCode = getTargetChapterForNode(node);
+        const rawArr = Array.isArray(chapterDataMap[chCode]) ? chapterDataMap[chCode] : [];
+        const raw = rawArr.find(x => normKey(x.name) === node.key) || {
+            name: node.name,
+            type: node.type,
+            props: { ...node.props },
+            links: node.outLinks.map(l => ({ rel: l.rel, to: l.toName, ...(l.note ? { note: l.note } : {}) })),
+            hook: node.hooks[0] || ''
+        };
+
+        const chOpts = chapterManifest.map(c => `<option value="${c.code}" ${c.code === chCode ? 'selected' : ''}>${c.code}</option>`).join('');
+        const propRows = Object.entries(raw.props || {}).map(([k, v]) => `
+            <div class="editor-row prop-edit-row">
+                <input type="text" class="ep-key" value="${escAttr(k)}" placeholder="Key (e.g., Length)" style="flex: 0.9;">
+                <input type="text" class="ep-val" value="${escAttr(v)}" placeholder="Value" style="flex: 1.4;">
+                <button type="button" class="tiny-del-btn" onclick="this.parentElement.remove()">×</button>
+            </div>
+        `).join('');
+
+        const linkRows = (raw.links || []).map(l => `
+            <div class="editor-row link-edit-row">
+                <input type="text" class="el-rel" value="${escAttr(l.rel)}" placeholder="rel" style="flex: 0.85;">
+                <input type="text" class="el-to" value="${escAttr(l.to)}" placeholder="Target node" style="flex: 1.2;">
+                <input type="text" class="el-note" value="${escAttr(l.note || '')}" placeholder="note" style="flex: 0.95;">
+                <button type="button" class="tiny-del-btn" onclick="this.parentElement.remove()">×</button>
+            </div>
+        `).join('');
+
+        return `
+            <div class="editor-box" id="editor-for-${escAttr(node.key)}">
+                <div class="editor-row">
+                    <input type="text" id="ed-name" value="${escAttr(raw.name)}" placeholder="Entity Name" style="flex: 1.5;">
+                    <input type="text" id="ed-type" value="${escAttr(raw.type || 'Entity')}" placeholder="Type" style="flex: 0.9;">
+                    <select id="ed-ch" style="flex: 0.85;">${chOpts}</select>
+                </div>
+
+                <div class="editor-section-head">
+                    <span>Properties</span>
+                    <button type="button" class="tiny-btn" onclick="addEditorPropRow()">+ Prop</button>
+                </div>
+                <div id="ed-props-list" style="display:flex;flex-direction:column;gap:5px;">${propRows}</div>
+
+                <div class="editor-section-head">
+                    <span>Links (rel → target · note)</span>
+                    <button type="button" class="tiny-btn" onclick="addEditorLinkRow()">+ Link</button>
+                </div>
+                <div id="ed-links-list" style="display:flex;flex-direction:column;gap:5px;">${linkRows}</div>
+
+                <div class="editor-section-head"><span>Memory Hook</span></div>
+                <div class="editor-row">
+                    <input type="text" id="ed-hook" value="${escAttr(raw.hook || '')}" placeholder="Optional mnemonic or note">
+                </div>
+
+                <div class="editor-actions">
+                    <button type="button" class="save-local-btn" onclick="saveEditedNode('${escAttr(node.key)}', '${escAttr(chCode)}', false)">Save Local</button>
+                    <button type="button" class="save-gh-btn" onclick="saveEditedNode('${escAttr(node.key)}', '${escAttr(chCode)}', true)">Save &amp; Push</button>
+                    <button type="button" class="del-node-btn" onclick="deleteEditedNode('${escAttr(node.key)}', '${escAttr(chCode)}')">Delete</button>
+                    <button type="button" onclick="toggleEditNode(null)">Cancel</button>
+                </div>
+                <div class="editor-status" id="ed-status"></div>
+            </div>
+        `;
+    }
+
+    function addEditorPropRow() {
+        const div = document.createElement('div');
+        div.className = 'editor-row prop-edit-row';
+        div.innerHTML = `
+            <input type="text" class="ep-key" placeholder="Key (e.g., Year)" style="flex: 0.9;">
+            <input type="text" class="ep-val" placeholder="Value" style="flex: 1.4;">
+            <button type="button" class="tiny-del-btn" onclick="this.parentElement.remove()">×</button>
+        `;
+        document.getElementById('ed-props-list').appendChild(div);
+    }
+
+    function addEditorLinkRow() {
+        const div = document.createElement('div');
+        div.className = 'editor-row link-edit-row';
+        div.innerHTML = `
+            <input type="text" class="el-rel" placeholder="rel (e.g., state)" style="flex: 0.85;">
+            <input type="text" class="el-to" placeholder="Target node" style="flex: 1.2;">
+            <input type="text" class="el-note" placeholder="note" style="flex: 0.95;">
+            <button type="button" class="tiny-del-btn" onclick="this.parentElement.remove()">×</button>
+        `;
+        document.getElementById('ed-links-list').appendChild(div);
+    }
+
+    async function saveEditedNode(origKey, origCh, pushGitHub) {
+        const statusEl = document.getElementById('ed-status');
+        const newName = document.getElementById('ed-name').value.trim();
+        const newType = document.getElementById('ed-type').value.trim() || 'Entity';
+        const targetCh = document.getElementById('ed-ch').value || origCh;
+        const newHook = document.getElementById('ed-hook').value.trim();
+
+        if (!newName) { statusEl.innerText = 'Name cannot be empty.'; return; }
+
+        const newProps = {};
+        document.querySelectorAll('.prop-edit-row').forEach(row => {
+            const k = row.querySelector('.ep-key').value.trim();
+            const v = row.querySelector('.ep-val').value.trim();
+            if (k && v) newProps[k] = v;
+        });
+
+        const newLinks = [];
+        document.querySelectorAll('.link-edit-row').forEach(row => {
+            const rel = row.querySelector('.el-rel').value.trim().toLowerCase();
+            const to = row.querySelector('.el-to').value.trim();
+            const note = row.querySelector('.el-note').value.trim();
+            if (rel && to) newLinks.push(note ? { rel, to, note } : { rel, to });
+        });
+
+        const updatedObj = { name: newName, type: newType };
+        if (Object.keys(newProps).length) updatedObj.props = newProps;
+        if (newLinks.length) updatedObj.links = newLinks;
+        if (newHook) updatedObj.hook = newHook;
+
+        if (!Array.isArray(chapterDataMap[origCh])) chapterDataMap[origCh] = [];
+        const oldIdx = chapterDataMap[origCh].findIndex(x => normKey(x.name) === origKey);
+
+        if (targetCh === origCh) {
+            if (oldIdx >= 0) chapterDataMap[origCh][oldIdx] = updatedObj;
+            else chapterDataMap[origCh].push(updatedObj);
+        } else {
+            if (oldIdx >= 0) chapterDataMap[origCh].splice(oldIdx, 1);
+            if (!Array.isArray(chapterDataMap[targetCh])) chapterDataMap[targetCh] = [];
+            const existIdx = chapterDataMap[targetCh].findIndex(x => normKey(x.name) === normKey(newName));
+            if (existIdx >= 0) chapterDataMap[targetCh][existIdx] = updatedObj;
+            else chapterDataMap[targetCh].push(updatedObj);
+        }
+
+        saveCache();
+        rebuildGraphAndQuestions();
+
+        const newKey = normKey(newName);
+        if (activeHubKey === origKey) activeHubKey = newKey;
+
+        if (!pushGitHub) {
+            editingNodeKey = null;
+            renderExplore();
+            return;
+        }
+
+        statusEl.innerText = `Pushing ${targetCh} to GitHub...`;
+        const ok = await pushChapterFileToGitHub(targetCh, `Edit "${newName}" in ${targetCh}`);
+        if (ok && targetCh !== origCh) {
+            await pushChapterFileToGitHub(origCh, `Move "${newName}" out of ${origCh}`);
+        }
+        if (ok) {
+            editingNodeKey = null;
+            renderExplore();
+        } else {
+            statusEl.innerText = 'Saved locally, but GitHub push failed (check credentials in GitHub Sync tab).';
+        }
+    }
+
+    async function deleteEditedNode(origKey, origCh) {
+        if (!Array.isArray(chapterDataMap[origCh])) return;
+        const idx = chapterDataMap[origCh].findIndex(x => normKey(x.name) === origKey);
+        if (idx >= 0) chapterDataMap[origCh].splice(idx, 1);
+
+        saveCache();
+        rebuildGraphAndQuestions();
+        editingNodeKey = null;
+        if (activeHubKey === origKey) activeHubKey = null;
+        renderExplore();
+
+        const creds = JSON.parse(localStorage.getItem(STORAGE_GH_CREDS_KEY) || '{}');
+        if (creds.repo && creds.token) {
+            await pushChapterFileToGitHub(origCh, `Delete entry "${origKey}" from ${origCh}`);
+        }
+    }
+
+    async function pushChapterFileToGitHub(chCode, commitMessage) {
+        const meta = chapterManifest.find(c => c.code === chCode);
+        const creds = JSON.parse(localStorage.getItem(STORAGE_GH_CREDS_KEY) || '{}');
+        if (!meta || !creds.repo || !creds.token) return false;
+
+        const branch = creds.branch || 'main';
+        const apiUrl = `https://api.github.com/repos/${creds.repo}/contents/${meta.file}`;
+        try {
+            let remoteSha = null;
+            const getRes = await fetch(`${apiUrl}?ref=${encodeURIComponent(branch)}`, {
+                headers: { 'Authorization': `Bearer ${creds.token}`, 'Accept': 'application/vnd.github+json' }
+            });
+            if (getRes.ok) {
+                const j = await getRes.json();
+                remoteSha = j.sha;
+            } else if (getRes.status !== 404) {
+                return false;
+            }
+
+            const data = chapterDataMap[chCode] || [];
+            const body = {
+                message: commitMessage,
+                content: btoa(unescape(encodeURIComponent(JSON.stringify(data, null, 2)))),
+                branch
+            };
+            if (remoteSha) body.sha = remoteSha;
+
+            const putRes = await fetch(apiUrl, {
+                method: 'PUT',
+                headers: {
+                    'Authorization': `Bearer ${creds.token}`,
+                    'Accept': 'application/vnd.github+json',
+                    'Content-Type': 'application/json'
+                },
+                body: JSON.stringify(body)
+            });
+            return putRes.ok;
+        } catch (e) {
+            return false;
+        }
+    }
+
+    function renderNodeCard(node, chLabel) {
+        const isEditing = editingNodeKey === node.key;
+        const propHtml = Object.entries(node.props || {}).length
+            ? `<div class="props-grid">${Object.entries(node.props).map(([k, v]) => `<span class="prop-chip"><strong>${niceRel(k)}:</strong>${v}</span>`).join('')}</div>`
+            : '';
+
+        const outByRel = {};
+        node.outLinks.forEach(l => {
+            if (!outByRel[l.rel]) outByRel[l.rel] = [];
+            outByRel[l.rel].push(l);
+        });
+        const outHtml = Object.entries(outByRel).map(([rel, items]) => `
+            <div class="rel-group">
+                <div class="rel-label">${niceRel(rel)}</div>
+                <div class="pill-row">
+                    ${items.map(it => `<button type="button" class="node-pill" onclick="openHub('${it.toKey}')">${it.toName}${it.note ? `<span class="pill-note">· ${it.note}</span>` : ''}</button>`).join('')}
+                </div>
+            </div>
+        `).join('');
+
+        const inByType = {};
+        node.inLinks.forEach(l => {
+            const label = l.fromType !== 'Entity' ? l.fromType : (REVERSE_REL_MAP[l.rel] || 'Related');
+            if (!inByType[label]) inByType[label] = [];
+            inByType[label].push(l);
+        });
+        const inHtml = Object.entries(inByType).map(([lbl, items]) => `
+            <div class="rel-group">
+                <div class="rel-label">${niceRel(lbl)} (linked here)</div>
+                <div class="pill-row">
+                    ${items.map(it => `<button type="button" class="node-pill rev" onclick="openHub('${it.fromKey}')">${it.fromName}${it.note ? `<span class="pill-note">· ${it.note}</span>` : ''}</button>`).join('')}
+                </div>
+            </div>
+        `).join('');
+
+        const hookHtml = node.hooks?.length
+            ? `<div class="gk-hook">💡 ${node.hooks.join(' | ')}</div>`
+            : '';
+
+        const speech = `${node.name}, ${node.type}. ${Object.entries(node.props).map(([k, v]) => `${niceRel(k)}: ${v}`).join('. ')}. ${node.outLinks.map(l => `${niceRel(l.rel)}: ${l.toName}`).join('. ')}`;
+
+        return `
+            <div class="gk-item" data-speech="${escAttr(speech)}">
+                <div class="gk-item-top">
+                    <div class="gk-title-group">
+                        <span class="gk-term" onclick="openHub('${node.key}')">${node.name}</span>
+                        <span class="type-badge">${node.type}</span>
+                    </div>
+                    <div class="gk-top-right">
+                        <span class="gk-ch-tag">${chLabel}</span>
+                        <button type="button" class="edit-chip-btn" onclick="toggleEditNode('${escAttr(node.key)}')">${isEditing ? 'Close' : '✎ Edit'}</button>
+                    </div>
+                </div>
+                ${isEditing ? renderEditorHtml(node) : `${propHtml}${outHtml}${inHtml}${hookHtml}`}
+            </div>
+        `;
+    }
+
+    function renderExplore() {
+        const listEl = document.getElementById('learn-list');
+        const crumbEl = document.getElementById('hub-breadcrumb');
+        const search = document.getElementById('learn-search').value.trim().toLowerCase();
+
+        if (browseMode === 'web') {
+            if (activeHubKey && graphNodes[activeHubKey]) {
+                const node = graphNodes[activeHubKey];
+                crumbEl.classList.remove('hidden');
+                document.getElementById('hub-crumb-text').innerText = `Hub: ${node.name} (${node.outLinks.length + node.inLinks.length} connections)`;
+                document.getElementById('visible-count-label').innerText = `Showing 1 hub across ${node.chapters.size} chapter(s)`;
+                listEl.innerHTML = renderNodeCard(node, Array.from(node.chapters).join(', '));
+                return;
+            }
+            crumbEl.classList.add('hidden');
+            const selectedType = document.getElementById('web-type-select').value;
+            const nodes = Object.values(graphNodes).filter(n => {
+                if (selectedType !== 'ALL' && n.type !== selectedType) return false;
+                if (search) {
+                    const hay = `${n.name} ${n.type} ${Object.values(n.props).join(' ')} ${n.outLinks.map(l => l.toName + ' ' + l.note).join(' ')}`.toLowerCase();
+                    if (!hay.includes(search)) return false;
+                }
+                return true;
+            }).sort((a, b) => (b.outLinks.length + b.inLinks.length) - (a.outLinks.length + a.inLinks.length));
+
+            document.getElementById('visible-count-label').innerText = `Showing ${nodes.length} hubs`;
+            listEl.innerHTML = nodes.length
+                ? nodes.map(n => renderNodeCard(n, Array.from(n.chapters).join(', '))).join('')
+                : `<div class="gk-item">No matching hubs yet.</div>`;
+            return;
+        }
+
+        crumbEl.classList.add('hidden');
+        const chCode = document.getElementById('learn-chapter-select').value;
+        const nodes = Object.values(graphNodes).filter(n => {
+            if (chCode !== 'ALL' && !n.chapters.has(chCode)) return false;
+            if (search) {
+                const hay = `${n.name} ${n.type} ${Object.values(n.props).join(' ')} ${n.outLinks.map(l => l.toName + ' ' + l.note).join(' ')}`.toLowerCase();
+                if (!hay.includes(search)) return false;
+            }
+            return true;
+        });
+
+        document.getElementById('visible-count-label').innerText = `Showing ${nodes.length} entries`;
+        listEl.innerHTML = nodes.length
+            ? nodes.map(n => renderNodeCard(n, chCode === 'ALL' ? Array.from(n.chapters).join(', ') : chCode)).join('')
+            : `<div class="gk-item">No entries in this chapter yet. Paste a page in GitHub Sync to add it.</div>`;
+    }
+
+    // ================= GRAPH-AWARE MCQ GENERATOR =================
+    function buildQuestionBank() {
+        questionBank = [];
+        const allNodes = Object.values(graphNodes);
+
+        allNodes.forEach(node => {
+            Object.entries(node.props).forEach(([pk, pv]) => {
+                if (pk.toLowerCase() === 'note') return;
+                const peerVals = Array.from(new Set(
+                    allNodes
+                        .filter(o => o.key !== node.key && o.props[pk] && o.props[pk] !== pv)
+                        .map(o => o.props[pk])
+                ));
+                if (peerVals.length >= 2) {
+                    questionBank.push({
+                        id: `prop_${node.key}_${pk}`,
+                        kind: 'prop',
+                        chList: Array.from(node.chapters),
+                        hubKeys: [node.key],
+                        prompt: `${niceRel(pk)} of ${node.name}?`,
+                        hint: `${node.type} · Property`,
+                        answer: pv,
+                        distractors: shuffle(peerVals).slice(0, 3),
+                        hook: node.hooks[0] || ''
+                    });
+                }
+            });
+
+            node.outLinks.forEach(lk => {
+                const targetNode = graphNodes[lk.toKey];
+                const peerTargets = Array.from(new Set(
+                    allNodes
+                        .flatMap(o => o.outLinks)
+                        .filter(ol => ol.rel === lk.rel && ol.toKey !== lk.toKey)
+                        .map(ol => ol.toName)
+                ));
+                if (peerTargets.length >= 2) {
+                    questionBank.push({
+                        id: `link_${node.key}_${lk.rel}_${lk.toKey}`,
+                        kind: 'link',
+                        chList: [lk.ch],
+                        hubKeys: [node.key, lk.toKey],
+                        prompt: `${node.name} — ${niceRel(lk.rel)}?`,
+                        hint: `${node.type} → ${targetNode?.type || 'Entity'}`,
+                        answer: lk.toName,
+                        distractors: shuffle(peerTargets).slice(0, 3),
+                        hook: lk.note || node.hooks[0] || ''
+                    });
+                }
+            });
+
+            const groups = {};
+            [...node.outLinks.map(l => ({ rel: l.rel, name: l.toName, key: l.toKey })),
+             ...node.inLinks.map(l => ({ rel: l.fromType, name: l.fromName, key: l.fromKey }))
+            ].forEach(item => {
+                if (!groups[item.rel]) groups[item.rel] = [];
+                if (!groups[item.rel].some(x => x.key === item.key)) groups[item.rel].push(item);
+            });
+
+            Object.entries(groups).forEach(([grp, items]) => {
+                if (items.length < 2) return;
+                const outsiderPool = allNodes
+                    .filter(o => !items.some(i => i.key === o.key) && o.key !== node.key && (o.type === grp || o.type === guessTypeFromRel(grp)))
+                    .map(o => o.name);
+                if (outsiderPool.length >= 1) {
+                    const correctOut = shuffle(outsiderPool)[0];
+                    const insiders = shuffle(items).slice(0, 3).map(i => i.name);
+                    if (insiders.length >= 2) {
+                        questionBank.push({
+                            id: `odd_${node.key}_${grp}`,
+                            kind: 'odd',
+                            chList: Array.from(node.chapters),
+                            hubKeys: [node.key],
+                            prompt: `Which of these is NOT linked to ${node.name} (${niceRel(grp)})?`,
+                            hint: `Odd-One-Out`,
+                            answer: correctOut,
+                            distractors: insiders,
+                            hook: node.hooks[0] || ''
+                        });
+                    }
+                }
+            });
+        });
+    }
+
+    function shuffle(arr) {
+        const a = [...arr];
+        for (let i = a.length - 1; i > 0; i--) {
+            const j = Math.floor(Math.random() * (i + 1));
+            [a[i], a[j]] = [a[j], a[i]];
+        }
+        return a;
+    }
+
+    function handleTestScopeChange() {
+        const s = document.getElementById('test-scope-select').value;
+        document.getElementById('test-chapter-wrap').classList.toggle('hidden', s !== 'chapter');
+        document.getElementById('test-hub-wrap').classList.toggle('hidden', s !== 'hub');
+        nextQuestion();
+    }
+
+    function setQuizKind(k) {
+        quizKind = k;
+        document.querySelectorAll('[data-qtype]').forEach(b => b.classList.toggle('active', b.dataset.qtype === k));
+        nextQuestion();
+    }
+
+    function nextQuestion() {
+        isShowingFeedback = false;
+        selectedMcqIdx = -1;
+        document.getElementById('feedback').innerText = '';
+        document.getElementById('submit-btn').innerText = 'Submit';
+
+        const scope = document.getElementById('test-scope-select').value;
+        let pool = questionBank.filter(q => quizKind === 'mixed' || q.kind === quizKind);
+        if (scope === 'chapter') {
+            const ch = document.getElementById('test-chapter-select').value;
+            pool = pool.filter(q => q.chList.includes(ch));
+        } else if (scope === 'hub') {
+            const hk = document.getElementById('test-hub-select').value;
+            pool = pool.filter(q => q.hubKeys.includes(hk));
+        }
+
+        if (pool.length === 0) {
+            currentQ = null;
+            document.getElementById('type-indicator').innerText = 'ADD MORE LINKS';
+            document.getElementById('question').innerText = 'Not enough peers to generate distractors in this filter yet.';
+            document.getElementById('sub-hint').innerText = 'Try "Full Web Random" or add another page via GitHub Sync.';
+            document.getElementById('mcq-input-area').innerHTML = '';
+            return;
+        }
+
+        const totalW = pool.reduce((s, q) => s + (weightsMap[q.id] || 1), 0);
+        let r = Math.random() * totalW;
+        let chosen = pool[0];
+        for (const q of pool) {
+            r -= (weightsMap[q.id] || 1);
+            if (r <= 0) { chosen = q; break; }
+        }
+
+        const options = shuffle([
+            { text: chosen.answer, isCorrect: true },
+            ...chosen.distractors.map(d => ({ text: d, isCorrect: false }))
+        ]);
+        currentQ = { ...chosen, options };
+
+        document.getElementById('type-indicator').innerText = chosen.chList.join(', ') + ' · ' + chosen.kind.toUpperCase();
+        document.getElementById('question').innerText = chosen.prompt;
+        document.getElementById('sub-hint').innerText = chosen.hint;
+        document.getElementById('mcq-input-area').innerHTML = options.map((o, i) => `
+            <button type="button" class="mcq-btn" onclick="selectMcq(${i})">${o.text}</button>
+        `).join('');
+        questionStartTime = performance.now();
+    }
+
+    function selectMcq(idx) {
+        if (isShowingFeedback) return;
+        selectedMcqIdx = idx;
+        document.querySelectorAll('.mcq-btn').forEach((b, i) => b.classList.toggle('selected', i === idx));
+    }
+
+    function checkAnswer() {
+        if (isShowingFeedback) { nextQuestion(); return; }
+        if (!currentQ) return;
+        const fb = document.getElementById('feedback');
+        if (selectedMcqIdx === -1) {
+            fb.className = 'wrong'; fb.innerText = 'Select an option first!'; return;
+        }
+
+        const elapsed = (performance.now() - questionStartTime) / 1000;
+        const ok = currentQ.options[selectedMcqIdx].isCorrect;
+        const btns = document.querySelectorAll('.mcq-btn');
+        currentQ.options.forEach((o, i) => {
+            if (o.isCorrect) btns[i].classList.add('reveal-correct');
+            else if (i === selectedMcqIdx) btns[i].classList.add('reveal-wrong');
+        });
+
+        const w = weightsMap[currentQ.id] || 1;
+        const hook = currentQ.hook ? ` | ${currentQ.hook}` : '';
+        if (ok) {
+            if (elapsed > 9) {
+                fb.className = 'slow'; fb.innerText = `Slow (${elapsed.toFixed(1)}s): ${currentQ.answer}${hook}`;
+                weightsMap[currentQ.id] = w + 1;
+            } else {
+                fb.className = 'correct'; fb.innerText = `Correct! (${elapsed.toFixed(1)}s)${hook}`;
+                weightsMap[currentQ.id] = Math.max(1, w - 1);
+            }
+        } else {
+            fb.className = 'wrong'; fb.innerText = `Wrong! Answer: ${currentQ.answer}${hook}`;
+            weightsMap[currentQ.id] = w + 2;
+        }
+        saveWeights();
+        document.getElementById('weak-count').innerText = questionBank.filter(q => (weightsMap[q.id] || 1) > 1).length;
+        isShowingFeedback = true;
+        document.getElementById('submit-btn').innerText = 'Next Question';
+    }
+
+    function resetWeights() {
+        weightsMap = {};
+        saveWeights();
+        document.getElementById('weak-count').innerText = '0';
+        nextQuestion();
+    }
+
+    function speakPrompt() {
+        if (!currentQ || !window.speechSynthesis) return;
+        window.speechSynthesis.cancel();
+        window.speechSynthesis.speak(new SpeechSynthesisUtterance(currentQ.prompt));
+    }
+
+    // ================= DRONE AUDIO =================
+    let droneQueue = [], droneIdx = 0, isDronePlaying = false, droneTimer = null;
+    const droneRates = [0.9, 1.0, 1.25];
+    let droneRateIdx = 1;
+
+    function cycleDroneRate() {
+        droneRateIdx = (droneRateIdx + 1) % droneRates.length;
+        document.getElementById('drone-rate-btn').innerText = `${droneRates[droneRateIdx].toFixed(1)}x`;
+    }
+    function toggleDroneAudio() {
+        if (document.getElementById('drone-audio-toggle').checked) startDrone();
+        else stopDrone();
+    }
+    function startDrone() {
+        stopDrone();
+        const els = Array.from(document.getElementById('learn-list').children).filter(el => el.dataset.speech);
+        if (!els.length) return;
+        droneQueue = els.map(el => ({ text: el.dataset.speech, el }));
+        isDronePlaying = true; droneIdx = 0; speakNextDrone();
+    }
+    function speakNextDrone() {
+        if (!isDronePlaying || !droneQueue.length) return;
+        if (droneIdx >= droneQueue.length) droneIdx = 0;
+        droneQueue.forEach(x => x.el.classList.remove('speaking-highlight'));
+        const cur = droneQueue[droneIdx];
+        cur.el.classList.add('speaking-highlight');
+        cur.el.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+        if (!window.speechSynthesis) return;
+        window.speechSynthesis.cancel();
+        const u = new SpeechSynthesisUtterance(cur.text);
+        u.rate = droneRates[droneRateIdx];
+        u.onend = u.onerror = () => { if (isDronePlaying) { droneIdx++; droneTimer = setTimeout(speakNextDrone, 450); } };
+        window.speechSynthesis.speak(u);
+    }
+    function stopDrone() {
+        isDronePlaying = false;
+        if (droneTimer) clearTimeout(droneTimer);
+        if (window.speechSynthesis) window.speechSynthesis.cancel();
+        droneQueue.forEach(x => x.el.classList.remove('speaking-highlight'));
+    }
+
+    function switchView(v) {
+        stopDrone();
+        document.getElementById('drone-audio-toggle').checked = false;
+        document.querySelectorAll('.tab-btn').forEach((b, i) => b.classList.toggle('active', ['learn', 'test', 'bank'][i] === v));
+        document.querySelectorAll('.view-panel').forEach(p => p.classList.remove('active'));
+        document.getElementById(`${v}-view`).classList.add('active');
+        if (v === 'learn') renderExplore();
+        if (v === 'test') nextQuestion();
+    }
+
+    // ================= DYNAMIC CHAPTERS & GITHUB SYNC =================
+    function clearPreview() {
+        validatedPreview = null;
+        document.getElementById('preview-box').classList.add('hidden');
+    }
+
+    function saveGitHubCreds() {
+        const repo = document.getElementById('gh-repo-input').value.trim();
+        const branch = document.getElementById('gh-branch-input').value.trim() || 'main';
+        const token = document.getElementById('gh-token-input').value.trim();
+        localStorage.setItem(STORAGE_GH_CREDS_KEY, JSON.stringify({ repo, branch, token }));
+        document.getElementById('sync-status').innerText = 'Saved GitHub credentials locally on this device.';
+    }
+
+    async function addCustomChapter() {
+        const codeInput = document.getElementById('new-ch-code');
+        const titleInput = document.getElementById('new-ch-title');
+        const status = document.getElementById('sync-status');
+
+        const rawTitle = titleInput.value.trim();
+        if (!rawTitle) {
+            status.innerText = 'Enter a chapter title first (e.g., Assam History).';
+            return;
+        }
+        const nextNum = chapterManifest.length + 1;
+        const code = (codeInput.value.trim() || `GK-${String(nextNum).padStart(2, '0')}`).toUpperCase();
+        if (chapterManifest.some(c => c.code.toUpperCase() === code)) {
+            status.innerText = `Chapter code "${code}" already exists.`;
+            return;
+        }
+
+        const fullTitle = rawTitle.startsWith(code) ? rawTitle : `${code}: ${rawTitle}`;
+        const file = `data/${slugify(code)}-${slugify(rawTitle)}.json`;
+
+        chapterManifest.push({ code, title: fullTitle, file });
+        saveManifestLocal();
+        initSelectors(code);
+        rebuildGraphAndQuestions();
+
+        codeInput.value = '';
+        titleInput.value = '';
+        status.innerText = `Added ${fullTitle} (${file}). Syncing manifest...`;
+        await pushManifestToGitHub();
+    }
+
+    async function pushManifestToGitHub() {
+        const status = document.getElementById('sync-status');
+        const creds = JSON.parse(localStorage.getItem(STORAGE_GH_CREDS_KEY) || '{}');
+        if (!creds.repo || !creds.token) {
+            status.innerText = `Manifest saved locally (${chapterManifest.length} chapters). Add GitHub credentials below to commit ${MANIFEST_FILE}.`;
+            return;
+        }
+
+        const branch = creds.branch || 'main';
+        const apiUrl = `https://api.github.com/repos/${creds.repo}/contents/${MANIFEST_FILE}`;
+        try {
+            let remoteSha = null;
+            const getRes = await fetch(`${apiUrl}?ref=${encodeURIComponent(branch)}`, {
+                headers: { 'Authorization': `Bearer ${creds.token}`, 'Accept': 'application/vnd.github+json' }
+            });
+            if (getRes.ok) {
+                const j = await getRes.json();
+                remoteSha = j.sha;
+            } else if (getRes.status !== 404) {
+                throw new Error(`GET ${MANIFEST_FILE} failed (${getRes.status})`);
+            }
+
+            const body = {
+                message: `Update ${MANIFEST_FILE} (${chapterManifest.length} chapters)`,
+                content: btoa(unescape(encodeURIComponent(JSON.stringify(chapterManifest, null, 2)))),
+                branch
+            };
+            if (remoteSha) body.sha = remoteSha;
+
+            const putRes = await fetch(apiUrl, {
+                method: 'PUT',
+                headers: {
+                    'Authorization': `Bearer ${creds.token}`,
+                    'Accept': 'application/vnd.github+json',
+                    'Content-Type': 'application/json'
+                },
+                body: JSON.stringify(body)
+            });
+            if (!putRes.ok) {
+                const err = await putRes.json().catch(() => ({}));
+                throw new Error(err.message || `PUT failed (${putRes.status})`);
+            }
+            status.innerText = `Synced ${MANIFEST_FILE} to GitHub (${chapterManifest.length} chapters).`;
+        } catch (e) {
+            status.innerText = `Saved locally, but manifest push failed: ${e.message}`;
+        }
+    }
+
+    function sanitizeNodes(parsed) {
+        if (!Array.isArray(parsed)) throw new Error('JSON must be an array [...]');
+        const cleaned = parsed.filter(r => r && r.name).map(r => {
+            const node = { name: String(r.name).trim(), type: String(r.type || 'Entity').trim() };
+            if (r.props && typeof r.props === 'object') node.props = r.props;
+            if (Array.isArray(r.links)) {
+                node.links = r.links.filter(l => l && l.rel && l.to).map(l => {
+                    const out = { rel: String(l.rel).trim().toLowerCase(), to: String(l.to).trim() };
+                    if (l.note) out.note = String(l.note).trim();
+                    return out;
+                });
+            }
+            if (r.hook) node.hook = String(r.hook).trim();
+            return node;
+        });
+        if (!cleaned.length) throw new Error('No valid nodes with "name" found.');
+        return cleaned;
+    }
+
+    function previewPastedJson() {
+        const status = document.getElementById('sync-status');
+        const box = document.getElementById('preview-box');
+        try {
+            const cleaned = sanitizeNodes(JSON.parse(document.getElementById('json-paste-box').value));
+            validatedPreview = cleaned;
+            box.classList.remove('hidden');
+            box.innerHTML = cleaned.slice(0, 8).map((n, i) => `
+                <div class="preview-row"><strong>#${i + 1} ${n.name}</strong> [${n.type}] — ${n.links ? n.links.length : 0} link(s)</div>
+            `).join('') + (cleaned.length > 8 ? `<div class="preview-row"><em>...and ${cleaned.length - 8} more nodes</em></div>` : '');
+            status.innerText = `Validated ${cleaned.length} node(s). Ready to commit.`;
+        } catch (e) {
+            validatedPreview = null; box.classList.add('hidden');
+            status.innerText = `Validation Error: ${e.message}`;
+        }
+    }
+
+    function mergeNodes(existing, incoming) {
+        const map = new Map();
+        const addTo = (n) => {
+            const k = normKey(n.name);
+            if (!map.has(k)) {
+                map.set(k, { name: n.name, type: n.type, props: { ...(n.props || {}) }, links: [...(n.links || [])], ...(n.hook ? { hook: n.hook } : {}) });
+                return 1;
+            }
+            const cur = map.get(k);
+            if (cur.type === 'Entity' && n.type !== 'Entity') cur.type = n.type;
+            Object.assign(cur.props, n.props || {});
+            (n.links || []).forEach(lk => {
+                if (!cur.links.some(x => x.rel === lk.rel && normKey(x.to) === normKey(lk.to))) cur.links.push(lk);
+            });
+            if (n.hook && !cur.hook) cur.hook = n.hook;
+            return 0;
+        };
+        (Array.isArray(existing) ? existing : []).forEach(addTo);
+        let added = 0;
+        incoming.forEach(n => { added += addTo(n); });
+        return { merged: Array.from(map.values()), added };
+    }
+
+    async function commitChapterToGitHub() {
+        const status = document.getElementById('sync-status');
+        const chCode = document.getElementById('import-chapter-select').value;
+        const meta = chapterManifest.find(c => c.code === chCode);
+        if (!meta) { status.innerText = 'Select or add a chapter first.'; return; }
+
+        let incoming;
+        try {
+            incoming = validatedPreview || sanitizeNodes(JSON.parse(document.getElementById('json-paste-box').value));
+        } catch (e) {
+            status.innerText = `Fix JSON first: ${e.message}`; return;
+        }
+
+        const localRes = mergeNodes(chapterDataMap[chCode], incoming);
+        chapterDataMap[chCode] = localRes.merged;
+        saveCache();
+        rebuildGraphAndQuestions();
+        renderExplore();
+
+        const creds = JSON.parse(localStorage.getItem(STORAGE_GH_CREDS_KEY) || '{}');
+        if (!creds.repo || !creds.token) {
+            status.innerText = `Saved locally (+${localRes.added} new nodes). Add GitHub credentials below to auto-commit to ${meta.file}.`;
+            return;
+        }
+
+        status.innerText = `Syncing ${meta.file}...`;
+        const branch = creds.branch || 'main';
+        const apiUrl = `https://api.github.com/repos/${creds.repo}/contents/${meta.file}`;
+        try {
+            let remoteSha = null, remoteList = [];
+            const getRes = await fetch(`${apiUrl}?ref=${encodeURIComponent(branch)}`, {
+                headers: { 'Authorization': `Bearer ${creds.token}`, 'Accept': 'application/vnd.github+json' }
+            });
+            if (getRes.ok) {
+                const fileJson = await getRes.json();
+                remoteSha = fileJson.sha;
+                remoteList = JSON.parse(decodeURIComponent(escape(atob(fileJson.content.replace(/\n/g, '')))));
+            } else if (getRes.status !== 404) {
+                throw new Error(`GitHub GET failed (${getRes.status})`);
+            }
+
+            const { merged, added } = mergeNodes(remoteList, incoming);
+            chapterDataMap[chCode] = merged;
+            saveCache();
+            rebuildGraphAndQuestions();
+            renderExplore();
+
+            const body = {
+                message: `Merge ${incoming.length} nodes (+${added} new) into ${meta.file}`,
+                content: btoa(unescape(encodeURIComponent(JSON.stringify(merged, null, 2)))),
+                branch
+            };
+            if (remoteSha) body.sha = remoteSha;
+
+            const putRes = await fetch(apiUrl, {
+                method: 'PUT',
+                headers: {
+                    'Authorization': `Bearer ${creds.token}`,
+                    'Accept': 'application/vnd.github+json',
+                    'Content-Type': 'application/json'
+                },
+                body: JSON.stringify(body)
+            });
+            if (!putRes.ok) {
+                const err = await putRes.json().catch(() => ({}));
+                throw new Error(err.message || `GitHub PUT failed (${putRes.status})`);
+            }
+
+            clearPreview();
+            document.getElementById('json-paste-box').value = '';
+            status.innerText = `Committed ${meta.file} (+${added} new nodes, ${merged.length} total in chapter).`;
+        } catch (e) {
+            status.innerText = `Saved locally, GitHub sync failed: ${e.message}`;
+        }
+    }
+
+    async function syncAllRepoFiles() {
+        let updatedManifest = false;
+        try {
+            const mRes = await fetch(`./${MANIFEST_FILE}`, { cache: 'no-store' });
+            if (mRes.ok) {
+                const remoteManifest = await mRes.json();
+                if (Array.isArray(remoteManifest) && remoteManifest.length) {
+                    chapterManifest = remoteManifest;
+                    saveManifestLocal();
+                    initSelectors();
+                    updatedManifest = true;
+                }
+            }
+        } catch (e) {}
+
+        let updatedData = false;
+        await Promise.all(chapterManifest.map(async meta => {
+            try {
+                const res = await fetch(`./${meta.file}`, { cache: 'no-store' });
+                if (!res.ok) return;
+                const json = await res.json();
+                if (Array.isArray(json) && json.length) {
+                    chapterDataMap[meta.code] = json;
+                    updatedData = true;
+                }
+            } catch (e) {}
+        }));
+        if (updatedManifest || updatedData) {
+            saveCache();
+            rebuildGraphAndQuestions();
+            renderExplore();
+        }
+    }
+
+    function downloadCurrentChapterJson() {
+        const chCode = document.getElementById('import-chapter-select').value;
+        const meta = chapterManifest.find(c => c.code === chCode);
+        if (!meta) return;
+        const blob = new Blob([JSON.stringify(chapterDataMap[chCode] || [], null, 2)], { type: 'application/json' });
+        const a = document.createElement('a');
+        a.href = URL.createObjectURL(blob);
+        a.download = meta.file.split('/')[1];
+        a.click();
+    }
+
+    function initSelectors(selectImportCode = null) {
+        const learnSel = document.getElementById('learn-chapter-select');
+        const testSel = document.getElementById('test-chapter-select');
+        const importSel = document.getElementById('import-chapter-select');
+
+        const prevLearn = learnSel.value;
+        const prevTest = testSel.value;
+        const prevImport = selectImportCode || importSel.value;
+
+        const opts = chapterManifest.map(c => `<option value="${c.code}">${c.title}</option>`).join('');
+        learnSel.innerHTML = `<option value="ALL">All Loaded Chapters</option>` + opts;
+        testSel.innerHTML = opts;
+        importSel.innerHTML = opts;
+
+        if (prevLearn && (prevLearn === 'ALL' || chapterManifest.some(c => c.code === prevLearn))) learnSel.value = prevLearn;
+        if (prevTest && chapterManifest.some(c => c.code === prevTest)) testSel.value = prevTest;
+        if (prevImport && chapterManifest.some(c => c.code === prevImport)) importSel.value = prevImport;
+    }
+
+    loadLocalState();
+    renderExplore();
+    syncAllRepoFiles();
+</script>
+
+</body>
+</html>
