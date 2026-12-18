@@ -99,11 +99,11 @@
     "name": "Brahmaputra",
     "type": "River",
     "props": {
-      "Region": "India",
+      "Region 2": "Assam",
       "Origin": "Chemayungdung Glacier near Lake Mansarovar, Tibet",
-      "Mouth": "Bay of Bengal"
-    },
-    "links": []
+      "Mouth": "Bay of Bengal",
+      "Region 1": "Arunachal Pradesh"
+    }
   },
   {
     "name": "Chambal",
