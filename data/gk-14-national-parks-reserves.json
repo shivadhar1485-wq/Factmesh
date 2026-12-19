@@ -1,0 +1,724 @@
+[
+  {
+    "name": "Jim Corbett National Park",
+    "type": "National Park",
+    "props": {
+      "Established": "1936",
+      "Note": "India's first national park"
+    },
+    "links": [
+      {
+        "rel": "state",
+        "to": "Uttarakhand"
+      }
+    ]
+  },
+  {
+    "name": "Kanha National Park",
+    "type": "National Park",
+    "props": {
+      "Established": "1955"
+    },
+    "links": [
+      {
+        "rel": "state",
+        "to": "Madhya Pradesh"
+      }
+    ]
+  },
+  {
+    "name": "Madhav National Park",
+    "type": "National Park",
+    "props": {
+      "Established": "1956"
+    },
+    "links": [
+      {
+        "rel": "state",
+        "to": "Madhya Pradesh"
+      }
+    ]
+  },
+  {
+    "name": "Bandhavgarh National Park",
+    "type": "National Park",
+    "props": {
+      "Established": "1968"
+    },
+    "links": [
+      {
+        "rel": "state",
+        "to": "Madhya Pradesh"
+      }
+    ]
+  },
+  {
+    "name": "Ghughua Fossil National Park",
+    "type": "National Park",
+    "props": {
+      "Established": "1983"
+    },
+    "links": [
+      {
+        "rel": "state",
+        "to": "Madhya Pradesh"
+      }
+    ]
+  },
+  {
+    "name": "Pench Tiger Reserve Park",
+    "type": "National Park",
+    "props": {
+      "Established": "1975"
+    },
+    "links": [
+      {
+        "rel": "state",
+        "to": "Madhya Pradesh"
+      }
+    ]
+  },
+  {
+    "name": "Van Vihar National Park",
+    "type": "National Park",
+    "props": {
+      "Established": "1979"
+    },
+    "links": [
+      {
+        "rel": "state",
+        "to": "Madhya Pradesh"
+      }
+    ]
+  },
+  {
+    "name": "Panna National Park",
+    "type": "National Park",
+    "props": {
+      "Established": "1981"
+    },
+    "links": [
+      {
+        "rel": "state",
+        "to": "Madhya Pradesh"
+      }
+    ]
+  },
+  {
+    "name": "Satpura National Park",
+    "type": "National Park",
+    "props": {
+      "Established": "1981"
+    },
+    "links": [
+      {
+        "rel": "state",
+        "to": "Madhya Pradesh"
+      }
+    ]
+  },
+  {
+    "name": "Sanjay National Park",
+    "type": "National Park",
+    "props": {
+      "Established": "1981"
+    },
+    "links": [
+      {
+        "rel": "state",
+        "to": "Madhya Pradesh"
+      }
+    ]
+  },
+  {
+    "name": "Omkareshwar National Park",
+    "type": "National Park",
+    "props": {
+      "Established": "2004"
+    },
+    "links": [
+      {
+        "rel": "state",
+        "to": "Madhya Pradesh"
+      }
+    ]
+  },
+  {
+    "name": "Dinosaur Fossil Park and Museum",
+    "type": "National Park",
+    "props": {
+      "Established": "2010"
+    },
+    "links": [
+      {
+        "rel": "state",
+        "to": "Madhya Pradesh"
+      }
+    ]
+  },
+  {
+    "name": "Kuno National Park",
+    "type": "National Park",
+    "props": {
+      "Established": "2018"
+    },
+    "links": [
+      {
+        "rel": "state",
+        "to": "Madhya Pradesh"
+      }
+    ]
+  },
+  {
+    "name": "Chandoli National Park",
+    "type": "National Park",
+    "props": {
+      "Established": "2004"
+    },
+    "links": [
+      {
+        "rel": "state",
+        "to": "Maharashtra"
+      }
+    ]
+  },
+  {
+    "name": "Gugamal National Park",
+    "type": "National Park",
+    "props": {
+      "Established": "1974"
+    },
+    "links": [
+      {
+        "rel": "state",
+        "to": "Maharashtra"
+      }
+    ]
+  },
+  {
+    "name": "Sanjay Gandhi National Park",
+    "type": "National Park",
+    "props": {
+      "Established": "1983"
+    },
+    "links": [
+      {
+        "rel": "state",
+        "to": "Maharashtra"
+      }
+    ]
+  },
+  {
+    "name": "Tadoba National Park (Tadoba Andhari Tiger Reserve)",
+    "type": "National Park",
+    "props": {
+      "Established": "1955"
+    },
+    "links": [
+      {
+        "rel": "state",
+        "to": "Maharashtra"
+      }
+    ]
+  },
+  {
+    "name": "Navegaon National Park",
+    "type": "National Park",
+    "props": {
+      "Established": "1975"
+    },
+    "links": [
+      {
+        "rel": "state",
+        "to": "Maharashtra"
+      }
+    ]
+  },
+  {
+    "name": "Bannerghatta National Park",
+    "type": "National Park",
+    "props": {
+      "Established": "1974"
+    },
+    "links": [
+      {
+        "rel": "state",
+        "to": "Karnataka"
+      }
+    ]
+  },
+  {
+    "name": "Bandipur National Park",
+    "type": "National Park",
+    "props": {
+      "Established": "1974"
+    },
+    "links": [
+      {
+        "rel": "state",
+        "to": "Karnataka"
+      }
+    ]
+  },
+  {
+    "name": "Nagarhole (Rajiv Gandhi) National Park",
+    "type": "National Park",
+    "props": {
+      "Established": "1988"
+    },
+    "links": [
+      {
+        "rel": "state",
+        "to": "Karnataka"
+      }
+    ]
+  },
+  {
+    "name": "Kudremukh National Park",
+    "type": "National Park",
+    "props": {
+      "Established": "1987"
+    },
+    "links": [
+      {
+        "rel": "state",
+        "to": "Karnataka"
+      }
+    ]
+  },
+  {
+    "name": "Anshi National Park",
+    "type": "National Park",
+    "props": {
+      "Established": "1987"
+    },
+    "links": [
+      {
+        "rel": "state",
+        "to": "Karnataka"
+      }
+    ]
+  },
+  {
+    "name": "Periyar National Park",
+    "type": "National Park",
+    "props": {
+      "Established": "1982"
+    },
+    "links": [
+      {
+        "rel": "state",
+        "to": "Kerala"
+      }
+    ]
+  },
+  {
+    "name": "Anamudi Shola National Park",
+    "type": "National Park",
+    "props": {
+      "Established": "2003"
+    },
+    "links": [
+      {
+        "rel": "state",
+        "to": "Kerala"
+      }
+    ]
+  },
+  {
+    "name": "Silent Valley National Park",
+    "type": "National Park",
+    "props": {
+      "Established": "1984"
+    },
+    "links": [
+      {
+        "rel": "state",
+        "to": "Kerala"
+      }
+    ]
+  },
+  {
+    "name": "Pampadum Shola National Park",
+    "type": "National Park",
+    "props": {
+      "Established": "2003",
+      "Note": "Smallest national park in India"
+    },
+    "links": [
+      {
+        "rel": "state",
+        "to": "Kerala"
+      }
+    ]
+  },
+  {
+    "name": "Eravikulam National Park",
+    "type": "National Park",
+    "props": {
+      "Established": "1978"
+    },
+    "links": [
+      {
+        "rel": "state",
+        "to": "Kerala"
+      }
+    ]
+  },
+  {
+    "name": "Mathikettan National Park",
+    "type": "National Park",
+    "props": {
+      "Established": "2003"
+    },
+    "links": [
+      {
+        "rel": "state",
+        "to": "Kerala"
+      }
+    ]
+  },
+  {
+    "name": "Mudumalai National Park",
+    "type": "National Park",
+    "props": {
+      "Established": "1990"
+    },
+    "links": [
+      {
+        "rel": "state",
+        "to": "Tamil Nadu"
+      }
+    ]
+  },
+  {
+    "name": "Gulf of Mannar National Park",
+    "type": "National Park",
+    "props": {
+      "Established": "1980"
+    },
+    "links": [
+      {
+        "rel": "state",
+        "to": "Tamil Nadu"
+      }
+    ]
+  },
+  {
+    "name": "Mukurthi National Park",
+    "type": "National Park",
+    "props": {
+      "Established": "1990"
+    },
+    "links": [
+      {
+        "rel": "state",
+        "to": "Tamil Nadu"
+      }
+    ]
+  },
+  {
+    "name": "Indira Gandhi (Annamalai) National Park",
+    "type": "National Park",
+    "props": {
+      "Established": "1989"
+    },
+    "links": [
+      {
+        "rel": "state",
+        "to": "Tamil Nadu"
+      }
+    ]
+  },
+  {
+    "name": "Guindy National Park",
+    "type": "National Park",
+    "props": {
+      "Established": "1976"
+    },
+    "links": [
+      {
+        "rel": "state",
+        "to": "Tamil Nadu"
+      }
+    ]
+  },
+  {
+    "name": "Sundarbans National Park",
+    "type": "National Park",
+    "props": {
+      "Established": "1984"
+    },
+    "links": [
+      {
+        "rel": "state",
+        "to": "West Bengal"
+      }
+    ]
+  },
+  {
+    "name": "Ranthambore National Park",
+    "type": "National Park",
+    "props": {
+      "Established": "1980"
+    },
+    "links": [
+      {
+        "rel": "state",
+        "to": "Rajasthan"
+      }
+    ]
+  },
+  {
+    "name": "Mukundra National Park",
+    "type": "National Park",
+    "props": {
+      "Established": "2006"
+    },
+    "links": [
+      {
+        "rel": "state",
+        "to": "Rajasthan"
+      }
+    ]
+  },
+  {
+    "name": "Keoladeo National Park",
+    "type": "National Park",
+    "props": {
+      "Established": "1981",
+      "District": "Bharatpur",
+      "Note": "Siberian cranes migrate during winter"
+    },
+    "links": [
+      {
+        "rel": "state",
+        "to": "Rajasthan"
+      }
+    ]
+  },
+  {
+    "name": "Thar National Park",
+    "type": "National Park",
+    "props": {
+      "Established": "1992"
+    },
+    "links": [
+      {
+        "rel": "state",
+        "to": "Rajasthan"
+      }
+    ]
+  },
+  {
+    "name": "Sariska National Park",
+    "type": "National Park",
+    "props": {
+      "Established": "1982"
+    },
+    "links": [
+      {
+        "rel": "state",
+        "to": "Rajasthan"
+      }
+    ]
+  },
+  {
+    "name": "Buxa National Park",
+    "type": "National Park",
+    "props": {
+      "Established": "1992"
+    },
+    "links": [
+      {
+        "rel": "state",
+        "to": "West Bengal"
+      }
+    ]
+  },
+  {
+    "name": "Jaldapara National Park",
+    "type": "National Park",
+    "props": {
+      "Established": "2014"
+    },
+    "links": [
+      {
+        "rel": "state",
+        "to": "West Bengal"
+      }
+    ]
+  },
+  {
+    "name": "Singalila National Park",
+    "type": "National Park",
+    "props": {
+      "Established": "1986"
+    },
+    "links": [
+      {
+        "rel": "state",
+        "to": "West Bengal"
+      }
+    ]
+  },
+  {
+    "name": "Neora Valley National Park",
+    "type": "National Park",
+    "props": {
+      "Established": "1986"
+    },
+    "links": [
+      {
+        "rel": "state",
+        "to": "West Bengal"
+      }
+    ]
+  },
+  {
+    "name": "Gorumara National Park",
+    "type": "National Park",
+    "props": {
+      "Established": "1992"
+    },
+    "links": [
+      {
+        "rel": "state",
+        "to": "West Bengal"
+      }
+    ]
+  },
+  {
+    "name": "Balpakram National Park",
+    "type": "National Park",
+    "props": {
+      "Established": "1985"
+    },
+    "links": [
+      {
+        "rel": "state",
+        "to": "Meghalaya"
+      }
+    ]
+  },
+  {
+    "name": "Nokrek National Park",
+    "type": "National Park",
+    "props": {
+      "Established": "1986"
+    },
+    "links": [
+      {
+        "rel": "state",
+        "to": "Meghalaya"
+      }
+    ]
+  },
+  {
+    "name": "Nanda Devi National Park",
+    "type": "National Park",
+    "props": {
+      "Established": "1982"
+    },
+    "links": [
+      {
+        "rel": "state",
+        "to": "Uttarakhand"
+      }
+    ]
+  },
+  {
+    "name": "Hemis National Park",
+    "type": "National Park",
+    "props": {
+      "Famous_For": "Snow leopard",
+      "Note": "Largest national park in India"
+    },
+    "links": [
+      {
+        "rel": "state",
+        "to": "Ladakh"
+      }
+    ]
+  },
+  {
+    "name": "Keibul Lamjao National Park",
+    "type": "National Park",
+    "props": {
+      "Note": "Only floating park in the world"
+    },
+    "links": [
+      {
+        "rel": "state",
+        "to": "Manipur"
+      }
+    ]
+  },
+  {
+    "name": "Dudhwa National Park",
+    "type": "National Park",
+    "props": {
+      "Established": "1977",
+      "District": "Lakhimpur Kheri"
+    },
+    "links": [
+      {
+        "rel": "state",
+        "to": "Uttar Pradesh"
+      }
+    ]
+  },
+  {
+    "name": "Manas National Park",
+    "type": "National Park",
+    "props": {
+      "Status": "UNESCO World Heritage, Tiger & Elephant Reserve",
+      "Famous_For": "One-horned rhinoceros"
+    },
+    "links": [
+      {
+        "rel": "state",
+        "to": "Assam"
+      }
+    ]
+  },
+  {
+    "name": "Dehing Patkai National Park",
+    "type": "National Park",
+    "props": {
+      "Note": "Latest declared national park (with Raimona)"
+    },
+    "links": [
+      {
+        "rel": "state",
+        "to": "Assam"
+      }
+    ]
+  },
+  {
+    "name": "Raimona National Park",
+    "type": "National Park",
+    "props": {
+      "Note": "Latest declared national park (with Dehing Patkai)"
+    },
+    "links": [
+      {
+        "rel": "state",
+        "to": "Assam"
+      }
+    ]
+  },
+  {
+    "name": "Nagarjuna Srisailam Tiger Reserve",
+    "type": "Tiger Reserve",
+    "props": {
+      "Note": "India's largest tiger reserve"
+    },
+    "links": [
+      {
+        "rel": "state",
+        "to": "Andhra Pradesh"
+      }
+    ]
+  }
+]
