@@ -77,7 +77,28 @@
       "Origin": "Gomukh Glacier near Gangotri",
       "Mouth": "Bay of Bengal"
     },
-    "links": []
+    "links": [
+      {
+        "rel": "flows through",
+        "to": "Uttarakhand"
+      },
+      {
+        "rel": "flows through",
+        "to": "Uttar Pradesh"
+      },
+      {
+        "rel": "flows through",
+        "to": "Bihar"
+      },
+      {
+        "rel": "flows through",
+        "to": "Jharkhand"
+      },
+      {
+        "rel": "flows through",
+        "to": "West Bengal"
+      }
+    ]
   },
   {
     "name": "Yamuna",
