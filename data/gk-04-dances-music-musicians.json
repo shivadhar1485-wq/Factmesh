@@ -34,12 +34,6 @@
   },
   {
     "name": "Assam",
-    "type": "State",
-    "links": [
-      {
-        "rel": "flows through",
-        "to": "Arunachal Pradesh"
-      }
-    ]
+    "type": "State"
   }
 ]
