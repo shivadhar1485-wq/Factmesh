@@ -632,7 +632,8 @@
     "type": "National Park",
     "props": {
       "Famous_For": "Snow leopard",
-      "Note": "Largest national park in India"
+      "Note": "Largest national park in India",
+      "Established": "1981"
     },
     "links": [
       {
@@ -645,7 +646,8 @@
     "name": "Keibul Lamjao National Park",
     "type": "National Park",
     "props": {
-      "Note": "Only floating park in the world"
+      "Note": "Only floating park in the world (Loktak Lake)",
+      "Established": "1977"
     },
     "links": [
       {
@@ -673,7 +675,8 @@
     "type": "National Park",
     "props": {
       "Status": "UNESCO World Heritage, Tiger & Elephant Reserve",
-      "Famous_For": "One-horned rhinoceros"
+      "Famous_For": "One-horned rhinoceros",
+      "Established": "1990"
     },
     "links": [
       {
@@ -686,7 +689,8 @@
     "name": "Dehing Patkai National Park",
     "type": "National Park",
     "props": {
-      "Note": "Latest declared national park (with Raimona)"
+      "Note": "Latest declared national park (with Raimona)",
+      "Established": "2004"
     },
     "links": [
       {
@@ -699,7 +703,8 @@
     "name": "Raimona National Park",
     "type": "National Park",
     "props": {
-      "Note": "Latest declared national park (with Dehing Patkai)"
+      "Note": "Latest declared national park (with Dehing Patkai)",
+      "Established": "2021"
     },
     "links": [
       {
@@ -720,5 +725,805 @@
         "to": "Andhra Pradesh"
       }
     ]
+  },
+  {
+    "name": "Rajaji National Park",
+    "type": "National Park",
+    "props": {
+      "Established": "1983"
+    },
+    "links": [
+      {
+        "rel": "state",
+        "to": "Uttarakhand"
+      }
+    ]
+  },
+  {
+    "name": "Gangotri National Park",
+    "type": "National Park",
+    "props": {
+      "Established": "1989"
+    },
+    "links": [
+      {
+        "rel": "state",
+        "to": "Uttarakhand"
+      }
+    ]
+  },
+  {
+    "name": "Govind Pashu Vihar National Park",
+    "type": "National Park",
+    "props": {
+      "Established": "1990"
+    },
+    "links": [
+      {
+        "rel": "state",
+        "to": "Uttarakhand"
+      }
+    ]
+  },
+  {
+    "name": "Valley of Flowers National Park",
+    "type": "National Park",
+    "props": {
+      "Established": "1982"
+    },
+    "links": [
+      {
+        "rel": "state",
+        "to": "Uttarakhand"
+      }
+    ]
+  },
+  {
+    "name": "Kaziranga National Park",
+    "type": "National Park",
+    "props": {
+      "Established": "1954"
+    },
+    "links": [
+      {
+        "rel": "state",
+        "to": "Assam"
+      }
+    ]
+  },
+  {
+    "name": "Orang National Park",
+    "type": "National Park",
+    "props": {
+      "Established": "1999"
+    },
+    "links": [
+      {
+        "rel": "state",
+        "to": "Assam"
+      }
+    ]
+  },
+  {
+    "name": "Dibru-Saikhowa National Park",
+    "type": "National Park",
+    "props": {
+      "Established": "1999"
+    },
+    "links": [
+      {
+        "rel": "state",
+        "to": "Assam"
+      }
+    ]
+  },
+  {
+    "name": "Nameri National Park",
+    "type": "National Park",
+    "props": {
+      "Established": "1998"
+    },
+    "links": [
+      {
+        "rel": "state",
+        "to": "Assam"
+      }
+    ]
+  },
+  {
+    "name": "Clouded Leopard National Park",
+    "type": "National Park",
+    "props": {
+      "Established": "2007"
+    },
+    "links": [
+      {
+        "rel": "state",
+        "to": "Tripura"
+      }
+    ]
+  },
+  {
+    "name": "Betla National Park",
+    "type": "National Park",
+    "props": {
+      "Established": "1989"
+    },
+    "links": [
+      {
+        "rel": "state",
+        "to": "Jharkhand"
+      }
+    ]
+  },
+  {
+    "name": "Vansda National Park",
+    "type": "National Park",
+    "props": {
+      "Established": "1975"
+    },
+    "links": [
+      {
+        "rel": "state",
+        "to": "Gujarat"
+      }
+    ]
+  },
+  {
+    "name": "Marine National Park",
+    "type": "National Park",
+    "props": {
+      "Established": "1982"
+    },
+    "links": [
+      {
+        "rel": "state",
+        "to": "Gujarat"
+      }
+    ]
+  },
+  {
+    "name": "Gir Forest National Park",
+    "type": "National Park",
+    "props": {
+      "Established": "1975"
+    },
+    "links": [
+      {
+        "rel": "state",
+        "to": "Gujarat"
+      }
+    ]
+  },
+  {
+    "name": "Blackbuck National Park",
+    "type": "National Park",
+    "props": {
+      "Established": "1976"
+    },
+    "links": [
+      {
+        "rel": "state",
+        "to": "Gujarat"
+      }
+    ]
+  },
+  {
+    "name": "Rajiv Gandhi National Park",
+    "type": "National Park",
+    "props": {
+      "Established": "2005"
+    },
+    "links": [
+      {
+        "rel": "state",
+        "to": "Andhra Pradesh"
+      }
+    ]
+  },
+  {
+    "name": "Papikonda National Park",
+    "type": "National Park",
+    "props": {
+      "Established": "2008"
+    },
+    "links": [
+      {
+        "rel": "state",
+        "to": "Andhra Pradesh"
+      }
+    ]
+  },
+  {
+    "name": "Sri Venkateswara National Park",
+    "type": "National Park",
+    "props": {
+      "Established": "1989"
+    },
+    "links": [
+      {
+        "rel": "state",
+        "to": "Andhra Pradesh"
+      }
+    ]
+  },
+  {
+    "name": "Namdapha National Park",
+    "type": "National Park",
+    "props": {
+      "Established": "1986"
+    },
+    "links": [
+      {
+        "rel": "state",
+        "to": "Arunachal Pradesh"
+      }
+    ]
+  },
+  {
+    "name": "Mouling National Park",
+    "type": "National Park",
+    "props": {
+      "Established": "1989"
+    },
+    "links": [
+      {
+        "rel": "state",
+        "to": "Arunachal Pradesh"
+      }
+    ]
+  },
+  {
+    "name": "Sultanpur National Park",
+    "type": "National Park",
+    "props": {
+      "Established": "1989"
+    },
+    "links": [
+      {
+        "rel": "state",
+        "to": "Haryana"
+      }
+    ]
+  },
+  {
+    "name": "Bhitarkanika National Park",
+    "type": "National Park",
+    "props": {
+      "Established": "1988"
+    },
+    "links": [
+      {
+        "rel": "state",
+        "to": "Odisha"
+      }
+    ]
+  },
+  {
+    "name": "Simlipal National Park",
+    "type": "National Park",
+    "props": {
+      "Established": "1980"
+    },
+    "links": [
+      {
+        "rel": "state",
+        "to": "Odisha"
+      }
+    ]
+  },
+  {
+    "name": "Sirohi National Park",
+    "type": "National Park",
+    "props": {
+      "Established": "1989"
+    },
+    "links": [
+      {
+        "rel": "state",
+        "to": "Manipur"
+      }
+    ]
+  },
+  {
+    "name": "Mahatma Gandhi Marine National Park",
+    "type": "National Park",
+    "props": {
+      "Established": "1983"
+    },
+    "links": [
+      {
+        "rel": "state",
+        "to": "Andaman and Nicobar Islands"
+      }
+    ]
+  },
+  {
+    "name": "Mount Harriet National Park",
+    "type": "National Park",
+    "props": {
+      "Established": "1987"
+    },
+    "links": [
+      {
+        "rel": "state",
+        "to": "Andaman and Nicobar Islands"
+      }
+    ]
+  },
+  {
+    "name": "North Button Island National Park",
+    "type": "National Park",
+    "props": {
+      "Established": "1987"
+    },
+    "links": [
+      {
+        "rel": "state",
+        "to": "Andaman and Nicobar Islands"
+      }
+    ]
+  },
+  {
+    "name": "Middle Button Island Marine National Park",
+    "type": "National Park",
+    "props": {
+      "Established": "1996"
+    },
+    "links": [
+      {
+        "rel": "state",
+        "to": "Andaman and Nicobar Islands"
+      }
+    ]
+  },
+  {
+    "name": "Rani Jhansi Marine National Park",
+    "type": "National Park",
+    "props": {
+      "Established": "1996"
+    },
+    "links": [
+      {
+        "rel": "state",
+        "to": "Andaman and Nicobar Islands"
+      }
+    ]
+  },
+  {
+    "name": "South Button Island National Park",
+    "type": "National Park",
+    "props": {
+      "Established": "1987"
+    },
+    "links": [
+      {
+        "rel": "state",
+        "to": "Andaman and Nicobar Islands"
+      }
+    ]
+  },
+  {
+    "name": "Campbell Bay National Park",
+    "type": "National Park",
+    "props": {
+      "Established": "1992"
+    },
+    "links": [
+      {
+        "rel": "state",
+        "to": "Andaman and Nicobar Islands"
+      }
+    ]
+  },
+  {
+    "name": "Saddle Peak National Park",
+    "type": "National Park",
+    "props": {
+      "Established": "1992"
+    },
+    "links": [
+      {
+        "rel": "state",
+        "to": "Andaman and Nicobar Islands"
+      }
+    ]
+  },
+  {
+    "name": "Galathea Bay National Park",
+    "type": "National Park",
+    "props": {
+      "Established": "1993"
+    },
+    "links": [
+      {
+        "rel": "state",
+        "to": "Andaman and Nicobar Islands"
+      }
+    ]
+  },
+  {
+    "name": "Ntangki National Park",
+    "type": "National Park",
+    "props": {
+      "Established": "1993"
+    },
+    "links": [
+      {
+        "rel": "state",
+        "to": "Nagaland"
+      }
+    ]
+  },
+  {
+    "name": "Mahavir Harina Vanasthali National Park",
+    "type": "National Park",
+    "props": {
+      "Established": "1994"
+    },
+    "links": [
+      {
+        "rel": "state",
+        "to": "Telangana"
+      }
+    ]
+  },
+  {
+    "name": "Mrugavani National Park",
+    "type": "National Park",
+    "props": {
+      "Established": "1994"
+    },
+    "links": [
+      {
+        "rel": "state",
+        "to": "Telangana"
+      }
+    ]
+  },
+  {
+    "name": "Salim Ali National Park",
+    "type": "National Park",
+    "props": {
+      "Established": "1992"
+    },
+    "links": [
+      {
+        "rel": "state",
+        "to": "Jammu and Kashmir"
+      }
+    ]
+  },
+  {
+    "name": "Dachigam National Park",
+    "type": "National Park",
+    "props": {
+      "Established": "1981"
+    },
+    "links": [
+      {
+        "rel": "state",
+        "to": "Jammu and Kashmir"
+      }
+    ]
+  },
+  {
+    "name": "Kishtwar National Park",
+    "type": "National Park",
+    "props": {
+      "Established": "1981"
+    },
+    "links": [
+      {
+        "rel": "state",
+        "to": "Jammu and Kashmir"
+      }
+    ]
+  },
+  {
+    "name": "Simbalbara National Park",
+    "type": "National Park",
+    "props": {
+      "Established": "2010"
+    },
+    "links": [
+      {
+        "rel": "state",
+        "to": "Himachal Pradesh"
+      }
+    ]
+  },
+  {
+    "name": "Inderkilla National Park",
+    "type": "National Park",
+    "props": {
+      "Established": "2010"
+    },
+    "links": [
+      {
+        "rel": "state",
+        "to": "Himachal Pradesh"
+      }
+    ]
+  },
+  {
+    "name": "Khirganga National Park",
+    "type": "National Park",
+    "props": {
+      "Established": "2010"
+    },
+    "links": [
+      {
+        "rel": "state",
+        "to": "Himachal Pradesh"
+      }
+    ]
+  },
+  {
+    "name": "Bhagwan Mahaveer Mollem National Park",
+    "type": "National Park",
+    "props": {
+      "Established": "1978"
+    },
+    "links": [
+      {
+        "rel": "state",
+        "to": "Goa"
+      }
+    ]
+  },
+  {
+    "name": "Phawngpui Blue Mountain National Park",
+    "type": "National Park",
+    "props": {
+      "Established": "1992"
+    },
+    "links": [
+      {
+        "rel": "state",
+        "to": "Mizoram"
+      }
+    ]
+  },
+  {
+    "name": "Murlen National Park",
+    "type": "National Park",
+    "props": {
+      "Established": "1991"
+    },
+    "links": [
+      {
+        "rel": "state",
+        "to": "Mizoram"
+      }
+    ]
+  },
+  {
+    "name": "Kangchenjunga National Park",
+    "type": "National Park",
+    "props": {
+      "Established": "1977"
+    },
+    "links": [
+      {
+        "rel": "state",
+        "to": "Sikkim"
+      }
+    ]
+  },
+  {
+    "name": "Valmiki National Park",
+    "type": "National Park",
+    "props": {
+      "Established": "1878"
+    },
+    "links": [
+      {
+        "rel": "state",
+        "to": "Bihar"
+      }
+    ]
+  },
+  {
+    "name": "Pin Valley National Park",
+    "type": "National Park",
+    "props": {
+      "Established": "1987"
+    },
+    "links": [
+      {
+        "rel": "state",
+        "to": "Himachal Pradesh"
+      }
+    ]
+  },
+  {
+    "name": "Great Himalayan National Park",
+    "type": "National Park",
+    "props": {
+      "Established": "1984"
+    },
+    "links": [
+      {
+        "rel": "state",
+        "to": "Himachal Pradesh"
+      }
+    ]
+  },
+  {
+    "name": "Indravati National Park",
+    "type": "National Park",
+    "props": {
+      "Established": "1982"
+    },
+    "links": [
+      {
+        "rel": "state",
+        "to": "Chhattisgarh"
+      }
+    ]
+  },
+  {
+    "name": "Guru Ghasidas National Park",
+    "type": "National Park",
+    "props": {
+      "Established": "1981"
+    },
+    "links": [
+      {
+        "rel": "state",
+        "to": "Chhattisgarh"
+      }
+    ]
+  },
+  {
+    "name": "Kanger Valley National Park",
+    "type": "National Park",
+    "props": {
+      "Established": "1982"
+    },
+    "links": [
+      {
+        "rel": "state",
+        "to": "Chhattisgarh"
+      }
+    ]
+  },
+  {
+    "name": "Gir Project",
+    "type": "Conservation Project",
+    "props": {
+      "Year": "1972",
+      "Note": "Created to preserve Asiatic lions"
+    },
+    "links": []
+  },
+  {
+    "name": "Project Tiger",
+    "type": "Conservation Project",
+    "props": {
+      "Year": "1973"
+    },
+    "links": []
+  },
+  {
+    "name": "Project Gharial",
+    "type": "Conservation Project",
+    "props": {
+      "Year": "1974"
+    },
+    "links": []
+  },
+  {
+    "name": "Tortoise Conservation Scheme",
+    "type": "Conservation Project",
+    "props": {
+      "Year": "1975"
+    },
+    "links": []
+  },
+  {
+    "name": "Crocodile Breeding Project",
+    "type": "Conservation Project",
+    "props": {
+      "Year": "1975"
+    },
+    "links": []
+  },
+  {
+    "name": "Project Rhinoceros",
+    "type": "Conservation Project",
+    "props": {
+      "Year": "1987"
+    },
+    "links": []
+  },
+  {
+    "name": "Project Cheetah",
+    "type": "Conservation Project",
+    "props": {
+      "Year": "1987"
+    },
+    "links": []
+  },
+  {
+    "name": "Action Plan for Vulture Conservation (APVC)",
+    "type": "Conservation Project",
+    "props": {
+      "Period": "2020-25"
+    },
+    "links": []
+  },
+  {
+    "name": "Hangul Project",
+    "type": "Conservation Project",
+    "props": {
+      "Year": "1970"
+    },
+    "links": []
+  },
+  {
+    "name": "Project Elephant",
+    "type": "Conservation Project",
+    "props": {
+      "Year": "1992"
+    },
+    "links": []
+  },
+  {
+    "name": "Wild Life Protection Act",
+    "type": "Act",
+    "props": {
+      "Year": "1972"
+    },
+    "links": []
+  },
+  {
+    "name": "Environment Act",
+    "type": "Act",
+    "props": {
+      "Year": "1986"
+    },
+    "links": []
+  },
+  {
+    "name": "Air (Prevention and Control of Pollution) Act",
+    "type": "Act",
+    "props": {
+      "Year": "1981"
+    },
+    "links": []
+  },
+  {
+    "name": "Ozone Protection Act",
+    "type": "Act",
+    "props": {
+      "Year": "1989"
+    },
+    "links": []
+  },
+  {
+    "name": "National Green Tribunal Act",
+    "type": "Act",
+    "props": {
+      "Year": "2010"
+    },
+    "links": []
+  },
+  {
+    "name": "Forest Conservation Act",
+    "type": "Act",
+    "props": {
+      "Year": "1980"
+    },
+    "links": []
+  },
+  {
+    "name": "Water (Prevention and Control of Pollution) Act",
+    "type": "Act",
+    "props": {
+      "Year": "1974"
+    },
+    "links": []
   }
 ]
