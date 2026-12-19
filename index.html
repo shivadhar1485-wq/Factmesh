@@ -1330,7 +1330,10 @@
 
         allNodes.forEach(node => {
             Object.entries(node.props).forEach(([pk, pv]) => {
-                if (pk.toLowerCase() === 'note') return;
+    const keyLow = pk.toLowerCase();
+    if (keyLow === 'note' || keyLow === 'region') return;
+    if (keyLow === 'established' && node.type === 'National Park') return;
+
                 const peerVals = Array.from(new Set(
                     allNodes
                         .filter(o => o.key !== node.key && o.props[pk] && o.props[pk] !== pv)
