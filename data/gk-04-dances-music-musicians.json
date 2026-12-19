@@ -1,0 +1,45 @@
+[
+  {
+    "name": "Sattriya",
+    "type": "Dance",
+    "props": {
+      "Classification": "Classical",
+      "Recognised": "2000",
+      "Founder": "Srimanta Sankardev"
+    },
+    "links": [
+      {
+        "rel": "state",
+        "to": "Assam"
+      }
+    ]
+  },
+  {
+    "name": "Odissi",
+    "type": "Dance",
+    "props": {
+      "Classification": "Classical",
+      "Origin": "Natya Shastra / Odra"
+    },
+    "links": [
+      {
+        "rel": "state",
+        "to": "Odisha"
+      },
+      {
+        "rel": "exponent",
+        "to": "Kelucharan Mohapatra"
+      }
+    ]
+  },
+  {
+    "name": "Assam",
+    "type": "State",
+    "links": [
+      {
+        "rel": "flows through",
+        "to": "Arunachal Pradesh"
+      }
+    ]
+  }
+]
