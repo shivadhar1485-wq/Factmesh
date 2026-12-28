@@ -538,5 +538,743 @@
         "to": "Punjab"
       }
     ]
+  },
+  {
+    "name": "Avani Mata Temple",
+    "type": "Temple",
+    "props": {},
+    "links": [
+      {
+        "rel": "state",
+        "to": "Rajasthan"
+      }
+    ]
+  },
+  {
+    "name": "Osian Temple",
+    "type": "Temple",
+    "props": {},
+    "links": [
+      {
+        "rel": "state",
+        "to": "Rajasthan"
+      }
+    ]
+  },
+  {
+    "name": "Kiradu Temple",
+    "type": "Temple",
+    "props": {},
+    "links": [
+      {
+        "rel": "state",
+        "to": "Rajasthan"
+      }
+    ]
+  },
+  {
+    "name": "Kunjal Mata Temple",
+    "type": "Temple",
+    "props": {},
+    "links": [
+      {
+        "rel": "state",
+        "to": "Rajasthan"
+      }
+    ]
+  },
+  {
+    "name": "Gangamaharani Temple",
+    "type": "Temple",
+    "props": {},
+    "links": [
+      {
+        "rel": "state",
+        "to": "Rajasthan"
+      }
+    ]
+  },
+  {
+    "name": "Garh Ganesh Temple",
+    "type": "Temple",
+    "props": {},
+    "links": [
+      {
+        "rel": "state",
+        "to": "Rajasthan"
+      }
+    ]
+  },
+  {
+    "name": "Karni Mata Temple",
+    "type": "Temple",
+    "props": {},
+    "links": [
+      {
+        "rel": "state",
+        "to": "Rajasthan"
+      }
+    ]
+  },
+  {
+    "name": "Charbhuja Temple",
+    "type": "Temple",
+    "props": {},
+    "links": [
+      {
+        "rel": "state",
+        "to": "Rajasthan"
+      }
+    ]
+  },
+  {
+    "name": "Tanot Rai Mata Temple",
+    "type": "Temple",
+    "props": {},
+    "links": [
+      {
+        "rel": "state",
+        "to": "Rajasthan"
+      }
+    ]
+  },
+  {
+    "name": "Laxman Temple",
+    "type": "Temple",
+    "props": {},
+    "links": [
+      {
+        "rel": "state",
+        "to": "Rajasthan"
+      }
+    ]
+  },
+  {
+    "name": "Brahmaji Temple",
+    "type": "Temple",
+    "props": {},
+    "links": [
+      {
+        "rel": "state",
+        "to": "Rajasthan"
+      }
+    ]
+  },
+  {
+    "name": "Khatushyam Temple",
+    "type": "Temple",
+    "props": {},
+    "links": [
+      {
+        "rel": "state",
+        "to": "Rajasthan"
+      }
+    ]
+  },
+  {
+    "name": "Jeen Mata Temple",
+    "type": "Temple",
+    "props": {},
+    "links": [
+      {
+        "rel": "state",
+        "to": "Rajasthan"
+      }
+    ]
+  },
+  {
+    "name": "Kaila Devi Temple",
+    "type": "Temple",
+    "props": {},
+    "links": [
+      {
+        "rel": "state",
+        "to": "Rajasthan"
+      }
+    ]
+  },
+  {
+    "name": "Balaji Temple",
+    "type": "Temple",
+    "props": {},
+    "links": [
+      {
+        "rel": "state",
+        "to": "Rajasthan"
+      }
+    ]
+  },
+  {
+    "name": "Udaya Mandir",
+    "type": "Temple",
+    "props": {},
+    "links": [
+      {
+        "rel": "state",
+        "to": "Rajasthan"
+      }
+    ]
+  },
+  {
+    "name": "Banke Bihari Temple",
+    "type": "Temple",
+    "props": {},
+    "links": [
+      {
+        "rel": "state",
+        "to": "Uttar Pradesh"
+      }
+    ]
+  },
+  {
+    "name": "Kashi Vishwanath Temple",
+    "type": "Temple",
+    "props": {},
+    "links": [
+      {
+        "rel": "state",
+        "to": "Uttar Pradesh"
+      }
+    ]
+  },
+  {
+    "name": "Dashashwamedh Temple",
+    "type": "Temple",
+    "props": {},
+    "links": [
+      {
+        "rel": "state",
+        "to": "Uttar Pradesh"
+      }
+    ]
+  },
+  {
+    "name": "Rangji Temple",
+    "type": "Temple",
+    "props": {},
+    "links": [
+      {
+        "rel": "state",
+        "to": "Uttar Pradesh"
+      }
+    ]
+  },
+  {
+    "name": "Prem Mandir",
+    "type": "Temple",
+    "props": {},
+    "links": [
+      {
+        "rel": "state",
+        "to": "Uttar Pradesh"
+      }
+    ]
+  },
+  {
+    "name": "Bade Hanuman Temple",
+    "type": "Temple",
+    "props": {},
+    "links": [
+      {
+        "rel": "state",
+        "to": "Uttar Pradesh"
+      }
+    ]
+  },
+  {
+    "name": "Man Kameshwar Temple",
+    "type": "Temple",
+    "props": {},
+    "links": [
+      {
+        "rel": "state",
+        "to": "Uttar Pradesh"
+      }
+    ]
+  },
+  {
+    "name": "Ramjanmabhoomi Temple",
+    "type": "Temple",
+    "props": {},
+    "links": [
+      {
+        "rel": "state",
+        "to": "Uttar Pradesh"
+      }
+    ]
+  },
+  {
+    "name": "Hanumangarhi",
+    "type": "Temple",
+    "props": {},
+    "links": [
+      {
+        "rel": "state",
+        "to": "Uttar Pradesh"
+      }
+    ]
+  },
+  {
+    "name": "Bharat Milap Temple",
+    "type": "Temple",
+    "props": {},
+    "links": [
+      {
+        "rel": "state",
+        "to": "Uttar Pradesh"
+      }
+    ]
+  },
+  {
+    "name": "Ashtabhuja Temple",
+    "type": "Temple",
+    "props": {},
+    "links": [
+      {
+        "rel": "state",
+        "to": "Uttar Pradesh"
+      }
+    ]
+  },
+  {
+    "name": "Gaurakshanath Temple",
+    "type": "Temple",
+    "props": {},
+    "links": [
+      {
+        "rel": "state",
+        "to": "Uttar Pradesh"
+      }
+    ]
+  },
+  {
+    "name": "Bharat Mata Temple",
+    "type": "Temple",
+    "props": {},
+    "links": [
+      {
+        "rel": "state",
+        "to": "Uttar Pradesh"
+      }
+    ]
+  },
+  {
+    "name": "Devi Patan Temple",
+    "type": "Temple",
+    "props": {},
+    "links": [
+      {
+        "rel": "state",
+        "to": "Uttar Pradesh"
+      }
+    ]
+  },
+  {
+    "name": "Mahabodhi Temple",
+    "type": "Temple",
+    "props": {},
+    "links": [
+      {
+        "rel": "state",
+        "to": "Bihar"
+      }
+    ]
+  },
+  {
+    "name": "Vishnupad Temple",
+    "type": "Temple",
+    "props": {},
+    "links": [
+      {
+        "rel": "state",
+        "to": "Bihar"
+      }
+    ]
+  },
+  {
+    "name": "Mithila Shakti Peeth Temple",
+    "type": "Temple",
+    "props": {},
+    "links": [
+      {
+        "rel": "state",
+        "to": "Bihar"
+      }
+    ]
+  },
+  {
+    "name": "Ashok Dham Temple",
+    "type": "Temple",
+    "props": {},
+    "links": [
+      {
+        "rel": "state",
+        "to": "Bihar"
+      }
+    ]
+  },
+  {
+    "name": "Jal Mandir",
+    "type": "Temple",
+    "props": {},
+    "links": [
+      {
+        "rel": "state",
+        "to": "Bihar"
+      }
+    ]
+  },
+  {
+    "name": "Sumera Sun Temple",
+    "type": "Temple",
+    "props": {},
+    "links": [
+      {
+        "rel": "state",
+        "to": "Bihar"
+      }
+    ]
+  },
+  {
+    "name": "Virat Ramayana Temple",
+    "type": "Temple",
+    "props": {},
+    "links": [
+      {
+        "rel": "state",
+        "to": "Bihar"
+      }
+    ]
+  },
+  {
+    "name": "Omkareshwar Temple",
+    "type": "Temple",
+    "props": {},
+    "links": [
+      {
+        "rel": "state",
+        "to": "Madhya Pradesh"
+      }
+    ]
+  },
+  {
+    "name": "Mahakaleshwar Jyotirlinga",
+    "type": "Temple",
+    "props": {},
+    "links": [
+      {
+        "rel": "state",
+        "to": "Madhya Pradesh"
+      }
+    ]
+  },
+  {
+    "name": "Chaturbhuj Temple",
+    "type": "Temple",
+    "props": {},
+    "links": [
+      {
+        "rel": "state",
+        "to": "Madhya Pradesh"
+      }
+    ]
+  },
+  {
+    "name": "Chausath Yogini Temple",
+    "type": "Temple",
+    "props": {},
+    "links": [
+      {
+        "rel": "state",
+        "to": "Madhya Pradesh"
+      }
+    ]
+  },
+  {
+    "name": "Bada Ganesh Temple",
+    "type": "Temple",
+    "props": {},
+    "links": [
+      {
+        "rel": "state",
+        "to": "Madhya Pradesh"
+      }
+    ]
+  },
+  {
+    "name": "Annapurna Devi Temple",
+    "type": "Temple",
+    "props": {},
+    "links": [
+      {
+        "rel": "state",
+        "to": "Madhya Pradesh"
+      }
+    ]
+  },
+  {
+    "name": "Kaal Bhairav Temple",
+    "type": "Temple",
+    "props": {},
+    "links": [
+      {
+        "rel": "state",
+        "to": "Madhya Pradesh"
+      }
+    ]
+  },
+  {
+    "name": "Danteshwari Temple",
+    "type": "Temple",
+    "props": {},
+    "links": [
+      {
+        "rel": "state",
+        "to": "Chhattisgarh"
+      }
+    ]
+  },
+  {
+    "name": "Chandrahasini Temple",
+    "type": "Temple",
+    "props": {},
+    "links": [
+      {
+        "rel": "state",
+        "to": "Chhattisgarh"
+      }
+    ]
+  },
+  {
+    "name": "Banjari Mata Temple",
+    "type": "Temple",
+    "props": {},
+    "links": [
+      {
+        "rel": "state",
+        "to": "Chhattisgarh"
+      }
+    ]
+  },
+  {
+    "name": "Maa Bamleshwari Devi Temple",
+    "type": "Temple",
+    "props": {},
+    "links": [
+      {
+        "rel": "state",
+        "to": "Chhattisgarh"
+      }
+    ]
+  },
+  {
+    "name": "Bhoramdev Temple",
+    "type": "Temple",
+    "props": {
+      "District": "Kabirdham"
+    },
+    "links": [
+      {
+        "rel": "state",
+        "to": "Chhattisgarh"
+      }
+    ]
+  },
+  {
+    "name": "Vaidyanath Temple",
+    "type": "Temple",
+    "props": {},
+    "links": [
+      {
+        "rel": "state",
+        "to": "Jharkhand"
+      }
+    ]
+  },
+  {
+    "name": "Harihar Dham Temple",
+    "type": "Temple",
+    "props": {},
+    "links": [
+      {
+        "rel": "state",
+        "to": "Jharkhand"
+      }
+    ]
+  },
+  {
+    "name": "Deori Temple",
+    "type": "Temple",
+    "props": {},
+    "links": [
+      {
+        "rel": "state",
+        "to": "Jharkhand"
+      }
+    ]
+  },
+  {
+    "name": "Kauleshwari Temple",
+    "type": "Temple",
+    "props": {},
+    "links": [
+      {
+        "rel": "state",
+        "to": "Jharkhand"
+      }
+    ]
+  },
+  {
+    "name": "Naulakha Temple",
+    "type": "Temple",
+    "props": {},
+    "links": [
+      {
+        "rel": "state",
+        "to": "Jharkhand"
+      }
+    ]
+  },
+  {
+    "name": "Tapovan Temple",
+    "type": "Temple",
+    "props": {},
+    "links": [
+      {
+        "rel": "state",
+        "to": "Jharkhand"
+      }
+    ]
+  },
+  {
+    "name": "Haldighati Temple",
+    "type": "Temple",
+    "props": {},
+    "links": [
+      {
+        "rel": "state",
+        "to": "Jharkhand"
+      }
+    ]
+  },
+  {
+    "name": "Ugratara Temple",
+    "type": "Temple",
+    "props": {},
+    "links": [
+      {
+        "rel": "state",
+        "to": "Jharkhand"
+      }
+    ]
+  },
+  {
+    "name": "Meenakshi Temple",
+    "type": "Temple",
+    "props": {
+      "Built_By": "Pandya Ruler"
+    },
+    "links": [
+      {
+        "rel": "state",
+        "to": "Tamil Nadu"
+      }
+    ]
+  },
+  {
+    "name": "Brihadeswara Temple",
+    "type": "Temple",
+    "props": {
+      "Built_By": "Rajaraja Chola"
+    },
+    "links": [
+      {
+        "rel": "state",
+        "to": "Tamil Nadu"
+      }
+    ]
+  },
+  {
+    "name": "Sripuram Golden Temple (Lakshmi)",
+    "type": "Temple",
+    "props": {
+      "Built_By": "Chola Ruler"
+    },
+    "links": [
+      {
+        "rel": "state",
+        "to": "Tamil Nadu"
+      }
+    ]
+  },
+  {
+    "name": "Ekambareswara Temple",
+    "type": "Temple",
+    "props": {},
+    "links": [
+      {
+        "rel": "state",
+        "to": "Tamil Nadu"
+      }
+    ]
+  },
+  {
+    "name": "Mahabalipuram Temple",
+    "type": "Temple",
+    "props": {
+      "Built_By": "Narasimha Varman II"
+    },
+    "links": [
+      {
+        "rel": "state",
+        "to": "Tamil Nadu"
+      }
+    ]
+  },
+  {
+    "name": "Gangaikondacholapuram Temple",
+    "type": "Temple",
+    "props": {
+      "Built_By": "Rajendra Chola First"
+    },
+    "links": [
+      {
+        "rel": "state",
+        "to": "Tamil Nadu"
+      }
+    ]
+  },
+  {
+    "name": "Nellaiappar Temple",
+    "type": "Temple",
+    "props": {},
+    "links": [
+      {
+        "rel": "state",
+        "to": "Tamil Nadu"
+      }
+    ]
+  },
+  {
+    "name": "Ranganatha Swamy Temple",
+    "type": "Temple",
+    "props": {},
+    "links": [
+      {
+        "rel": "state",
+        "to": "Tamil Nadu"
+      }
+    ]
+  },
+  {
+    "name": "Airavateswara Temple",
+    "type": "Temple",
+    "props": {},
+    "links": [
+      {
+        "rel": "state",
+        "to": "Tamil Nadu"
+      }
+    ]
   }
 ]
