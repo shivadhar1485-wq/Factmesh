@@ -1,0 +1,561 @@
+[
+  {
+    "name": "Central Drug Research Institute",
+    "type": "Research Institute",
+    "props": {
+      "City": "Lucknow"
+    },
+    "links": [
+      {
+        "rel": "state",
+        "to": "Uttar Pradesh"
+      }
+    ]
+  },
+  {
+    "name": "Indian Meteorological Institute",
+    "type": "Research Institute",
+    "props": {
+      "City": "New Delhi"
+    },
+    "links": [
+      {
+        "rel": "state",
+        "to": "New Delhi"
+      }
+    ]
+  },
+  {
+    "name": "Indian Institute of Pulses Research",
+    "type": "Research Institute",
+    "props": {
+      "City": "Kanpur"
+    },
+    "links": [
+      {
+        "rel": "state",
+        "to": "Uttar Pradesh"
+      }
+    ]
+  },
+  {
+    "name": "National Dairy Research Institute",
+    "type": "Research Institute",
+    "props": {
+      "City": "Karnal"
+    },
+    "links": [
+      {
+        "rel": "state",
+        "to": "Haryana"
+      }
+    ]
+  },
+  {
+    "name": "National Rice Research Institute",
+    "type": "Research Institute",
+    "props": {
+      "City": "Cuttack"
+    },
+    "links": [
+      {
+        "rel": "state",
+        "to": "Odisha"
+      }
+    ]
+  },
+  {
+    "name": "Central Institute of Mining and Fuel Research",
+    "type": "Research Institute",
+    "props": {
+      "City": "Dhanbad"
+    },
+    "links": [
+      {
+        "rel": "state",
+        "to": "Jharkhand"
+      }
+    ]
+  },
+  {
+    "name": "Indian Institute of Soil Science",
+    "type": "Research Institute",
+    "props": {
+      "City": "Bhopal"
+    },
+    "links": [
+      {
+        "rel": "state",
+        "to": "Madhya Pradesh"
+      }
+    ]
+  },
+  {
+    "name": "Central Sugarcane Research Institute",
+    "type": "Research Institute",
+    "props": {
+      "City": "Coimbatore"
+    },
+    "links": [
+      {
+        "rel": "state",
+        "to": "Tamil Nadu"
+      }
+    ]
+  },
+  {
+    "name": "Central Leather Research Institute",
+    "type": "Research Institute",
+    "props": {
+      "City": "Chennai"
+    },
+    "links": [
+      {
+        "rel": "state",
+        "to": "Tamil Nadu"
+      }
+    ]
+  },
+  {
+    "name": "Central Tobacco Research Institute",
+    "type": "Research Institute",
+    "props": {
+      "City": "Rajahmundry"
+    },
+    "links": [
+      {
+        "rel": "state",
+        "to": "Andhra Pradesh"
+      }
+    ]
+  },
+  {
+    "name": "All India Institute of Medical Sciences",
+    "type": "Research Institute",
+    "props": {
+      "City": "New Delhi"
+    },
+    "links": [
+      {
+        "rel": "state",
+        "to": "New Delhi"
+      }
+    ]
+  },
+  {
+    "name": "Indian Agricultural Research Institute",
+    "type": "Research Institute",
+    "props": {
+      "City": "New Delhi"
+    },
+    "links": [
+      {
+        "rel": "state",
+        "to": "New Delhi"
+      }
+    ]
+  },
+  {
+    "name": "Bhabha Atomic Research Centre",
+    "type": "Research Institute",
+    "props": {
+      "City": "Trombay"
+    },
+    "links": [
+      {
+        "rel": "state",
+        "to": "Maharashtra"
+      }
+    ]
+  },
+  {
+    "name": "Indian Institute of Petroleum",
+    "type": "Research Institute",
+    "props": {
+      "City": "Dehradun"
+    },
+    "links": [
+      {
+        "rel": "state",
+        "to": "Uttarakhand"
+      }
+    ]
+  },
+  {
+    "name": "Central Potato Research Institute",
+    "type": "Research Institute",
+    "props": {
+      "City": "Shimla"
+    },
+    "links": [
+      {
+        "rel": "state",
+        "to": "Himachal Pradesh"
+      }
+    ]
+  },
+  {
+    "name": "National Metallurgy Laboratory",
+    "type": "Research Institute",
+    "props": {
+      "City": "Jamshedpur"
+    },
+    "links": [
+      {
+        "rel": "state",
+        "to": "Jharkhand"
+      }
+    ]
+  },
+  {
+    "name": "Indian Veterinary Research Institute",
+    "type": "Research Institute",
+    "props": {
+      "City": "Izzatnagar (Bareilly)"
+    },
+    "links": [
+      {
+        "rel": "state",
+        "to": "Uttar Pradesh"
+      }
+    ]
+  },
+  {
+    "name": "Survey of India",
+    "type": "Research Institute",
+    "props": {
+      "City": "Dehradun"
+    },
+    "links": [
+      {
+        "rel": "state",
+        "to": "Uttarakhand"
+      }
+    ]
+  },
+  {
+    "name": "National Environmental Engineering Research Institute",
+    "type": "Research Institute",
+    "props": {
+      "City": "Nagpur"
+    },
+    "links": [
+      {
+        "rel": "state",
+        "to": "Maharashtra"
+      }
+    ]
+  },
+  {
+    "name": "Central Research Institute for Jute and Allied Fibers",
+    "type": "Research Institute",
+    "props": {
+      "City": "Kolkata"
+    },
+    "links": [
+      {
+        "rel": "state",
+        "to": "West Bengal"
+      }
+    ]
+  },
+  {
+    "name": "Centre for DNA Fingerprinting and Diagnostics (CDFD)",
+    "type": "Research Institute",
+    "props": {
+      "City": "Hyderabad"
+    },
+    "links": [
+      {
+        "rel": "state",
+        "to": "Telangana"
+      }
+    ]
+  },
+  {
+    "name": "Archaeological Survey of India",
+    "type": "Research Institute",
+    "props": {
+      "City": "New Delhi"
+    },
+    "links": [
+      {
+        "rel": "state",
+        "to": "New Delhi"
+      }
+    ]
+  },
+  {
+    "name": "Industrial Toxicology Research Institute",
+    "type": "Research Institute",
+    "props": {
+      "City": "Lucknow"
+    },
+    "links": [
+      {
+        "rel": "state",
+        "to": "Uttar Pradesh"
+      }
+    ]
+  },
+  {
+    "name": "Central Salt and Marine Chemical Research Institute",
+    "type": "Research Institute",
+    "props": {
+      "City": "Bhavnagar"
+    },
+    "links": [
+      {
+        "rel": "state",
+        "to": "Gujarat"
+      }
+    ]
+  },
+  {
+    "name": "Ahmedabad Textile Industry's Research Association",
+    "type": "Research Institute",
+    "props": {
+      "City": "Ahmedabad"
+    },
+    "links": [
+      {
+        "rel": "state",
+        "to": "Gujarat"
+      }
+    ]
+  },
+  {
+    "name": "National Institute of Malaria Research",
+    "type": "Research Institute",
+    "props": {
+      "City": "New Delhi"
+    },
+    "links": [
+      {
+        "rel": "state",
+        "to": "New Delhi"
+      }
+    ]
+  },
+  {
+    "name": "Forest Research Institute (FRI)",
+    "type": "Research Institute",
+    "props": {
+      "City": "Dehradun"
+    },
+    "links": [
+      {
+        "rel": "state",
+        "to": "Uttarakhand"
+      }
+    ]
+  },
+  {
+    "name": "National Geophysical Research Institute",
+    "type": "Research Institute",
+    "props": {
+      "City": "Hyderabad"
+    },
+    "links": [
+      {
+        "rel": "state",
+        "to": "Telangana"
+      }
+    ]
+  },
+  {
+    "name": "Central Building Research Institute",
+    "type": "Research Institute",
+    "props": {
+      "City": "Roorkee"
+    },
+    "links": [
+      {
+        "rel": "state",
+        "to": "Uttarakhand"
+      }
+    ]
+  },
+  {
+    "name": "Central Road Research Institute",
+    "type": "Research Institute",
+    "props": {
+      "City": "New Delhi"
+    },
+    "links": [
+      {
+        "rel": "state",
+        "to": "New Delhi"
+      }
+    ]
+  },
+  {
+    "name": "National Brain Research Centre",
+    "type": "Research Institute",
+    "props": {
+      "City": "Gurgaon"
+    },
+    "links": [
+      {
+        "rel": "state",
+        "to": "Haryana"
+      }
+    ]
+  },
+  {
+    "name": "Central Water and Power Research Station",
+    "type": "Research Institute",
+    "props": {
+      "City": "Khadakwasla (Pune)"
+    },
+    "links": [
+      {
+        "rel": "state",
+        "to": "Maharashtra"
+      }
+    ]
+  },
+  {
+    "name": "Diesel Locomotive Works",
+    "type": "Research Institute",
+    "props": {
+      "City": "Varanasi"
+    },
+    "links": [
+      {
+        "rel": "state",
+        "to": "Uttar Pradesh"
+      }
+    ]
+  },
+  {
+    "name": "India Meteorological Department",
+    "type": "Research Institute",
+    "props": {
+      "City": "New Delhi"
+    },
+    "links": [
+      {
+        "rel": "state",
+        "to": "New Delhi"
+      }
+    ]
+  },
+  {
+    "name": "Central Coconut Research Institute",
+    "type": "Research Institute",
+    "props": {
+      "City": "Kasaragod"
+    },
+    "links": [
+      {
+        "rel": "state",
+        "to": "Kerala"
+      }
+    ]
+  },
+  {
+    "name": "Central Food Technological Research Institute",
+    "type": "Research Institute",
+    "props": {
+      "City": "Mysore"
+    },
+    "links": [
+      {
+        "rel": "state",
+        "to": "Karnataka"
+      }
+    ]
+  },
+  {
+    "name": "Raman Research Institute",
+    "type": "Research Institute",
+    "props": {
+      "City": "Bangalore"
+    },
+    "links": [
+      {
+        "rel": "state",
+        "to": "Karnataka"
+      }
+    ]
+  },
+  {
+    "name": "Central Institute for Research on Cattle (CIRC)",
+    "type": "Research Institute",
+    "props": {
+      "City": "Meerut"
+    },
+    "links": [
+      {
+        "rel": "state",
+        "to": "Uttar Pradesh"
+      }
+    ]
+  },
+  {
+    "name": "National Sugar Institute",
+    "type": "Research Institute",
+    "props": {
+      "City": "Kanpur"
+    },
+    "links": [
+      {
+        "rel": "state",
+        "to": "Uttar Pradesh"
+      }
+    ]
+  },
+  {
+    "name": "National Highways Authority of India",
+    "type": "Research Institute",
+    "props": {
+      "City": "New Delhi"
+    },
+    "links": [
+      {
+        "rel": "state",
+        "to": "New Delhi"
+      }
+    ]
+  },
+  {
+    "name": "Indian Institute of Geomagnetism (IIG)",
+    "type": "Research Institute",
+    "props": {
+      "City": "Mumbai"
+    },
+    "links": [
+      {
+        "rel": "state",
+        "to": "Maharashtra"
+      }
+    ]
+  },
+  {
+    "name": "National Botanical Research Institute",
+    "type": "Research Institute",
+    "props": {
+      "City": "Lucknow"
+    },
+    "links": [
+      {
+        "rel": "state",
+        "to": "Uttar Pradesh"
+      }
+    ]
+  },
+  {
+    "name": "High Altitude Research Laboratory (HARL)",
+    "type": "Research Institute",
+    "props": {
+      "City": "Gulmarg"
+    },
+    "links": [
+      {
+        "rel": "state",
+        "to": "Jammu and Kashmir"
+      }
+    ]
+  }
+]
