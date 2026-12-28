@@ -1,0 +1,617 @@
+[
+  {
+    "name": "Agra Fort",
+    "type": "UNESCO Site",
+    "props": {
+      "UNESCO_Year": "1983",
+      "Category": "Cultural",
+      "Note": "Among the first UNESCO sites in India"
+    },
+    "links": [
+      {
+        "rel": "state",
+        "to": "Uttar Pradesh"
+      }
+    ]
+  },
+  {
+    "name": "Taj Mahal",
+    "type": "UNESCO Site",
+    "props": {
+      "UNESCO_Year": "1983",
+      "Category": "Cultural",
+      "Note": "Among the first UNESCO sites in India"
+    },
+    "links": [
+      {
+        "rel": "state",
+        "to": "Uttar Pradesh"
+      }
+    ]
+  },
+  {
+    "name": "Fatehpur Sikri",
+    "type": "UNESCO Site",
+    "props": {
+      "UNESCO_Year": "1986",
+      "Category": "Cultural"
+    },
+    "links": [
+      {
+        "rel": "state",
+        "to": "Uttar Pradesh"
+      }
+    ]
+  },
+  {
+    "name": "Ajanta Caves",
+    "type": "UNESCO Site",
+    "props": {
+      "UNESCO_Year": "1983",
+      "Category": "Cultural",
+      "Note": "Among the first UNESCO sites in India"
+    },
+    "links": [
+      {
+        "rel": "state",
+        "to": "Maharashtra"
+      }
+    ]
+  },
+  {
+    "name": "Ellora Caves",
+    "type": "UNESCO Site",
+    "props": {
+      "UNESCO_Year": "1983",
+      "Category": "Cultural",
+      "Note": "First declared World Heritage Site in India (with Ajanta, Agra Fort, Taj Mahal)"
+    },
+    "links": [
+      {
+        "rel": "state",
+        "to": "Maharashtra"
+      }
+    ]
+  },
+  {
+    "name": "Elephanta Caves",
+    "type": "UNESCO Site",
+    "props": {
+      "UNESCO_Year": "1987",
+      "Category": "Cultural"
+    },
+    "links": [
+      {
+        "rel": "state",
+        "to": "Maharashtra"
+      }
+    ]
+  },
+  {
+    "name": "Chhatrapati Shivaji Terminus",
+    "type": "UNESCO Site",
+    "props": {
+      "UNESCO_Year": "2004",
+      "Category": "Cultural"
+    },
+    "links": [
+      {
+        "rel": "state",
+        "to": "Maharashtra"
+      }
+    ]
+  },
+  {
+    "name": "Khajuraho Group of Monuments",
+    "type": "UNESCO Site",
+    "props": {
+      "UNESCO_Year": "1986",
+      "Category": "Cultural"
+    },
+    "links": [
+      {
+        "rel": "state",
+        "to": "Madhya Pradesh"
+      }
+    ]
+  },
+  {
+    "name": "Sanchi Buddhist Monuments",
+    "type": "UNESCO Site",
+    "props": {
+      "UNESCO_Year": "1989",
+      "Category": "Cultural"
+    },
+    "links": [
+      {
+        "rel": "state",
+        "to": "Madhya Pradesh"
+      }
+    ]
+  },
+  {
+    "name": "Bhimbetka Caves",
+    "type": "UNESCO Site",
+    "props": {
+      "UNESCO_Year": "2003",
+      "Category": "Cultural"
+    },
+    "links": [
+      {
+        "rel": "state",
+        "to": "Madhya Pradesh"
+      }
+    ]
+  },
+  {
+    "name": "Western Ghats",
+    "type": "UNESCO Site",
+    "props": {
+      "UNESCO_Year": "2012",
+      "Category": "Natural"
+    },
+    "links": [
+      {
+        "rel": "state",
+        "to": "Karnataka"
+      },
+      {
+        "rel": "state",
+        "to": "Kerala"
+      },
+      {
+        "rel": "state",
+        "to": "Tamil Nadu"
+      },
+      {
+        "rel": "state",
+        "to": "Maharashtra"
+      }
+    ]
+  },
+  {
+    "name": "Kaziranga National Park",
+    "type": "UNESCO Site",
+    "props": {
+      "UNESCO_Year": "1985",
+      "Category": "Natural"
+    },
+    "links": [
+      {
+        "rel": "state",
+        "to": "Assam"
+      }
+    ]
+  },
+  {
+    "name": "The Moidams of Assam",
+    "type": "UNESCO Site",
+    "props": {
+      "UNESCO_Year": "2024",
+      "Category": "Cultural",
+      "Note": "43rd UNESCO site in India"
+    },
+    "links": [
+      {
+        "rel": "state",
+        "to": "Assam"
+      }
+    ]
+  },
+  {
+    "name": "Manas Wildlife Sanctuary",
+    "type": "UNESCO Site",
+    "props": {
+      "UNESCO_Year": "1985",
+      "Category": "Natural"
+    },
+    "links": [
+      {
+        "rel": "state",
+        "to": "Assam"
+      }
+    ]
+  },
+  {
+    "name": "Nanda Devi and Valley of Flowers National Park",
+    "type": "UNESCO Site",
+    "props": {
+      "UNESCO_Year": "1988, 2005",
+      "Category": "Natural"
+    },
+    "links": [
+      {
+        "rel": "state",
+        "to": "Uttarakhand"
+      }
+    ]
+  },
+  {
+    "name": "Great Himalayan National Park",
+    "type": "UNESCO Site",
+    "props": {
+      "UNESCO_Year": "2014",
+      "Category": "Natural"
+    },
+    "links": [
+      {
+        "rel": "state",
+        "to": "Himachal Pradesh"
+      }
+    ]
+  },
+  {
+    "name": "Humayun's Tomb",
+    "type": "UNESCO Site",
+    "props": {
+      "UNESCO_Year": "1993",
+      "Category": "Cultural"
+    },
+    "links": [
+      {
+        "rel": "state",
+        "to": "Delhi"
+      }
+    ]
+  },
+  {
+    "name": "Qutub Minar and its Monuments",
+    "type": "UNESCO Site",
+    "props": {
+      "UNESCO_Year": "1993",
+      "Category": "Cultural"
+    },
+    "links": [
+      {
+        "rel": "state",
+        "to": "Delhi"
+      }
+    ]
+  },
+  {
+    "name": "Red Fort Complex",
+    "type": "UNESCO Site",
+    "props": {
+      "UNESCO_Year": "2007",
+      "Category": "Cultural"
+    },
+    "links": [
+      {
+        "rel": "state",
+        "to": "Delhi"
+      }
+    ]
+  },
+  {
+    "name": "Konark Sun Temple",
+    "type": "UNESCO Site",
+    "props": {
+      "UNESCO_Year": "1984",
+      "Category": "Cultural"
+    },
+    "links": [
+      {
+        "rel": "state",
+        "to": "Odisha"
+      }
+    ]
+  },
+  {
+    "name": "Churches and Convents of Goa",
+    "type": "UNESCO Site",
+    "props": {
+      "UNESCO_Year": "1986",
+      "Category": "Cultural"
+    },
+    "links": [
+      {
+        "rel": "state",
+        "to": "Goa"
+      }
+    ]
+  },
+  {
+    "name": "Group of Monuments at Mahabalipuram",
+    "type": "UNESCO Site",
+    "props": {
+      "UNESCO_Year": "1984",
+      "Category": "Cultural"
+    },
+    "links": [
+      {
+        "rel": "state",
+        "to": "Tamil Nadu"
+      }
+    ]
+  },
+  {
+    "name": "Great Living Chola Temples",
+    "type": "UNESCO Site",
+    "props": {
+      "UNESCO_Year": "1987",
+      "Category": "Cultural"
+    },
+    "links": [
+      {
+        "rel": "state",
+        "to": "Tamil Nadu"
+      }
+    ]
+  },
+  {
+    "name": "Group of Monuments at Hampi",
+    "type": "UNESCO Site",
+    "props": {
+      "UNESCO_Year": "1986",
+      "Category": "Cultural"
+    },
+    "links": [
+      {
+        "rel": "state",
+        "to": "Karnataka"
+      }
+    ]
+  },
+  {
+    "name": "Hoysala Temple",
+    "type": "UNESCO Site",
+    "props": {
+      "UNESCO_Year": "2023",
+      "Category": "Cultural"
+    },
+    "links": [
+      {
+        "rel": "state",
+        "to": "Karnataka"
+      }
+    ]
+  },
+  {
+    "name": "Group of Monuments at Pattadakal",
+    "type": "UNESCO Site",
+    "props": {
+      "UNESCO_Year": "1987",
+      "Category": "Cultural"
+    },
+    "links": [
+      {
+        "rel": "state",
+        "to": "Karnataka"
+      }
+    ]
+  },
+  {
+    "name": "Champaner-Pavagadh Archaeological Park",
+    "type": "UNESCO Site",
+    "props": {
+      "UNESCO_Year": "2004",
+      "Category": "Cultural"
+    },
+    "links": [
+      {
+        "rel": "state",
+        "to": "Gujarat"
+      }
+    ]
+  },
+  {
+    "name": "Rani Ki Vav (Patan)",
+    "type": "UNESCO Site",
+    "props": {
+      "UNESCO_Year": "2014",
+      "Category": "Cultural"
+    },
+    "links": [
+      {
+        "rel": "state",
+        "to": "Gujarat"
+      }
+    ]
+  },
+  {
+    "name": "Dholavira (City of Harappa)",
+    "type": "UNESCO Site",
+    "props": {
+      "UNESCO_Year": "2021",
+      "Category": "Cultural"
+    },
+    "links": [
+      {
+        "rel": "state",
+        "to": "Gujarat"
+      }
+    ]
+  },
+  {
+    "name": "Historic City of Ahmadabad",
+    "type": "UNESCO Site",
+    "props": {
+      "UNESCO_Year": "2017",
+      "Category": "Cultural"
+    },
+    "links": [
+      {
+        "rel": "state",
+        "to": "Gujarat"
+      }
+    ]
+  },
+  {
+    "name": "Mahabodhi Temple (Bodh Gaya)",
+    "type": "UNESCO Site",
+    "props": {
+      "UNESCO_Year": "2002",
+      "Category": "Cultural"
+    },
+    "links": [
+      {
+        "rel": "state",
+        "to": "Bihar"
+      }
+    ]
+  },
+  {
+    "name": "Archaeological Site of Nalanda Mahavihara (Nalanda University)",
+    "type": "UNESCO Site",
+    "props": {
+      "UNESCO_Year": "2016",
+      "Category": "Cultural"
+    },
+    "links": [
+      {
+        "rel": "state",
+        "to": "Bihar"
+      }
+    ]
+  },
+  {
+    "name": "Keoladeo National Park",
+    "type": "UNESCO Site",
+    "props": {
+      "UNESCO_Year": "1985",
+      "Category": "Natural"
+    },
+    "links": [
+      {
+        "rel": "state",
+        "to": "Rajasthan"
+      }
+    ]
+  },
+  {
+    "name": "Jantar Mantar",
+    "type": "UNESCO Site",
+    "props": {
+      "UNESCO_Year": "2010",
+      "Category": "Cultural"
+    },
+    "links": [
+      {
+        "rel": "state",
+        "to": "Rajasthan"
+      }
+    ]
+  },
+  {
+    "name": "Hill Forts of Rajasthan",
+    "type": "UNESCO Site",
+    "props": {
+      "UNESCO_Year": "2013",
+      "Category": "Cultural"
+    },
+    "links": [
+      {
+        "rel": "state",
+        "to": "Rajasthan"
+      }
+    ]
+  },
+  {
+    "name": "The Pink City, Jaipur",
+    "type": "UNESCO Site",
+    "props": {
+      "UNESCO_Year": "2019",
+      "Category": "Cultural"
+    },
+    "links": [
+      {
+        "rel": "state",
+        "to": "Rajasthan"
+      }
+    ]
+  },
+  {
+    "name": "Sundarbans National Park",
+    "type": "UNESCO Site",
+    "props": {
+      "UNESCO_Year": "1987",
+      "Category": "Natural"
+    },
+    "links": [
+      {
+        "rel": "state",
+        "to": "West Bengal"
+      }
+    ]
+  },
+  {
+    "name": "Shantiniketan",
+    "type": "UNESCO Site",
+    "props": {
+      "UNESCO_Year": "2023",
+      "Category": "Cultural"
+    },
+    "links": [
+      {
+        "rel": "state",
+        "to": "West Bengal"
+      }
+    ]
+  },
+  {
+    "name": "Kangchenjunga National Park",
+    "type": "UNESCO Site",
+    "props": {
+      "UNESCO_Year": "2016",
+      "Category": "Mixed",
+      "Note": "Only mixed World Heritage Site in India"
+    },
+    "links": [
+      {
+        "rel": "state",
+        "to": "Sikkim"
+      }
+    ]
+  },
+  {
+    "name": "Kakatiya Rudreshwara (Ramappa) Temple",
+    "type": "UNESCO Site",
+    "props": {
+      "UNESCO_Year": "2021",
+      "Category": "Cultural"
+    },
+    "links": [
+      {
+        "rel": "state",
+        "to": "Telangana"
+      }
+    ]
+  },
+  {
+    "name": "Capitol Complex",
+    "type": "UNESCO Site",
+    "props": {
+      "UNESCO_Year": "2016",
+      "Category": "Cultural"
+    },
+    "links": [
+      {
+        "rel": "state",
+        "to": "Chandigarh"
+      }
+    ]
+  },
+  {
+    "name": "Mountain Railways of India",
+    "type": "UNESCO Site",
+    "props": {
+      "UNESCO_Year": "1999",
+      "Category": "Cultural",
+      "Includes": "Darjeeling Himalayan, Nilgiri Mountain, and Kalka-Shimla Railways"
+    },
+    "links": [
+      {
+        "rel": "state",
+        "to": "Himachal Pradesh"
+      },
+      {
+        "rel": "state",
+        "to": "Tamil Nadu"
+      },
+      {
+        "rel": "state",
+        "to": "West Bengal"
+      }
+    ]
+  }
+]
