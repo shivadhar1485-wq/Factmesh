@@ -1,0 +1,542 @@
+[
+  {
+    "name": "Akshardham Temple",
+    "type": "Temple",
+    "props": {},
+    "links": [
+      {
+        "rel": "state",
+        "to": "New Delhi"
+      }
+    ]
+  },
+  {
+    "name": "Kilkari Bhairav Temple",
+    "type": "Temple",
+    "props": {},
+    "links": [
+      {
+        "rel": "state",
+        "to": "New Delhi"
+      }
+    ]
+  },
+  {
+    "name": "Hanuman Temple",
+    "type": "Temple",
+    "props": {},
+    "links": [
+      {
+        "rel": "state",
+        "to": "New Delhi"
+      }
+    ]
+  },
+  {
+    "name": "Birla Temple (Lakshmi Narayan Temple)",
+    "type": "Temple",
+    "props": {},
+    "links": [
+      {
+        "rel": "state",
+        "to": "New Delhi"
+      }
+    ]
+  },
+  {
+    "name": "Lotus Temple",
+    "type": "Temple",
+    "props": {},
+    "links": [
+      {
+        "rel": "state",
+        "to": "New Delhi"
+      }
+    ]
+  },
+  {
+    "name": "Kalkaji Temple",
+    "type": "Temple",
+    "props": {},
+    "links": [
+      {
+        "rel": "state",
+        "to": "New Delhi"
+      }
+    ]
+  },
+  {
+    "name": "Yogmaya Temple",
+    "type": "Temple",
+    "props": {},
+    "links": [
+      {
+        "rel": "state",
+        "to": "New Delhi"
+      }
+    ]
+  },
+  {
+    "name": "Vaishno Mata Temple",
+    "type": "Temple",
+    "props": {},
+    "links": [
+      {
+        "rel": "state",
+        "to": "Jammu and Kashmir"
+      }
+    ]
+  },
+  {
+    "name": "Ranbireshwar Temple",
+    "type": "Temple",
+    "props": {
+      "Built_By": "Maharaja Ranbir Singh"
+    },
+    "links": [
+      {
+        "rel": "state",
+        "to": "Jammu and Kashmir"
+      }
+    ]
+  },
+  {
+    "name": "Amarnath Cave Temple",
+    "type": "Temple",
+    "props": {},
+    "links": [
+      {
+        "rel": "state",
+        "to": "Jammu and Kashmir"
+      }
+    ]
+  },
+  {
+    "name": "Raghunath Temple",
+    "type": "Temple",
+    "props": {
+      "Built_By": "Maharaja Gulab Singh"
+    },
+    "links": [
+      {
+        "rel": "state",
+        "to": "Jammu and Kashmir"
+      }
+    ]
+  },
+  {
+    "name": "Kheer Bhawani Temple",
+    "type": "Temple",
+    "props": {
+      "Built_By": "Maharaja Pratap Singh"
+    },
+    "links": [
+      {
+        "rel": "state",
+        "to": "Jammu and Kashmir"
+      }
+    ]
+  },
+  {
+    "name": "Sun Temple",
+    "type": "Temple",
+    "props": {
+      "Built_By": "Jaluka, son of Ashoka"
+    },
+    "links": [
+      {
+        "rel": "state",
+        "to": "Jammu and Kashmir"
+      }
+    ]
+  },
+  {
+    "name": "Alchi Chos Khor",
+    "type": "Temple",
+    "props": {
+      "Built_By": "Rinchen Tsangpo"
+    },
+    "links": [
+      {
+        "rel": "state",
+        "to": "Ladakh"
+      }
+    ]
+  },
+  {
+    "name": "Lal Maitreya Temple",
+    "type": "Temple",
+    "props": {
+      "Built_By": "Buddhist King Tragaspa Bumde"
+    },
+    "links": [
+      {
+        "rel": "state",
+        "to": "Ladakh"
+      }
+    ]
+  },
+  {
+    "name": "Tara Temple",
+    "type": "Temple",
+    "props": {},
+    "links": [
+      {
+        "rel": "state",
+        "to": "Ladakh"
+      }
+    ]
+  },
+  {
+    "name": "Matho Temple",
+    "type": "Temple",
+    "props": {},
+    "links": [
+      {
+        "rel": "state",
+        "to": "Ladakh"
+      }
+    ]
+  },
+  {
+    "name": "Mata Chintapurni Devi Temple",
+    "type": "Temple",
+    "props": {},
+    "links": [
+      {
+        "rel": "state",
+        "to": "Himachal Pradesh"
+      }
+    ]
+  },
+  {
+    "name": "Jwalamukhi Temple",
+    "type": "Temple",
+    "props": {},
+    "links": [
+      {
+        "rel": "state",
+        "to": "Himachal Pradesh"
+      }
+    ]
+  },
+  {
+    "name": "Shri Hanuman / Jakhu Temple",
+    "type": "Temple",
+    "props": {},
+    "links": [
+      {
+        "rel": "state",
+        "to": "Himachal Pradesh"
+      }
+    ]
+  },
+  {
+    "name": "Sankat Mochan Temple",
+    "type": "Temple",
+    "props": {},
+    "links": [
+      {
+        "rel": "state",
+        "to": "Himachal Pradesh"
+      }
+    ]
+  },
+  {
+    "name": "Hadimba Devi Temple",
+    "type": "Temple",
+    "props": {},
+    "links": [
+      {
+        "rel": "state",
+        "to": "Himachal Pradesh"
+      }
+    ]
+  },
+  {
+    "name": "Badrinath Temple",
+    "type": "Temple",
+    "props": {},
+    "links": [
+      {
+        "rel": "state",
+        "to": "Uttarakhand"
+      }
+    ]
+  },
+  {
+    "name": "Kedarnath Temple",
+    "type": "Temple",
+    "props": {},
+    "links": [
+      {
+        "rel": "state",
+        "to": "Uttarakhand"
+      }
+    ]
+  },
+  {
+    "name": "Surkanda Devi Temple",
+    "type": "Temple",
+    "props": {},
+    "links": [
+      {
+        "rel": "state",
+        "to": "Uttarakhand"
+      }
+    ]
+  },
+  {
+    "name": "Neelkanth Mahadevi Temple",
+    "type": "Temple",
+    "props": {},
+    "links": [
+      {
+        "rel": "state",
+        "to": "Uttarakhand"
+      }
+    ]
+  },
+  {
+    "name": "Triyugi Narayan Temple",
+    "type": "Temple",
+    "props": {},
+    "links": [
+      {
+        "rel": "state",
+        "to": "Uttarakhand"
+      }
+    ]
+  },
+  {
+    "name": "Chandrabani Temple",
+    "type": "Temple",
+    "props": {},
+    "links": [
+      {
+        "rel": "state",
+        "to": "Uttarakhand"
+      }
+    ]
+  },
+  {
+    "name": "Jageshwar Temple",
+    "type": "Temple",
+    "props": {},
+    "links": [
+      {
+        "rel": "state",
+        "to": "Uttarakhand"
+      }
+    ]
+  },
+  {
+    "name": "Mansa Devi Temple",
+    "type": "Temple",
+    "props": {},
+    "links": [
+      {
+        "rel": "state",
+        "to": "Uttarakhand"
+      }
+    ]
+  },
+  {
+    "name": "Nanda Devi Temple",
+    "type": "Temple",
+    "props": {},
+    "links": [
+      {
+        "rel": "state",
+        "to": "Uttarakhand"
+      }
+    ]
+  },
+  {
+    "name": "Naina Devi Temple",
+    "type": "Temple",
+    "props": {},
+    "links": [
+      {
+        "rel": "state",
+        "to": "Uttarakhand"
+      }
+    ]
+  },
+  {
+    "name": "Syahi Devi Temple",
+    "type": "Temple",
+    "props": {},
+    "links": [
+      {
+        "rel": "state",
+        "to": "Uttarakhand"
+      }
+    ]
+  },
+  {
+    "name": "Pushti Mata Temple",
+    "type": "Temple",
+    "props": {},
+    "links": [
+      {
+        "rel": "state",
+        "to": "Uttarakhand"
+      }
+    ]
+  },
+  {
+    "name": "Thaneshwar Mahadev Temple",
+    "type": "Temple",
+    "props": {},
+    "links": [
+      {
+        "rel": "state",
+        "to": "Haryana"
+      }
+    ]
+  },
+  {
+    "name": "Sarveshwar Mahadev Temple",
+    "type": "Temple",
+    "props": {},
+    "links": [
+      {
+        "rel": "state",
+        "to": "Haryana"
+      }
+    ]
+  },
+  {
+    "name": "Garibdas Temple",
+    "type": "Temple",
+    "props": {},
+    "links": [
+      {
+        "rel": "state",
+        "to": "Haryana"
+      }
+    ]
+  },
+  {
+    "name": "Dada Budha Temple",
+    "type": "Temple",
+    "props": {},
+    "links": [
+      {
+        "rel": "state",
+        "to": "Haryana"
+      }
+    ]
+  },
+  {
+    "name": "Sita Mai Temple",
+    "type": "Temple",
+    "props": {},
+    "links": [
+      {
+        "rel": "state",
+        "to": "Haryana"
+      }
+    ]
+  },
+  {
+    "name": "Lakadhara Temple",
+    "type": "Temple",
+    "props": {},
+    "links": [
+      {
+        "rel": "state",
+        "to": "Haryana"
+      }
+    ]
+  },
+  {
+    "name": "Draupadi Ghat Temple",
+    "type": "Temple",
+    "props": {},
+    "links": [
+      {
+        "rel": "state",
+        "to": "Haryana"
+      }
+    ]
+  },
+  {
+    "name": "Sheetla Mata Temple",
+    "type": "Temple",
+    "props": {},
+    "links": [
+      {
+        "rel": "state",
+        "to": "Haryana"
+      }
+    ]
+  },
+  {
+    "name": "Eklavya Temple",
+    "type": "Temple",
+    "props": {},
+    "links": [
+      {
+        "rel": "state",
+        "to": "Haryana"
+      }
+    ]
+  },
+  {
+    "name": "Ghost Temple",
+    "type": "Temple",
+    "props": {},
+    "links": [
+      {
+        "rel": "state",
+        "to": "Haryana"
+      }
+    ]
+  },
+  {
+    "name": "Atlas Temple",
+    "type": "Temple",
+    "props": {},
+    "links": [
+      {
+        "rel": "state",
+        "to": "Haryana"
+      }
+    ]
+  },
+  {
+    "name": "Mukteshwar Temple",
+    "type": "Temple",
+    "props": {},
+    "links": [
+      {
+        "rel": "state",
+        "to": "Punjab"
+      }
+    ]
+  },
+  {
+    "name": "Durgiana Temple",
+    "type": "Temple",
+    "props": {},
+    "links": [
+      {
+        "rel": "state",
+        "to": "Punjab"
+      }
+    ]
+  },
+  {
+    "name": "Golden Temple",
+    "type": "Temple",
+    "props": {},
+    "links": [
+      {
+        "rel": "state",
+        "to": "Punjab"
+      }
+    ]
+  }
+]
