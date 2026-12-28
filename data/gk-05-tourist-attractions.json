@@ -1,0 +1,806 @@
+[
+  {
+    "name": "Sun Temple",
+    "type": "Monument",
+    "props": {
+      "City": "Konark"
+    },
+    "links": [
+      {
+        "rel": "state",
+        "to": "Odisha"
+      }
+    ]
+  },
+  {
+    "name": "Victoria Memorial",
+    "type": "Monument",
+    "props": {
+      "City": "Kolkata"
+    },
+    "links": [
+      {
+        "rel": "state",
+        "to": "West Bengal"
+      }
+    ]
+  },
+  {
+    "name": "Fort William",
+    "type": "Monument",
+    "props": {
+      "City": "Kolkata"
+    },
+    "links": [
+      {
+        "rel": "state",
+        "to": "West Bengal"
+      }
+    ]
+  },
+  {
+    "name": "Birla Planetarium",
+    "type": "Attraction",
+    "props": {
+      "City": "Kolkata"
+    },
+    "links": [
+      {
+        "rel": "state",
+        "to": "West Bengal"
+      }
+    ]
+  },
+  {
+    "name": "St Paul's Cathedral Church",
+    "type": "Church",
+    "props": {
+      "City": "Kolkata"
+    },
+    "links": [
+      {
+        "rel": "state",
+        "to": "West Bengal"
+      }
+    ]
+  },
+  {
+    "name": "Howrah Bridge",
+    "type": "Monument",
+    "props": {
+      "City": "Kolkata"
+    },
+    "links": [
+      {
+        "rel": "state",
+        "to": "West Bengal"
+      }
+    ]
+  },
+  {
+    "name": "Sabarimala",
+    "type": "Temple",
+    "props": {},
+    "links": [
+      {
+        "rel": "state",
+        "to": "Kerala"
+      }
+    ]
+  },
+  {
+    "name": "Padmanabhaswamy Temple",
+    "type": "Temple",
+    "props": {},
+    "links": [
+      {
+        "rel": "state",
+        "to": "Kerala"
+      }
+    ]
+  },
+  {
+    "name": "Gulf of Mannar",
+    "type": "Attraction",
+    "props": {},
+    "links": [
+      {
+        "rel": "state",
+        "to": "Tamil Nadu"
+      }
+    ]
+  },
+  {
+    "name": "Vembanad Lake",
+    "type": "Lake",
+    "props": {},
+    "links": [
+      {
+        "rel": "state",
+        "to": "Kerala"
+      }
+    ]
+  },
+  {
+    "name": "Alappuzha",
+    "type": "Attraction",
+    "props": {},
+    "links": [
+      {
+        "rel": "state",
+        "to": "Kerala"
+      }
+    ]
+  },
+  {
+    "name": "Statue of Gomateshwar",
+    "type": "Monument",
+    "props": {},
+    "links": [
+      {
+        "rel": "state",
+        "to": "Karnataka"
+      }
+    ]
+  },
+  {
+    "name": "Round Dome (Gol Gumbaz)",
+    "type": "Monument",
+    "props": {},
+    "links": [
+      {
+        "rel": "state",
+        "to": "Karnataka"
+      }
+    ]
+  },
+  {
+    "name": "Lal Bagh Garden",
+    "type": "Attraction",
+    "props": {
+      "City": "Bangalore"
+    },
+    "links": [
+      {
+        "rel": "state",
+        "to": "Karnataka"
+      }
+    ]
+  },
+  {
+    "name": "Mysore Palace",
+    "type": "Monument",
+    "props": {},
+    "links": [
+      {
+        "rel": "state",
+        "to": "Karnataka"
+      }
+    ]
+  },
+  {
+    "name": "Hampi",
+    "type": "Monument",
+    "props": {},
+    "links": [
+      {
+        "rel": "state",
+        "to": "Karnataka"
+      }
+    ]
+  },
+  {
+    "name": "Elephanta Cave",
+    "type": "Cave",
+    "props": {},
+    "links": [
+      {
+        "rel": "state",
+        "to": "Maharashtra"
+      }
+    ]
+  },
+  {
+    "name": "Ellora Caves",
+    "type": "Cave",
+    "props": {},
+    "links": [
+      {
+        "rel": "state",
+        "to": "Maharashtra"
+      }
+    ]
+  },
+  {
+    "name": "Ajanta Caves",
+    "type": "Cave",
+    "props": {},
+    "links": [
+      {
+        "rel": "state",
+        "to": "Maharashtra"
+      }
+    ]
+  },
+  {
+    "name": "Shirdi",
+    "type": "Attraction",
+    "props": {},
+    "links": [
+      {
+        "rel": "state",
+        "to": "Maharashtra"
+      }
+    ]
+  },
+  {
+    "name": "Gateway of India",
+    "type": "Monument",
+    "props": {
+      "City": "Mumbai"
+    },
+    "links": [
+      {
+        "rel": "state",
+        "to": "Maharashtra"
+      }
+    ]
+  },
+  {
+    "name": "Red Fort",
+    "type": "Monument",
+    "props": {},
+    "links": [
+      {
+        "rel": "state",
+        "to": "Delhi"
+      }
+    ]
+  },
+  {
+    "name": "Qutub Minar",
+    "type": "Monument",
+    "props": {},
+    "links": [
+      {
+        "rel": "state",
+        "to": "Delhi"
+      }
+    ]
+  },
+  {
+    "name": "India Gate",
+    "type": "Monument",
+    "props": {},
+    "links": [
+      {
+        "rel": "state",
+        "to": "Delhi"
+      }
+    ]
+  },
+  {
+    "name": "Lotus Temple",
+    "type": "Temple",
+    "props": {},
+    "links": [
+      {
+        "rel": "state",
+        "to": "Delhi"
+      }
+    ]
+  },
+  {
+    "name": "Jantar Mantar",
+    "type": "Monument",
+    "props": {
+      "Cities": "Delhi, Jaipur"
+    },
+    "links": [
+      {
+        "rel": "state",
+        "to": "Delhi"
+      },
+      {
+        "rel": "state",
+        "to": "Rajasthan",
+        "note": "Jaipur"
+      }
+    ]
+  },
+  {
+    "name": "President's House",
+    "type": "Monument",
+    "props": {},
+    "links": [
+      {
+        "rel": "state",
+        "to": "Delhi"
+      }
+    ]
+  },
+  {
+    "name": "Akshardham Temple",
+    "type": "Temple",
+    "props": {},
+    "links": [
+      {
+        "rel": "state",
+        "to": "Delhi"
+      }
+    ]
+  },
+  {
+    "name": "Humayun's Tomb",
+    "type": "Monument",
+    "props": {},
+    "links": [
+      {
+        "rel": "state",
+        "to": "Delhi"
+      }
+    ]
+  },
+  {
+    "name": "Iskcon Temple",
+    "type": "Temple",
+    "props": {},
+    "links": [
+      {
+        "rel": "state",
+        "to": "Delhi"
+      }
+    ]
+  },
+  {
+    "name": "Jama Masjid",
+    "type": "Mosque",
+    "props": {},
+    "links": [
+      {
+        "rel": "state",
+        "to": "Delhi"
+      }
+    ]
+  },
+  {
+    "name": "National Rail Museum",
+    "type": "Museum",
+    "props": {
+      "City": "New Delhi"
+    },
+    "links": [
+      {
+        "rel": "state",
+        "to": "Delhi"
+      }
+    ]
+  },
+  {
+    "name": "Golconda",
+    "type": "Fort",
+    "props": {
+      "City": "Hyderabad"
+    },
+    "links": [
+      {
+        "rel": "state",
+        "to": "Telangana"
+      }
+    ]
+  },
+  {
+    "name": "Charminar",
+    "type": "Monument",
+    "props": {
+      "City": "Hyderabad"
+    },
+    "links": [
+      {
+        "rel": "state",
+        "to": "Telangana"
+      }
+    ]
+  },
+  {
+    "name": "Kalimpong Hill Station",
+    "type": "Attraction",
+    "props": {},
+    "links": [
+      {
+        "rel": "state",
+        "to": "West Bengal"
+      }
+    ]
+  },
+  {
+    "name": "Brahma Mandir",
+    "type": "Temple",
+    "props": {
+      "City": "Pushkar"
+    },
+    "links": [
+      {
+        "rel": "state",
+        "to": "Rajasthan"
+      }
+    ]
+  },
+  {
+    "name": "Buland Darwaza",
+    "type": "Monument",
+    "props": {
+      "City": "Fatehpur Sikri"
+    },
+    "links": [
+      {
+        "rel": "state",
+        "to": "Uttar Pradesh"
+      }
+    ]
+  },
+  {
+    "name": "Dal Lake",
+    "type": "Lake",
+    "props": {
+      "City": "Srinagar"
+    },
+    "links": [
+      {
+        "rel": "state",
+        "to": "Jammu and Kashmir"
+      }
+    ]
+  },
+  {
+    "name": "Dilwara Jain Temple",
+    "type": "Temple",
+    "props": {},
+    "links": [
+      {
+        "rel": "state",
+        "to": "Rajasthan"
+      }
+    ]
+  },
+  {
+    "name": "Jaisalmer Fort",
+    "type": "Fort",
+    "props": {},
+    "links": [
+      {
+        "rel": "state",
+        "to": "Rajasthan"
+      }
+    ]
+  },
+  {
+    "name": "Deeg Mahal (Dhing Mahal)",
+    "type": "Palace",
+    "props": {
+      "City": "Bharatpur"
+    },
+    "links": [
+      {
+        "rel": "state",
+        "to": "Rajasthan"
+      }
+    ]
+  },
+  {
+    "name": "Jaisamand",
+    "type": "Lake",
+    "props": {},
+    "links": [
+      {
+        "rel": "state",
+        "to": "Rajasthan"
+      }
+    ]
+  },
+  {
+    "name": "Sher Shah's Tomb",
+    "type": "Monument",
+    "props": {
+      "City": "Sasaram"
+    },
+    "links": [
+      {
+        "rel": "state",
+        "to": "Bihar"
+      }
+    ]
+  },
+  {
+    "name": "Chilka Lake",
+    "type": "Lake",
+    "props": {},
+    "links": [
+      {
+        "rel": "state",
+        "to": "Odisha"
+      }
+    ]
+  },
+  {
+    "name": "Fatehsagar",
+    "type": "Lake",
+    "props": {
+      "City": "Udaipur"
+    },
+    "links": [
+      {
+        "rel": "state",
+        "to": "Rajasthan"
+      }
+    ]
+  },
+  {
+    "name": "Panchmahal",
+    "type": "Palace",
+    "props": {
+      "City": "Agra"
+    },
+    "links": [
+      {
+        "rel": "state",
+        "to": "Uttar Pradesh"
+      }
+    ]
+  },
+  {
+    "name": "Vishwanath Temple",
+    "type": "Temple",
+    "props": {
+      "City": "Varanasi"
+    },
+    "links": [
+      {
+        "rel": "state",
+        "to": "Uttar Pradesh"
+      }
+    ]
+  },
+  {
+    "name": "Marina Beach",
+    "type": "Attraction",
+    "props": {
+      "City": "Chennai"
+    },
+    "links": [
+      {
+        "rel": "state",
+        "to": "Tamil Nadu"
+      }
+    ]
+  },
+  {
+    "name": "Meenakshi Temple",
+    "type": "Temple",
+    "props": {},
+    "links": [
+      {
+        "rel": "state",
+        "to": "Tamil Nadu"
+      }
+    ]
+  },
+  {
+    "name": "Brihadeswar Temple",
+    "type": "Temple",
+    "props": {},
+    "links": [
+      {
+        "rel": "state",
+        "to": "Tamil Nadu"
+      }
+    ]
+  },
+  {
+    "name": "Hawa Mahal",
+    "type": "Palace",
+    "props": {
+      "City": "Jaipur"
+    },
+    "links": [
+      {
+        "rel": "state",
+        "to": "Rajasthan"
+      }
+    ]
+  },
+  {
+    "name": "Amber Palace",
+    "type": "Palace",
+    "props": {
+      "City": "Jaipur"
+    },
+    "links": [
+      {
+        "rel": "state",
+        "to": "Rajasthan"
+      }
+    ]
+  },
+  {
+    "name": "Jal Mahal",
+    "type": "Palace",
+    "props": {
+      "City": "Jaipur"
+    },
+    "links": [
+      {
+        "rel": "state",
+        "to": "Rajasthan"
+      }
+    ]
+  },
+  {
+    "name": "Albert Hall Museum",
+    "type": "Museum",
+    "props": {
+      "City": "Jaipur"
+    },
+    "links": [
+      {
+        "rel": "state",
+        "to": "Rajasthan"
+      }
+    ]
+  },
+  {
+    "name": "Amarnath Cave",
+    "type": "Cave",
+    "props": {},
+    "links": [
+      {
+        "rel": "state",
+        "to": "Jammu and Kashmir"
+      }
+    ]
+  },
+  {
+    "name": "Vaishno Devi",
+    "type": "Temple",
+    "props": {
+      "City": "Srinagar (listed in book)"
+    },
+    "links": [
+      {
+        "rel": "state",
+        "to": "Jammu and Kashmir"
+      }
+    ]
+  },
+  {
+    "name": "Shalimar Bagh",
+    "type": "Attraction",
+    "props": {},
+    "links": [
+      {
+        "rel": "state",
+        "to": "Jammu and Kashmir"
+      }
+    ]
+  },
+  {
+    "name": "Mehrangarh Fort",
+    "type": "Fort",
+    "props": {
+      "City": "Jodhpur"
+    },
+    "links": [
+      {
+        "rel": "state",
+        "to": "Rajasthan"
+      }
+    ]
+  },
+  {
+    "name": "Jodhpur Fort",
+    "type": "Fort",
+    "props": {
+      "City": "Jodhpur"
+    },
+    "links": [
+      {
+        "rel": "state",
+        "to": "Rajasthan"
+      }
+    ]
+  },
+  {
+    "name": "Venkateswara Temple",
+    "type": "Temple",
+    "props": {},
+    "links": [
+      {
+        "rel": "state",
+        "to": "Andhra Pradesh"
+      }
+    ]
+  },
+  {
+    "name": "Lingaraj Temple",
+    "type": "Temple",
+    "props": {},
+    "links": [
+      {
+        "rel": "state",
+        "to": "Odisha"
+      }
+    ]
+  },
+  {
+    "name": "Samaleswari Temple",
+    "type": "Temple",
+    "props": {},
+    "links": [
+      {
+        "rel": "state",
+        "to": "Odisha"
+      }
+    ]
+  },
+  {
+    "name": "Rajarani Temple",
+    "type": "Temple",
+    "props": {},
+    "links": [
+      {
+        "rel": "state",
+        "to": "Odisha"
+      }
+    ]
+  },
+  {
+    "name": "Jagannath Temple",
+    "type": "Temple",
+    "props": {},
+    "links": [
+      {
+        "rel": "state",
+        "to": "Odisha"
+      }
+    ]
+  },
+  {
+    "name": "Taj Mahal",
+    "type": "Monument",
+    "props": {
+      "City": "Agra"
+    },
+    "links": [
+      {
+        "rel": "state",
+        "to": "Uttar Pradesh"
+      }
+    ]
+  },
+  {
+    "name": "Akbar's Tomb",
+    "type": "Monument",
+    "props": {
+      "City": "Sikandra"
+    },
+    "links": [
+      {
+        "rel": "state",
+        "to": "Uttar Pradesh"
+      }
+    ]
+  },
+  {
+    "name": "Pushkar Lake",
+    "type": "Lake",
+    "props": {
+      "City": "Ajmer"
+    },
+    "links": [
+      {
+        "rel": "state",
+        "to": "Rajasthan"
+      }
+    ]
+  }
+]
