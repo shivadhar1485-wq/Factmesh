@@ -514,6 +514,10 @@
       {
         "rel": "state",
         "to": "Punjab"
+      },
+      {
+        "rel": "state",
+        "to": "Odisha"
       }
     ]
   },
@@ -1274,6 +1278,560 @@
       {
         "rel": "state",
         "to": "Tamil Nadu"
+      }
+    ]
+  },
+  {
+    "name": "Dharmasthala Manjunatheshwara Temple",
+    "type": "Temple",
+    "props": {},
+    "links": [
+      {
+        "rel": "state",
+        "to": "Karnataka"
+      }
+    ]
+  },
+  {
+    "name": "Virupaksha Temple",
+    "type": "Temple",
+    "props": {
+      "Built_By": "Chalukya Vikramaditya II"
+    },
+    "links": [
+      {
+        "rel": "state",
+        "to": "Karnataka"
+      }
+    ]
+  },
+  {
+    "name": "Udupi Sri Krishna Temple",
+    "type": "Temple",
+    "props": {},
+    "links": [
+      {
+        "rel": "state",
+        "to": "Karnataka"
+      }
+    ]
+  },
+  {
+    "name": "Vittala Temple",
+    "type": "Temple",
+    "props": {
+      "Built_By": "Rajadeva Rao II"
+    },
+    "links": [
+      {
+        "rel": "state",
+        "to": "Karnataka"
+      }
+    ]
+  },
+  {
+    "name": "Chennakeshava Temple",
+    "type": "Temple",
+    "props": {},
+    "links": [
+      {
+        "rel": "state",
+        "to": "Karnataka"
+      }
+    ]
+  },
+  {
+    "name": "Kedareswara Temple",
+    "type": "Temple",
+    "props": {
+      "Built_By": "Veerabalala Hoysala King"
+    },
+    "links": [
+      {
+        "rel": "state",
+        "to": "Karnataka"
+      }
+    ]
+  },
+  {
+    "name": "Hazara Rama Temple",
+    "type": "Temple",
+    "props": {},
+    "links": [
+      {
+        "rel": "state",
+        "to": "Karnataka"
+      }
+    ]
+  },
+  {
+    "name": "Padmanabhaswamy Temple",
+    "type": "Temple",
+    "props": {
+      "Built_By": "Marthanda Varma"
+    },
+    "links": [
+      {
+        "rel": "state",
+        "to": "Kerala"
+      }
+    ]
+  },
+  {
+    "name": "Sabarimala Temple",
+    "type": "Temple",
+    "props": {
+      "Built_By": "Raja Rajasekhara"
+    },
+    "links": [
+      {
+        "rel": "state",
+        "to": "Kerala"
+      }
+    ]
+  },
+  {
+    "name": "Vadakunathan Temple",
+    "type": "Temple",
+    "props": {},
+    "links": [
+      {
+        "rel": "state",
+        "to": "Kerala"
+      }
+    ]
+  },
+  {
+    "name": "Attukul Bhagavathy Temple",
+    "type": "Temple",
+    "props": {},
+    "links": [
+      {
+        "rel": "state",
+        "to": "Kerala"
+      }
+    ]
+  },
+  {
+    "name": "Lord Venkateswara Temple",
+    "type": "Temple",
+    "props": {
+      "Built_By": "Sri Krishna Devaraya"
+    },
+    "links": [
+      {
+        "rel": "state",
+        "to": "Andhra Pradesh"
+      }
+    ]
+  },
+  {
+    "name": "Ahobilam Temple",
+    "type": "Temple",
+    "props": {
+      "Built_By": "Chalukya Dynasty"
+    },
+    "links": [
+      {
+        "rel": "state",
+        "to": "Andhra Pradesh"
+      }
+    ]
+  },
+  {
+    "name": "Lepakshi Temple",
+    "type": "Temple",
+    "props": {},
+    "links": [
+      {
+        "rel": "state",
+        "to": "Andhra Pradesh"
+      }
+    ]
+  },
+  {
+    "name": "Yangathi",
+    "type": "Temple",
+    "props": {},
+    "links": [
+      {
+        "rel": "state",
+        "to": "Andhra Pradesh"
+      }
+    ]
+  },
+  {
+    "name": "Kanipakkam",
+    "type": "Temple",
+    "props": {},
+    "links": [
+      {
+        "rel": "state",
+        "to": "Andhra Pradesh"
+      }
+    ]
+  },
+  {
+    "name": "Ganesha Temple",
+    "type": "Temple",
+    "props": {},
+    "links": [
+      {
+        "rel": "state",
+        "to": "Andhra Pradesh"
+      }
+    ]
+  },
+  {
+    "name": "Mangalagiri",
+    "type": "Temple",
+    "props": {},
+    "links": [
+      {
+        "rel": "state",
+        "to": "Andhra Pradesh"
+      }
+    ]
+  },
+  {
+    "name": "Sri Papravati Ammavari Temple",
+    "type": "Temple",
+    "props": {},
+    "links": [
+      {
+        "rel": "state",
+        "to": "Andhra Pradesh"
+      }
+    ]
+  },
+  {
+    "name": "Sangameshwara Temple",
+    "type": "Temple",
+    "props": {
+      "Built_By": "Maharaja Satyasraya Vikramaditya"
+    },
+    "links": [
+      {
+        "rel": "state",
+        "to": "Telangana"
+      }
+    ]
+  },
+  {
+    "name": "Sri Jogulamba Ammavari Temple",
+    "type": "Temple",
+    "props": {
+      "Built_By": "Badami Chalukyas"
+    },
+    "links": [
+      {
+        "rel": "state",
+        "to": "Telangana"
+      }
+    ]
+  },
+  {
+    "name": "Saleswaram Lingamya Swamy Temple",
+    "type": "Temple",
+    "props": {},
+    "links": [
+      {
+        "rel": "state",
+        "to": "Telangana"
+      }
+    ]
+  },
+  {
+    "name": "Chilkur Balaji Temple",
+    "type": "Temple",
+    "props": {},
+    "links": [
+      {
+        "rel": "state",
+        "to": "Telangana"
+      }
+    ]
+  },
+  {
+    "name": "Kesargutta Temple",
+    "type": "Temple",
+    "props": {},
+    "links": [
+      {
+        "rel": "state",
+        "to": "Telangana"
+      }
+    ]
+  },
+  {
+    "name": "Saibaba Temple",
+    "type": "Temple",
+    "props": {},
+    "links": [
+      {
+        "rel": "state",
+        "to": "Maharashtra"
+      }
+    ]
+  },
+  {
+    "name": "Ghrishneshwar Temple",
+    "type": "Temple",
+    "props": {
+      "Built_By": "Maloji Raje Bhosale, Grandfather of Chhatrapati Shivaji"
+    },
+    "links": [
+      {
+        "rel": "state",
+        "to": "Maharashtra"
+      }
+    ]
+  },
+  {
+    "name": "Trimbakeshwar Temple",
+    "type": "Temple",
+    "props": {
+      "Built_By": "Nana Saheb Peshwa"
+    },
+    "links": [
+      {
+        "rel": "state",
+        "to": "Maharashtra"
+      }
+    ]
+  },
+  {
+    "name": "Yamai Devi Temple",
+    "type": "Temple",
+    "props": {},
+    "links": [
+      {
+        "rel": "state",
+        "to": "Maharashtra"
+      }
+    ]
+  },
+  {
+    "name": "Siddhi Vinayak Temple",
+    "type": "Temple",
+    "props": {
+      "Built_By": "Vittu and Deubai Patil"
+    },
+    "links": [
+      {
+        "rel": "state",
+        "to": "Maharashtra"
+      }
+    ]
+  },
+  {
+    "name": "Bhimashankar Jyotirlinga Temple",
+    "type": "Temple",
+    "props": {
+      "Built_By": "Chhatrapati Shivaji"
+    },
+    "links": [
+      {
+        "rel": "state",
+        "to": "Maharashtra"
+      }
+    ]
+  },
+  {
+    "name": "Mangeshi Temple",
+    "type": "Temple",
+    "props": {},
+    "links": [
+      {
+        "rel": "state",
+        "to": "Goa"
+      }
+    ]
+  },
+  {
+    "name": "Saptakoteshwar Temple",
+    "type": "Temple",
+    "props": {},
+    "links": [
+      {
+        "rel": "state",
+        "to": "Goa"
+      }
+    ]
+  },
+  {
+    "name": "Kamakshi Temple",
+    "type": "Temple",
+    "props": {},
+    "links": [
+      {
+        "rel": "state",
+        "to": "Goa"
+      }
+    ]
+  },
+  {
+    "name": "Kalighat Kali Temple",
+    "type": "Temple",
+    "props": {},
+    "links": [
+      {
+        "rel": "state",
+        "to": "West Bengal"
+      }
+    ]
+  },
+  {
+    "name": "Temple of Vedic Planetarium",
+    "type": "Temple",
+    "props": {},
+    "links": [
+      {
+        "rel": "state",
+        "to": "West Bengal"
+      }
+    ]
+  },
+  {
+    "name": "Fire Temple",
+    "type": "Temple",
+    "props": {},
+    "links": [
+      {
+        "rel": "state",
+        "to": "West Bengal"
+      }
+    ]
+  },
+  {
+    "name": "Belur Math",
+    "type": "Temple",
+    "props": {},
+    "links": [
+      {
+        "rel": "state",
+        "to": "West Bengal"
+      }
+    ]
+  },
+  {
+    "name": "Vishnupur Temple",
+    "type": "Temple",
+    "props": {},
+    "links": [
+      {
+        "rel": "state",
+        "to": "West Bengal"
+      }
+    ]
+  },
+  {
+    "name": "Somnath Temple",
+    "type": "Temple",
+    "props": {},
+    "links": [
+      {
+        "rel": "state",
+        "to": "Gujarat"
+      }
+    ]
+  },
+  {
+    "name": "Dwarkadhish Temple",
+    "type": "Temple",
+    "props": {},
+    "links": [
+      {
+        "rel": "state",
+        "to": "Gujarat"
+      }
+    ]
+  },
+  {
+    "name": "Ambaji Temple",
+    "type": "Temple",
+    "props": {},
+    "links": [
+      {
+        "rel": "state",
+        "to": "Gujarat"
+      }
+    ]
+  },
+  {
+    "name": "Rukmini Temple",
+    "type": "Temple",
+    "props": {},
+    "links": [
+      {
+        "rel": "state",
+        "to": "Gujarat"
+      }
+    ]
+  },
+  {
+    "name": "Surya Temple",
+    "type": "Temple",
+    "props": {},
+    "links": [
+      {
+        "rel": "state",
+        "to": "Gujarat"
+      }
+    ]
+  },
+  {
+    "name": "Shamlaji Temple",
+    "type": "Temple",
+    "props": {},
+    "links": [
+      {
+        "rel": "state",
+        "to": "Gujarat"
+      }
+    ]
+  },
+  {
+    "name": "Jagannath Temple",
+    "type": "Temple",
+    "props": {},
+    "links": [
+      {
+        "rel": "state",
+        "to": "Odisha"
+      }
+    ]
+  },
+  {
+    "name": "Sun Temple Konark",
+    "type": "Temple",
+    "props": {},
+    "links": [
+      {
+        "rel": "state",
+        "to": "Odisha"
+      }
+    ]
+  },
+  {
+    "name": "Lingaraja Temple",
+    "type": "Temple",
+    "props": {},
+    "links": [
+      {
+        "rel": "state",
+        "to": "Odisha"
+      }
+    ]
+  },
+  {
+    "name": "Rajarani Temple",
+    "type": "Temple",
+    "props": {},
+    "links": [
+      {
+        "rel": "state",
+        "to": "Odisha"
       }
     ]
   }
