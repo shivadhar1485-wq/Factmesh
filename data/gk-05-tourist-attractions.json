@@ -802,5 +802,402 @@
         "to": "Rajasthan"
       }
     ]
+  },
+  {
+    "name": "Ajmer Sharif Dargah",
+    "type": "Dargah",
+    "props": {
+      "City": "Ajmer"
+    },
+    "links": [
+      {
+        "rel": "state",
+        "to": "Rajasthan"
+      }
+    ]
+  },
+  {
+    "name": "Hamirsar Lake",
+    "type": "Lake",
+    "props": {
+      "City": "Kutch (Bhuj)"
+    },
+    "links": [
+      {
+        "rel": "state",
+        "to": "Gujarat"
+      }
+    ]
+  },
+  {
+    "name": "Bhadreshwar Jain Temple",
+    "type": "Temple",
+    "props": {},
+    "links": [
+      {
+        "rel": "state",
+        "to": "Gujarat"
+      }
+    ]
+  },
+  {
+    "name": "Somnath Temple",
+    "type": "Temple",
+    "props": {},
+    "links": [
+      {
+        "rel": "state",
+        "to": "Gujarat"
+      }
+    ]
+  },
+  {
+    "name": "Rani Ki Vav",
+    "type": "Monument",
+    "props": {},
+    "links": [
+      {
+        "rel": "state",
+        "to": "Gujarat"
+      }
+    ]
+  },
+  {
+    "name": "Rumi Darwaza",
+    "type": "Monument",
+    "props": {
+      "City": "Lucknow"
+    },
+    "links": [
+      {
+        "rel": "state",
+        "to": "Uttar Pradesh"
+      }
+    ]
+  },
+  {
+    "name": "Imambara",
+    "type": "Monument",
+    "props": {
+      "City": "Lucknow"
+    },
+    "links": [
+      {
+        "rel": "state",
+        "to": "Uttar Pradesh"
+      }
+    ]
+  },
+  {
+    "name": "Khusro Bagh",
+    "type": "Attraction",
+    "props": {
+      "City": "Prayagraj"
+    },
+    "links": [
+      {
+        "rel": "state",
+        "to": "Uttar Pradesh"
+      }
+    ]
+  },
+  {
+    "name": "Chandrashekhar Azad Park",
+    "type": "Attraction",
+    "props": {
+      "City": "Prayagraj"
+    },
+    "links": [
+      {
+        "rel": "state",
+        "to": "Uttar Pradesh"
+      }
+    ]
+  },
+  {
+    "name": "Agra Fort",
+    "type": "Fort",
+    "props": {
+      "City": "Agra"
+    },
+    "links": [
+      {
+        "rel": "state",
+        "to": "Uttar Pradesh"
+      }
+    ]
+  },
+  {
+    "name": "Tomb of Itmad-ud-Daulah",
+    "type": "Monument",
+    "props": {
+      "City": "Agra"
+    },
+    "links": [
+      {
+        "rel": "state",
+        "to": "Uttar Pradesh"
+      }
+    ]
+  },
+  {
+    "name": "Nirala Art Gallery",
+    "type": "Museum",
+    "props": {
+      "City": "Prayagraj"
+    },
+    "links": [
+      {
+        "rel": "state",
+        "to": "Uttar Pradesh"
+      }
+    ]
+  },
+  {
+    "name": "Mehtab Bagh",
+    "type": "Attraction",
+    "props": {
+      "City": "Agra"
+    },
+    "links": [
+      {
+        "rel": "state",
+        "to": "Uttar Pradesh"
+      }
+    ]
+  },
+  {
+    "name": "Guru's Pool (Gurudwara)",
+    "type": "Gurudwara",
+    "props": {
+      "City": "Agra"
+    },
+    "links": [
+      {
+        "rel": "state",
+        "to": "Uttar Pradesh"
+      }
+    ]
+  },
+  {
+    "name": "Anguri Bagh",
+    "type": "Attraction",
+    "props": {
+      "City": "Agra"
+    },
+    "links": [
+      {
+        "rel": "state",
+        "to": "Uttar Pradesh"
+      }
+    ]
+  },
+  {
+    "name": "Shah Burj",
+    "type": "Monument",
+    "props": {
+      "City": "Agra"
+    },
+    "links": [
+      {
+        "rel": "state",
+        "to": "Uttar Pradesh"
+      }
+    ]
+  },
+  {
+    "name": "Diwan-i-Aam (Agra Fort)",
+    "type": "Monument",
+    "props": {
+      "City": "Agra"
+    },
+    "links": [
+      {
+        "rel": "state",
+        "to": "Uttar Pradesh"
+      }
+    ]
+  },
+  {
+    "name": "Bodh Gaya Temple",
+    "type": "Temple",
+    "props": {
+      "City": "Gaya"
+    },
+    "links": [
+      {
+        "rel": "state",
+        "to": "Bihar"
+      }
+    ]
+  },
+  {
+    "name": "Nalanda Mahavihara",
+    "type": "Monument",
+    "props": {
+      "City": "Vaishali (listed in book)"
+    },
+    "links": [
+      {
+        "rel": "state",
+        "to": "Bihar"
+      }
+    ]
+  },
+  {
+    "name": "Rajgir Buddhist Stupa",
+    "type": "Monument",
+    "props": {
+      "City": "Rajgir"
+    },
+    "links": [
+      {
+        "rel": "state",
+        "to": "Bihar"
+      }
+    ]
+  },
+  {
+    "name": "Lauriya Nandangarh",
+    "type": "Monument",
+    "props": {
+      "City": "Bettiah"
+    },
+    "links": [
+      {
+        "rel": "state",
+        "to": "Bihar"
+      }
+    ]
+  },
+  {
+    "name": "Navlakha Palace",
+    "type": "Palace",
+    "props": {
+      "City": "Madhubani"
+    },
+    "links": [
+      {
+        "rel": "state",
+        "to": "Bihar"
+      }
+    ]
+  },
+  {
+    "name": "Jal Mandir",
+    "type": "Temple",
+    "props": {
+      "City": "Pawapuri"
+    },
+    "links": [
+      {
+        "rel": "state",
+        "to": "Bihar"
+      }
+    ]
+  },
+  {
+    "name": "City Palace",
+    "type": "Palace",
+    "props": {
+      "City": "Udaipur"
+    },
+    "links": [
+      {
+        "rel": "state",
+        "to": "Rajasthan"
+      }
+    ]
+  },
+  {
+    "name": "Nahargarh Fort",
+    "type": "Fort",
+    "props": {
+      "City": "Jaipur"
+    },
+    "links": [
+      {
+        "rel": "state",
+        "to": "Rajasthan"
+      }
+    ]
+  },
+  {
+    "name": "Bagore Ki Haveli",
+    "type": "Palace",
+    "props": {
+      "City": "Udaipur"
+    },
+    "links": [
+      {
+        "rel": "state",
+        "to": "Rajasthan"
+      }
+    ]
+  },
+  {
+    "name": "Pushkar Yoga Garden",
+    "type": "Attraction",
+    "props": {
+      "City": "Pushkar"
+    },
+    "links": [
+      {
+        "rel": "state",
+        "to": "Rajasthan"
+      }
+    ]
+  },
+  {
+    "name": "Bhangarh Fort",
+    "type": "Fort",
+    "props": {
+      "City": "Bharatpur (listed in book)"
+    },
+    "links": [
+      {
+        "rel": "state",
+        "to": "Rajasthan"
+      }
+    ]
+  },
+  {
+    "name": "Govind Devji Temple",
+    "type": "Temple",
+    "props": {
+      "City": "Jaipur"
+    },
+    "links": [
+      {
+        "rel": "state",
+        "to": "Rajasthan"
+      }
+    ]
+  },
+  {
+    "name": "Ram Janmabhoomi Temple",
+    "type": "Temple",
+    "props": {
+      "City": "Ayodhya"
+    },
+    "links": [
+      {
+        "rel": "state",
+        "to": "Uttar Pradesh"
+      }
+    ]
+  },
+  {
+    "name": "Kalki Temple",
+    "type": "Temple",
+    "props": {
+      "City": "Jaipur"
+    },
+    "links": [
+      {
+        "rel": "state",
+        "to": "Rajasthan"
+      }
+    ]
   }
 ]
