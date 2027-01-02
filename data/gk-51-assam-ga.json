@@ -1,0 +1,341 @@
+[
+  {
+    "name": "Brahmaputra",
+    "type": "River",
+    "props": {
+      "Sub": "Geography",
+      "Region": "India",
+      "Origin": "Angsi Glacier, Tibet (as Yarlung Tsangpo)",
+      "Length_in_Assam": "~640 km",
+      "Entry_Point": "Sadiya (Tinsukia)",
+      "Exit_Point": "Dhubri (enters Bangladesh as Jamuna)"
+    },
+    "links": [
+      {
+        "rel": "state",
+        "to": "Assam"
+      },
+      {
+        "rel": "tributary",
+        "to": "Subansiri",
+        "note": "Right/North bank, largest"
+      },
+      {
+        "rel": "tributary",
+        "to": "Manas",
+        "note": "Right/North bank"
+      },
+      {
+        "rel": "tributary",
+        "to": "Kameng (Jia Bharali)",
+        "note": "Right/North bank"
+      },
+      {
+        "rel": "tributary",
+        "to": "Sankosh",
+        "note": "Right/North bank, Assam-WB border"
+      },
+      {
+        "rel": "tributary",
+        "to": "Lohit",
+        "note": "Left/South bank"
+      },
+      {
+        "rel": "tributary",
+        "to": "Dibang",
+        "note": "Left/South bank"
+      },
+      {
+        "rel": "tributary",
+        "to": "Burhi Dihing",
+        "note": "Left/South bank"
+      },
+      {
+        "rel": "tributary",
+        "to": "Dhansiri",
+        "note": "Left/South bank"
+      },
+      {
+        "rel": "tributary",
+        "to": "Kopili",
+        "note": "Left/South bank, largest South bank tributary"
+      }
+    ]
+  },
+  {
+    "name": "Barak",
+    "type": "River",
+    "props": {
+      "Sub": "Geography",
+      "Region": "India",
+      "Origin": "Liyai Kullen, Manipur",
+      "Note": "Forms the Barak Valley (Cachar, Karimganj, Hailakandi)"
+    },
+    "links": [
+      {
+        "rel": "state",
+        "to": "Assam"
+      },
+      {
+        "rel": "tributary",
+        "to": "Jiri",
+        "note": "North bank"
+      },
+      {
+        "rel": "tributary",
+        "to": "Sonai",
+        "note": "South bank"
+      },
+      {
+        "rel": "tributary",
+        "to": "Katakhal",
+        "note": "South bank"
+      },
+      {
+        "rel": "tributary",
+        "to": "Longai",
+        "note": "South bank"
+      }
+    ]
+  },
+  {
+    "name": "Subansiri",
+    "type": "Tributary",
+    "props": {
+      "Sub": "Geography",
+      "Bank": "North (Right) Bank",
+      "Note": "Largest tributary of the Brahmaputra; known as Gold River"
+    },
+    "links": [
+      {
+        "rel": "tributary_of",
+        "to": "Brahmaputra"
+      },
+      {
+        "rel": "state",
+        "to": "Assam"
+      }
+    ]
+  },
+  {
+    "name": "Kopili",
+    "type": "Tributary",
+    "props": {
+      "Sub": "Geography",
+      "Bank": "South (Left) Bank",
+      "Note": "Largest South Bank tributary of Brahmaputra in Assam"
+    },
+    "links": [
+      {
+        "rel": "tributary_of",
+        "to": "Brahmaputra"
+      },
+      {
+        "rel": "state",
+        "to": "Assam"
+      }
+    ]
+  },
+  {
+    "name": "Manas",
+    "type": "Tributary",
+    "props": {
+      "Sub": "Geography",
+      "Bank": "North (Right) Bank",
+      "Note": "Flows through Manas National Park from Bhutan"
+    },
+    "links": [
+      {
+        "rel": "tributary_of",
+        "to": "Brahmaputra"
+      },
+      {
+        "rel": "state",
+        "to": "Assam"
+      }
+    ]
+  },
+  {
+    "name": "Sankosh",
+    "type": "Tributary",
+    "props": {
+      "Sub": "Geography",
+      "Bank": "North (Right) Bank",
+      "Note": "Forms the boundary between Assam and West Bengal"
+    },
+    "links": [
+      {
+        "rel": "tributary_of",
+        "to": "Brahmaputra"
+      },
+      {
+        "rel": "state",
+        "to": "Assam"
+      }
+    ]
+  },
+  {
+    "name": "Dhansiri",
+    "type": "Tributary",
+    "props": {
+      "Sub": "Geography",
+      "Bank": "South (Left) Bank",
+      "Note": "Flows through Golaghat district and Kaziranga"
+    },
+    "links": [
+      {
+        "rel": "tributary_of",
+        "to": "Brahmaputra"
+      },
+      {
+        "rel": "state",
+        "to": "Assam"
+      }
+    ]
+  },
+  {
+    "name": "Burhi Dihing",
+    "type": "Tributary",
+    "props": {
+      "Sub": "Geography",
+      "Bank": "South (Left) Bank",
+      "Note": "Forms the Dihing-Patkai basin in Upper Assam"
+    },
+    "links": [
+      {
+        "rel": "tributary_of",
+        "to": "Brahmaputra"
+      },
+      {
+        "rel": "state",
+        "to": "Assam"
+      }
+    ]
+  },
+  {
+    "name": "Lohit",
+    "type": "Tributary",
+    "props": {
+      "Sub": "Geography",
+      "Bank": "South (Left) Bank",
+      "Note": "Bhupen Hazarika Setu (Dhola-Sadiya Bridge) crosses this river"
+    },
+    "links": [
+      {
+        "rel": "tributary_of",
+        "to": "Brahmaputra"
+      },
+      {
+        "rel": "state",
+        "to": "Assam"
+      }
+    ]
+  },
+  {
+    "name": "Barail Range",
+    "type": "Hill Range",
+    "props": {
+      "Sub": "Geography",
+      "District": "Dima Hasao",
+      "Note": "Highest hill range in Assam; separates Brahmaputra and Barak valleys"
+    },
+    "links": [
+      {
+        "rel": "state",
+        "to": "Assam"
+      }
+    ]
+  },
+  {
+    "name": "Laike Peak (Theipibung)",
+    "type": "Peak",
+    "props": {
+      "Sub": "Geography",
+      "Height": "~1,959 m",
+      "Note": "Highest peak in Assam (in the Barail Range)"
+    },
+    "links": [
+      {
+        "rel": "state",
+        "to": "Assam"
+      }
+    ]
+  },
+  {
+    "name": "Karbi Plateau (Mikir Hills)",
+    "type": "Hill Range",
+    "props": {
+      "Sub": "Geography",
+      "District": "Karbi Anglong",
+      "Highest_Peak": "Dambukso (~1,363 m)",
+      "Note": "Part of the Meghalaya Plateau extension"
+    },
+    "links": [
+      {
+        "rel": "state",
+        "to": "Assam"
+      }
+    ]
+  },
+  {
+    "name": "Nilachal Hill",
+    "type": "Hill",
+    "props": {
+      "Sub": "Geography",
+      "City": "Guwahati",
+      "Note": "Location of the Kamakhya Temple"
+    },
+    "links": [
+      {
+        "rel": "state",
+        "to": "Assam"
+      }
+    ]
+  },
+  {
+    "name": "Deepor Beel",
+    "type": "Wetland",
+    "props": {
+      "Sub": "Geography",
+      "District": "Kamrup Metropolitan (Guwahati)",
+      "Status": "Ramsar Site (2002)",
+      "Note": "Only Ramsar site in Assam"
+    },
+    "links": [
+      {
+        "rel": "state",
+        "to": "Assam"
+      }
+    ]
+  },
+  {
+    "name": "Son Beel",
+    "type": "Wetland",
+    "props": {
+      "Sub": "Geography",
+      "District": "Karimganj",
+      "Note": "Largest wetland in Assam (and one of the largest in Asia)"
+    },
+    "links": [
+      {
+        "rel": "state",
+        "to": "Assam"
+      }
+    ]
+  },
+  {
+    "name": "Chandubi Lake",
+    "type": "Lake",
+    "props": {
+      "Sub": "Geography",
+      "District": "Kamrup",
+      "Note": "Natural lagoon formed during the 1897 Assam earthquake"
+    },
+    "links": [
+      {
+        "rel": "state",
+        "to": "Assam"
+      }
+    ]
+  }
+]
