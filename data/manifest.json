@@ -248,5 +248,10 @@
     "code": "GK-50",
     "title": "GK-50: War Exercises (pp. 201–205)",
     "file": "data/gk-50-war-exercises.json"
+  },
+  {
+    "code": "GK-51",
+    "title": "GK-51: Assam GA",
+    "file": "data/gk-51-assam-ga.json"
   }
 ]
