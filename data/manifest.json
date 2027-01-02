@@ -1,0 +1,252 @@
+[
+  {
+    "code": "GK-01",
+    "title": "GK-01: Memories (pp. 1–4)",
+    "file": "data/gk-01-memories.json"
+  },
+  {
+    "code": "GK-02",
+    "title": "GK-02: Important Days & Weeks (pp. 5–13)",
+    "file": "data/gk-02-important-days-weeks.json"
+  },
+  {
+    "code": "GK-03",
+    "title": "GK-03: Festivals & Fairs (pp. 14–15)",
+    "file": "data/gk-03-festivals-fairs.json"
+  },
+  {
+    "code": "GK-04",
+    "title": "GK-04: Dances, Musical Instruments & Musicians (pp. 16–21)",
+    "file": "data/gk-04-dances-music-musicians.json"
+  },
+  {
+    "code": "GK-05",
+    "title": "GK-05: Indian Tourist Attractions and their Location (pp. 22–24)",
+    "file": "data/gk-05-tourist-attractions.json"
+  },
+  {
+    "code": "GK-06",
+    "title": "GK-06: Famous Temples of India (pp. 25–27)",
+    "file": "data/gk-06-famous-temples.json"
+  },
+  {
+    "code": "GK-07",
+    "title": "GK-07: Major Rivers of India & the World (pp. 28–30)",
+    "file": "data/gk-07-major-rivers.json"
+  },
+  {
+    "code": "GK-08",
+    "title": "GK-08: Transportation System (pp. 31–34)",
+    "file": "data/gk-08-transportation-system.json"
+  },
+  {
+    "code": "GK-09",
+    "title": "GK-09: Major Ports & Railway Tunnels of India (pp. 35–36)",
+    "file": "data/gk-09-ports-railway-tunnels.json"
+  },
+  {
+    "code": "GK-10",
+    "title": "GK-10: Important Research Institutes of India (pp. 37–38)",
+    "file": "data/gk-10-research-institutes.json"
+  },
+  {
+    "code": "GK-11",
+    "title": "GK-11: Major Tribes: India and World (pp. 39–40)",
+    "file": "data/gk-11-major-tribes.json"
+  },
+  {
+    "code": "GK-12",
+    "title": "GK-12: Lakes and Waterfalls: India and World (pp. 41–43)",
+    "file": "data/gk-12-lakes-waterfalls.json"
+  },
+  {
+    "code": "GK-13",
+    "title": "GK-13: Important Dams and Projects (p. 44)",
+    "file": "data/gk-13-dams-projects.json"
+  },
+  {
+    "code": "GK-14",
+    "title": "GK-14: National Parks, Bird Sanctuaries, Tiger Reserves (pp. 45–53)",
+    "file": "data/gk-14-national-parks-reserves.json"
+  },
+  {
+    "code": "GK-15",
+    "title": "GK-15: Ramsar Sites of India (pp. 54–56)",
+    "file": "data/gk-15-ramsar-sites.json"
+  },
+  {
+    "code": "GK-16",
+    "title": "GK-16: UNESCO World Heritage Sites in India (pp. 57–58)",
+    "file": "data/gk-16-unesco-heritage.json"
+  },
+  {
+    "code": "GK-17",
+    "title": "GK-17: Nuclear and Thermal Power Plants (pp. 59–60)",
+    "file": "data/gk-17-nuclear-thermal-plants.json"
+  },
+  {
+    "code": "GK-18",
+    "title": "GK-18: Inventions and Inventors (pp. 61–62)",
+    "file": "data/gk-18-inventions-inventors.json"
+  },
+  {
+    "code": "GK-19",
+    "title": "GK-19: Mountains, Plateaus, Passes and Grasslands (pp. 63–67)",
+    "file": "data/gk-19-mountains-passes-grasslands.json"
+  },
+  {
+    "code": "GK-20",
+    "title": "GK-20: Cities on the Banks of Rivers (pp. 68–70)",
+    "file": "data/gk-20-cities-on-rivers.json"
+  },
+  {
+    "code": "GK-21",
+    "title": "GK-21: States, Capitals, Chief Ministers and Governors (pp. 71–73)",
+    "file": "data/gk-21-states-capitals-cm-gov.json"
+  },
+  {
+    "code": "GK-22",
+    "title": "GK-22: Ocean Current (p. 74)",
+    "file": "data/gk-22-ocean-current.json"
+  },
+  {
+    "code": "GK-23",
+    "title": "GK-23: Local Winds, Cyclones & Canals (p. 75)",
+    "file": "data/gk-23-local-winds-cyclones-canals.json"
+  },
+  {
+    "code": "GK-24",
+    "title": "GK-24: Nicknames of the Famous Places (p. 76)",
+    "file": "data/gk-24-nicknames-famous-places.json"
+  },
+  {
+    "code": "GK-25",
+    "title": "GK-25: Major Straits of the World (p. 77)",
+    "file": "data/gk-25-major-straits.json"
+  },
+  {
+    "code": "GK-26",
+    "title": "GK-26: Countries, Capital and Currency (pp. 78–84)",
+    "file": "data/gk-26-countries-capital-currency.json"
+  },
+  {
+    "code": "GK-27",
+    "title": "GK-27: Atmosphere (pp. 85–86)",
+    "file": "data/gk-27-atmosphere.json"
+  },
+  {
+    "code": "GK-28",
+    "title": "GK-28: Important Historical Facts (pp. 87–108)",
+    "file": "data/gk-28-historical-facts.json"
+  },
+  {
+    "code": "GK-29",
+    "title": "GK-29: Sources of Indian Constitution (pp. 109–110)",
+    "file": "data/gk-29-sources-constitution.json"
+  },
+  {
+    "code": "GK-30",
+    "title": "GK-30: Schedules (p. 111)",
+    "file": "data/gk-30-schedules.json"
+  },
+  {
+    "code": "GK-31",
+    "title": "GK-31: Important Articles (pp. 112–117)",
+    "file": "data/gk-31-important-articles.json"
+  },
+  {
+    "code": "GK-32",
+    "title": "GK-32: Panchayati Raj (p. 118)",
+    "file": "data/gk-32-panchayati-raj.json"
+  },
+  {
+    "code": "GK-33",
+    "title": "GK-33: Committees & their Functions (pp. 119–120)",
+    "file": "data/gk-33-committees-functions.json"
+  },
+  {
+    "code": "GK-34",
+    "title": "GK-34: Important Constitutional Amendments (pp. 121–123)",
+    "file": "data/gk-34-constitutional-amendments.json"
+  },
+  {
+    "code": "GK-35",
+    "title": "GK-35: National Symbols (pp. 124–125)",
+    "file": "data/gk-35-national-symbols.json"
+  },
+  {
+    "code": "GK-36",
+    "title": "GK-36: Awards & Honours (pp. 126–137)",
+    "file": "data/gk-36-awards-honours.json"
+  },
+  {
+    "code": "GK-37",
+    "title": "GK-37: Science (pp. 138–148)",
+    "file": "data/gk-37-science.json"
+  },
+  {
+    "code": "GK-38",
+    "title": "GK-38: Important Agriculture Revolutions (pp. 149–150)",
+    "file": "data/gk-38-agriculture-revolutions.json"
+  },
+  {
+    "code": "GK-39",
+    "title": "GK-39: Books and Authors (pp. 151–155)",
+    "file": "data/gk-39-books-authors.json"
+  },
+  {
+    "code": "GK-40",
+    "title": "GK-40: Maharatna & Navratna Companies (pp. 156–157)",
+    "file": "data/gk-40-maharatna-navratna.json"
+  },
+  {
+    "code": "GK-41",
+    "title": "GK-41: Intelligence Agencies (p. 158)",
+    "file": "data/gk-41-intelligence-agencies.json"
+  },
+  {
+    "code": "GK-42",
+    "title": "GK-42: International Organisations & their Headquarters (pp. 159–165)",
+    "file": "data/gk-42-intl-organisations-hq.json"
+  },
+  {
+    "code": "GK-43",
+    "title": "GK-43: Largest, Longest & Highest: India & World (pp. 166–169)",
+    "file": "data/gk-43-largest-longest-highest.json"
+  },
+  {
+    "code": "GK-44",
+    "title": "GK-44: First Women & Men: India (pp. 170–174)",
+    "file": "data/gk-44-first-women-men-india.json"
+  },
+  {
+    "code": "GK-45",
+    "title": "GK-45: First In The World (pp. 175–176)",
+    "file": "data/gk-45-first-in-world.json"
+  },
+  {
+    "code": "GK-46",
+    "title": "GK-46: Game (pp. 177–189)",
+    "file": "data/gk-46-game.json"
+  },
+  {
+    "code": "GK-47",
+    "title": "GK-47: Census (pp. 190–193)",
+    "file": "data/gk-47-census.json"
+  },
+  {
+    "code": "GK-48",
+    "title": "GK-48: Important Schemes of Central Government (pp. 194–196)",
+    "file": "data/gk-48-central-schemes.json"
+  },
+  {
+    "code": "GK-49",
+    "title": "GK-49: GI Tag (pp. 197–200)",
+    "file": "data/gk-49-gi-tag.json"
+  },
+  {
+    "code": "GK-50",
+    "title": "GK-50: War Exercises (pp. 201–205)",
+    "file": "data/gk-50-war-exercises.json"
+  }
+]
