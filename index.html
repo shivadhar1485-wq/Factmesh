@@ -535,7 +535,10 @@
             </div>
 
             <div id="chapter-controls" class="learn-row" style="flex-direction: column;">
-                <select id="learn-chapter-select" style="width: 100%;" onchange="editingNodeKey=null; renderExplore()"></select>
+                <select id="learn-chapter-select" style="width: 100%;" onchange="editingNodeKey=null; updateExploreSubDropdown(); renderExplore()"></select>
+                <div id="learn-sub-wrap" class="learn-row hidden" style="width: 100%;">
+                    <select id="learn-sub-select" style="width: 100%;" onchange="editingNodeKey=null; renderExplore()"></select>
+                </div>
             </div>
 
             <div id="web-controls" class="learn-row hidden">
@@ -588,7 +591,10 @@
                 </select>
             </div>
             <div id="test-chapter-wrap" class="learn-row hidden">
-                <select id="test-chapter-select" onchange="nextQuestion()"></select>
+                <select id="test-chapter-select" onchange="updateTestSubDropdown(); nextQuestion()"></select>
+            </div>
+            <div id="test-sub-wrap" class="learn-row hidden">
+                <select id="test-sub-select" onchange="nextQuestion()"></select>
             </div>
             <div id="test-hub-wrap" class="learn-row hidden">
                 <select id="test-hub-select" onchange="nextQuestion()"></select>
@@ -723,7 +729,7 @@
             <div class="bank-sub">Need a topic not in the list? Add it here and it saves to <code>data/manifest.json</code>.</div>
             <div class="learn-row" style="width: 100%; margin-bottom: 4px;">
                 <input type="text" id="new-ch-code" placeholder="GK-51" style="max-width: 88px; margin: 0;">
-                <input type="text" id="new-ch-title" placeholder="Topic name (e.g., Assam History)" style="margin: 0;">
+                <input type="text" id="new-ch-title" placeholder="Topic name (e.g., Assam GA)" style="margin: 0;">
             </div>
             <div class="btn-row">
                 <button type="button" class="action-btn secondary" onclick="addCustomChapter()">+ Add Chapter</button>
@@ -735,7 +741,7 @@
 
         <div class="bank-section">
             <label class="bank-label">2. Paste Extracted Node JSON (One Page at a Time)</label>
-            <div class="bank-sub">Paste the JSON array extracted from your book photo. Reverse links are auto-built by the site.</div>
+            <div class="bank-sub">Add <code>"Sub": "Ahom Dynasty"</code> inside <code>props</code> to create sub-sections inside any chapter.</div>
             <textarea id="json-paste-box" placeholder='[{"name":"Hirakud Dam","type":"Dam","props":{"Length":"25.79 km","Built":"1957"},"links":[{"rel":"river","to":"Mahanadi"},{"rel":"state","to":"Odisha"}],"hook":"Longest earthen dam in India"}]'></textarea>
             <div class="btn-row">
                 <button type="button" class="action-btn secondary" onclick="previewPastedJson()">1. Validate &amp; Preview</button>
@@ -852,7 +858,6 @@
                 links: [
                     { rel: "flows_through", to: "Chhattisgarh" },
                     { rel: "flows_through", to: "Odisha" },
-                    { rel: "tributary_of", to: "Mahanadi" },
                     { rel: "dam", to: "Hirakud Dam", note: "Sambalpur" }
                 ],
                 hook: "Sihawa -> Seonath & Tel -> Hirakud in Odisha"
@@ -1164,9 +1169,64 @@
         document.getElementById('loaded-ch-count').innerText = `${loadedChapters}/${chapterManifest.length}`;
 
         populateWebDropdowns();
+        updateExploreSubDropdown();
+        updateTestSubDropdown();
         buildQuestionBank();
         document.getElementById('pool-size').innerText = questionBank.length;
         document.getElementById('weak-count').innerText = questionBank.filter(q => (weightsMap[q.id] || 1) > 1).length;
+    }
+
+    function updateExploreSubDropdown() {
+        const ch = document.getElementById('learn-chapter-select').value;
+        const wrap = document.getElementById('learn-sub-wrap');
+        const sel = document.getElementById('learn-sub-select');
+        if (!ch || ch === 'ALL') {
+            wrap.classList.add('hidden');
+            sel.innerHTML = '<option value="ALL">All Sub-sections</option>';
+            return;
+        }
+        const subs = Array.from(new Set(
+            Object.values(graphNodes)
+                .filter(n => n.chapters.has(ch) && n.props.Sub)
+                .map(n => n.props.Sub)
+        )).sort();
+        if (!subs.length) {
+            wrap.classList.add('hidden');
+            sel.innerHTML = '<option value="ALL">All Sub-sections</option>';
+            return;
+        }
+        const prev = sel.value;
+        sel.innerHTML = '<option value="ALL">All Sub-sections</option>' +
+            subs.map(s => `<option value="${escAttr(s)}">${s}</option>`).join('');
+        if (subs.includes(prev)) sel.value = prev;
+        wrap.classList.remove('hidden');
+    }
+
+    function updateTestSubDropdown() {
+        const scope = document.getElementById('test-scope-select').value;
+        const wrap = document.getElementById('test-sub-wrap');
+        const sel = document.getElementById('test-sub-select');
+        if (scope !== 'chapter') {
+            wrap.classList.add('hidden');
+            sel.innerHTML = '<option value="ALL">All Sub-sections</option>';
+            return;
+        }
+        const ch = document.getElementById('test-chapter-select').value;
+        const subs = Array.from(new Set(
+            Object.values(graphNodes)
+                .filter(n => n.chapters.has(ch) && n.props.Sub)
+                .map(n => n.props.Sub)
+        )).sort();
+        if (!subs.length) {
+            wrap.classList.add('hidden');
+            sel.innerHTML = '<option value="ALL">All Sub-sections</option>';
+            return;
+        }
+        const prev = sel.value;
+        sel.innerHTML = '<option value="ALL">All Sub-sections (Holistic)</option>' +
+            subs.map(s => `<option value="${escAttr(s)}">${s}</option>`).join('');
+        if (subs.includes(prev)) sel.value = prev;
+        wrap.classList.remove('hidden');
     }
 
     function populateWebDropdowns() {
@@ -1296,7 +1356,7 @@
         const chOpts = chapterManifest.map(c => `<option value="${c.code}" ${c.code === chCode ? 'selected' : ''}>${c.code}</option>`).join('');
         const propRows = Object.entries(raw.props || {}).map(([k, v]) => `
             <div class="editor-row prop-edit-row">
-                <input type="text" class="ep-key" value="${escAttr(k)}" placeholder="Key (e.g., Region)" style="flex: 0.9;">
+                <input type="text" class="ep-key" value="${escAttr(k)}" placeholder="Key (e.g., Sub)" style="flex: 0.9;">
                 <input type="text" class="ep-val" value="${escAttr(v)}" placeholder="Value" style="flex: 1.4;">
                 <button type="button" class="tiny-del-btn" onclick="this.parentElement.remove()">×</button>
             </div>
@@ -1351,7 +1411,7 @@
         const div = document.createElement('div');
         div.className = 'editor-row prop-edit-row';
         div.innerHTML = `
-            <input type="text" class="ep-key" placeholder="Key (e.g., Year)" style="flex: 0.9;">
+            <input type="text" class="ep-key" placeholder="Key (e.g., Sub)" style="flex: 0.9;">
             <input type="text" class="ep-val" placeholder="Value" style="flex: 1.4;">
             <button type="button" class="tiny-del-btn" onclick="this.parentElement.remove()">×</button>
         `;
@@ -1611,8 +1671,10 @@
         crumbEl.classList.add('hidden');
         const chCode = document.getElementById('learn-chapter-select').value;
         const filterCh = chCode === 'ALL' ? null : chCode;
+        const subFilter = document.getElementById('learn-sub-select').value || 'ALL';
         const nodes = Object.values(graphNodes).filter(n => {
             if (filterCh && !n.chapters.has(filterCh)) return false;
+            if (filterCh && subFilter !== 'ALL' && n.props.Sub !== subFilter) return false;
             if (!matchesExploreRegion(n)) return false;
             if (search) {
                 const hay = `${n.name} ${Array.from(n.types).join(' ')} ${Object.values(n.props).join(' ')} ${n.outLinks.map(l => l.toName + ' ' + l.note).join(' ')}`.toLowerCase();
@@ -1624,10 +1686,10 @@
         document.getElementById('visible-count-label').innerText = `Showing ${nodes.length} entries`;
         listEl.innerHTML = nodes.length
             ? nodes.map(n => renderNodeCard(n, chCode === 'ALL' ? Array.from(n.chapters).join(', ') : chCode, filterCh)).join('')
-            : `<div class="gk-item">No entries in this chapter yet. Paste a page in GitHub Sync to add it.</div>`;
+            : `<div class="gk-item">No entries in this filter yet. Paste a page in GitHub Sync to add it.</div>`;
     }
 
-    // ================= GRAPH-AWARE, REGION-AWARE, STRICT-CHAPTER MCQ GENERATOR =================
+    // ================= GRAPH-AWARE, REGION-AWARE, SUB-SECTION MCQ GENERATOR =================
     function detectQuestionRegion(node, chList) {
         if (node.key === 'assam' || chList.some(c => (chapterManifest.find(m => m.code === c)?.title || '').toLowerCase().includes('assam'))) {
             return 'assam';
@@ -1644,10 +1706,11 @@
 
         allNodes.forEach(node => {
             const nodeReg = (node.props.Region || '').toLowerCase();
+            const nodeSub = node.props.Sub || '';
 
             Object.entries(node.props).forEach(([pk, pv]) => {
                 const keyLow = pk.toLowerCase();
-                if (keyLow === 'note' || keyLow === 'region' || keyLow === 'includes') return;
+                if (keyLow === 'note' || keyLow === 'region' || keyLow === 'includes' || keyLow === 'sub' || keyLow === 'section') return;
                 if (skipYears && (keyLow === 'established' || keyLow === 'unesco_year')) return;
 
                 const propChList = Array.from(node.propChapters[pk] || node.chapters);
@@ -1661,11 +1724,12 @@
                     questionBank.push({
                         id: `prop_${node.key}_${pk}`,
                         kind: 'prop',
+                        sub: nodeSub,
                         region: detectQuestionRegion(node, propChList),
                         chList: propChList,
                         hubKeys: [node.key],
                         prompt: `${niceRel(pk)} of ${node.name}?`,
-                        hint: `${node.type} · Property${nodeReg ? ' · ' + niceRel(nodeReg) : ''}`,
+                        hint: `${node.type} · Property${nodeSub ? ' · ' + nodeSub : ''}${nodeReg ? ' · ' + niceRel(nodeReg) : ''}`,
                         answer: pv,
                         distractors: shuffle(peerVals).slice(0, 3),
                         hook: node.hooks[0] || ''
@@ -1686,11 +1750,12 @@
                     questionBank.push({
                         id: `link_${node.key}_${lk.rel}_${lk.toKey}_${lk.ch}`,
                         kind: 'link',
+                        sub: nodeSub,
                         region: detectQuestionRegion(node, [lk.ch]),
                         chList: [lk.ch],
                         hubKeys: [node.key, lk.toKey],
                         prompt: `${node.name} — ${niceRel(lk.rel)}?`,
-                        hint: `${node.type} → ${targetNode?.type || 'Entity'}`,
+                        hint: `${node.type} → ${targetNode?.type || 'Entity'}${nodeSub ? ' · ' + nodeSub : ''}`,
                         answer: lk.toName,
                         distractors: shuffle(peerTargets).slice(0, 3),
                         hook: lk.note || node.hooks[0] || ''
@@ -1719,11 +1784,12 @@
                         questionBank.push({
                             id: `odd_${node.key}_${grp}`,
                             kind: 'odd',
+                            sub: nodeSub,
                             region: detectQuestionRegion(node, groupChList),
                             chList: groupChList,
                             hubKeys: [node.key],
                             prompt: `Which of these is NOT linked to ${node.name} (${niceRel(grp)})?`,
-                            hint: `Odd-One-Out`,
+                            hint: `Odd-One-Out${nodeSub ? ' · ' + nodeSub : ''}`,
                             answer: correctOut,
                             distractors: insiders.map(i => i.name),
                             hook: node.hooks[0] || ''
@@ -1756,6 +1822,7 @@
         const s = document.getElementById('test-scope-select').value;
         document.getElementById('test-chapter-wrap').classList.toggle('hidden', s !== 'chapter');
         document.getElementById('test-hub-wrap').classList.toggle('hidden', s !== 'hub');
+        updateTestSubDropdown();
         nextQuestion();
     }
 
@@ -1783,6 +1850,10 @@
         if (scope === 'chapter') {
             const ch = document.getElementById('test-chapter-select').value;
             pool = pool.filter(q => q.chList.includes(ch));
+            const sub = document.getElementById('test-sub-select').value;
+            if (sub && sub !== 'ALL') {
+                pool = pool.filter(q => q.sub === sub);
+            }
         } else if (scope === 'hub') {
             const hk = document.getElementById('test-hub-select').value;
             pool = pool.filter(q => q.hubKeys.includes(hk));
@@ -1792,7 +1863,7 @@
             currentQ = null;
             document.getElementById('type-indicator').innerText = 'ADD MORE LINKS';
             document.getElementById('question').innerText = 'No questions match this filter yet.';
-            document.getElementById('sub-hint').innerText = 'Try "All Regions", "Full Web Random", or adjust your 0x type weights.';
+            document.getElementById('sub-hint').innerText = 'Try "All Sub-sections", "All Regions", or adjust your 0x type weights.';
             document.getElementById('mcq-input-area').innerHTML = '';
             return;
         }
@@ -1922,8 +1993,8 @@
         document.querySelectorAll('.tab-btn').forEach((b, i) => b.classList.toggle('active', ['learn', 'test', 'bank'][i] === v));
         document.querySelectorAll('.view-panel').forEach(p => p.classList.remove('active'));
         document.getElementById(`${v}-view`).classList.add('active');
-        if (v === 'learn') renderExplore();
-        if (v === 'test') nextQuestion();
+        if (v === 'learn') { updateExploreSubDropdown(); renderExplore(); }
+        if (v === 'test') { updateTestSubDropdown(); nextQuestion(); }
     }
 
     // ================= DYNAMIC CHAPTERS & GITHUB SYNC =================
@@ -1947,7 +2018,7 @@
 
         const rawTitle = titleInput.value.trim();
         if (!rawTitle) {
-            status.innerText = 'Enter a chapter title first (e.g., Assam History).';
+            status.innerText = 'Enter a chapter title first (e.g., Assam GA).';
             return;
         }
         const nextNum = chapterManifest.length + 1;
