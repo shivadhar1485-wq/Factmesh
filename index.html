@@ -100,7 +100,7 @@
             border: none;
             background: none;
             color: var(--text-light);
-            font-size: 0.84rem;
+            font-size: 0.82rem;
             font-weight: 600;
             cursor: pointer;
             border-radius: 4px;
@@ -176,6 +176,35 @@
         input:checked + .slider { background-color: var(--primary-dark); border-color: var(--primary); }
         input:checked + .slider:before { transform: translateX(16px); background-color: var(--accent); }
 
+        .weight-strip {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            justify-content: space-between;
+            gap: 6px;
+            width: 97%;
+            margin: 0 auto;
+            background: var(--panel-bg);
+            border: 1px solid var(--border);
+            border-radius: 6px;
+            padding: 6px 8px;
+            font-size: 0.74rem;
+            color: var(--text-light);
+        }
+        .weight-strip label {
+            display: flex;
+            align-items: center;
+            gap: 4px;
+            font-weight: 600;
+        }
+        .weight-strip select {
+            width: auto;
+            margin: 0;
+            padding: 3px 5px;
+            font-size: 0.74rem;
+            border-width: 1px;
+        }
+
         .list-meta-bar {
             width: 97%;
             margin: 0 auto 6px auto;
@@ -212,12 +241,12 @@
             gap: 6px;
             margin-bottom: 6px;
         }
-        .gk-top-right { display: flex; align-items: center; gap: 5px; flex-shrink: 0; }
-        .gk-title-group { display: flex; align-items: baseline; gap: 6px; flex-wrap: wrap; }
-        .gk-term { color: var(--accent); font-size: 1.05rem; font-weight: 700; cursor: pointer; }
+        .gk-top-right { display: flex; align-items: center; gap: 4px; flex-shrink: 0; flex-wrap: wrap; justify-content: flex-end; }
+        .gk-title-group { display: flex; align-items: baseline; gap: 5px; flex-wrap: wrap; }
+        .gk-term { color: var(--accent); font-size: 1.03rem; font-weight: 700; cursor: pointer; }
         .gk-term:hover { text-decoration: underline; }
         .type-badge {
-            font-size: 0.65rem;
+            font-size: 0.64rem;
             color: var(--cyan);
             background: rgba(56, 189, 248, 0.1);
             border: 1px solid rgba(56, 189, 248, 0.35);
@@ -227,7 +256,7 @@
             font-weight: 700;
         }
         .gk-ch-tag {
-            font-size: 0.65rem;
+            font-size: 0.64rem;
             text-transform: uppercase;
             padding: 2px 6px;
             border-radius: 4px;
@@ -240,11 +269,26 @@
             background: rgba(245, 158, 11, 0.12);
             border: 1px solid rgba(245, 158, 11, 0.4);
             color: var(--accent);
-            font-size: 0.69rem;
+            font-size: 0.68rem;
             font-weight: 700;
-            padding: 2px 7px;
+            padding: 2px 6px;
             border-radius: 4px;
             cursor: pointer;
+        }
+        .star-chip-btn {
+            background: #152126;
+            border: 1px solid var(--border);
+            color: var(--text-light);
+            font-size: 0.68rem;
+            font-weight: 700;
+            padding: 2px 6px;
+            border-radius: 4px;
+            cursor: pointer;
+        }
+        .star-chip-btn.boosted {
+            background: rgba(251, 191, 36, 0.14);
+            border-color: rgba(251, 191, 36, 0.55);
+            color: var(--warn);
         }
 
         .props-grid {
@@ -435,13 +479,19 @@
         button.action-btn.secondary {
             background-color: var(--panel-bg); border: 1.5px solid var(--border); color: var(--text); box-shadow: none;
         }
+        button.action-btn.adre-btn {
+            background-color: rgba(245, 158, 11, 0.16);
+            border: 1.5px solid var(--accent);
+            color: var(--accent);
+            box-shadow: none;
+        }
 
         #feedback { margin-top: 11px; font-size: 0.9rem; font-weight: 600; min-height: 22px; line-height: 1.4; }
         .correct { color: var(--correct); }
         .slow { color: var(--warn); }
         .wrong { color: var(--wrong); }
 
-        #stats {
+        .stats-bar {
             margin-top: 13px; font-size: 0.77rem; color: var(--text-light); display: flex;
             justify-content: space-between; align-items: center; border-top: 1px solid var(--border);
             padding-top: 10px; width: 97%; margin-left: auto; margin-right: auto;
@@ -455,7 +505,7 @@
         .bank-label { display: block; font-size: 0.8rem; font-weight: 700; color: var(--accent); margin-bottom: 5px; text-transform: uppercase; letter-spacing: 0.6px; }
         .bank-sub { font-size: 0.77rem; color: var(--text-light); margin-bottom: 7px; line-height: 1.35; }
         .btn-row { display: flex; gap: 7px; width: 100%; margin-top: 8px; }
-        .btn-row .action-btn { margin-top: 0; flex: 1; font-size: 0.86rem; padding: 10px 6px; }
+        .btn-row .action-btn { margin-top: 0; flex: 1; font-size: 0.84rem; padding: 10px 6px; }
         .preview-box {
             background: var(--panel-bg); border: 1px solid var(--border); border-radius: 6px;
             padding: 8px; margin-top: 8px; font-size: 0.78rem; max-height: 160px; overflow-y: auto;
@@ -475,7 +525,7 @@
     <button class="tab-btn" onclick="switchView('bank')">GitHub Sync</button>
 </div>
 
-<!-- ================= EXPLORE VIEW (CHAPTER-WISE + RELATION-WISE + INLINE EDIT) ================= -->
+<!-- ================= EXPLORE VIEW ================= -->
 <div id="learn-view" class="view-panel active">
     <div class="card">
         <div class="controls-container">
@@ -491,6 +541,12 @@
             <div id="web-controls" class="learn-row hidden">
                 <select id="web-type-select" onchange="onWebTypeChange()"></select>
                 <select id="web-hub-select" onchange="selectHubFromDropdown()"></select>
+            </div>
+
+            <div class="direction-toggle">
+                <button class="dir-btn active" data-exreg="ALL" onclick="setExploreRegion('ALL')">All Regions</button>
+                <button class="dir-btn" data-exreg="India" onclick="setExploreRegion('India')">India</button>
+                <button class="dir-btn" data-exreg="World" onclick="setExploreRegion('World')">World</button>
             </div>
 
             <div class="learn-row">
@@ -526,9 +582,9 @@
         <div class="controls-container">
             <div class="learn-row">
                 <select id="test-scope-select" onchange="handleTestScopeChange()">
-                    <option value="all">Full Web Random (All Loaded Facts)</option>
+                    <option value="all">Full Web Random (Weighted)</option>
                     <option value="chapter">Single Chapter Only</option>
-                    <option value="hub">Single Hub Only (e.g., Odisha / Mahanadi)</option>
+                    <option value="hub">Single Hub Only (e.g., Assam / Brahmaputra)</option>
                 </select>
             </div>
             <div id="test-chapter-wrap" class="learn-row hidden">
@@ -537,11 +593,53 @@
             <div id="test-hub-wrap" class="learn-row hidden">
                 <select id="test-hub-select" onchange="nextQuestion()"></select>
             </div>
+
+            <div class="direction-toggle">
+                <button class="dir-btn active" data-treg="ALL" onclick="setTestRegion('ALL')">All Regions</button>
+                <button class="dir-btn" data-treg="India" onclick="setTestRegion('India')">India Only</button>
+                <button class="dir-btn" data-treg="World" onclick="setTestRegion('World')">World Only</button>
+            </div>
+
             <div class="direction-toggle">
                 <button class="dir-btn active" data-qtype="mixed" onclick="setQuizKind('mixed')">Mixed</button>
                 <button class="dir-btn" data-qtype="prop" onclick="setQuizKind('prop')">Properties</button>
                 <button class="dir-btn" data-qtype="link" onclick="setQuizKind('link')">Links</button>
                 <button class="dir-btn" data-qtype="odd" onclick="setQuizKind('odd')">Odd-One-Out</button>
+            </div>
+
+            <div class="weight-strip">
+                <label>Prop:
+                    <select id="wt-prop" onchange="saveTypeWeights()">
+                        <option value="0">0x</option>
+                        <option value="0.5">0.5x</option>
+                        <option value="1">1x</option>
+                        <option value="2">2x</option>
+                        <option value="3">3x</option>
+                        <option value="5">5x</option>
+                    </select>
+                </label>
+                <label>Link:
+                    <select id="wt-link" onchange="saveTypeWeights()">
+                        <option value="0">0x</option>
+                        <option value="1">1x</option>
+                        <option value="2">2x</option>
+                        <option value="3" selected>3x</option>
+                        <option value="5">5x</option>
+                    </select>
+                </label>
+                <label>Odd:
+                    <select id="wt-odd" onchange="saveTypeWeights()">
+                        <option value="0">0x</option>
+                        <option value="1">1x</option>
+                        <option value="2" selected>2x</option>
+                        <option value="3">3x</option>
+                        <option value="5">5x</option>
+                    </select>
+                </label>
+                <label style="color: var(--cyan);">
+                    <input type="checkbox" id="skip-years-toggle" checked onchange="toggleSkipYears()" style="width:auto;margin:0;">
+                    Skip Years
+                </label>
             </div>
         </div>
 
@@ -559,17 +657,66 @@
         <button id="submit-btn" class="action-btn" onclick="checkAnswer()">Submit</button>
         <div id="feedback"></div>
 
-        <div id="stats">
-            <span>Pool: <span id="pool-size">0</span> questions</span>
+        <div class="stats-bar">
+            <span>Pool: <span id="pool-size">0</span> Qs</span>
             <span>Weak: <span id="weak-count">0</span></span>
             <button type="button" class="reset-btn" onclick="resetWeights()">Reset Weights</button>
         </div>
     </div>
 </div>
 
-<!-- ================= GITHUB SYNC & DYNAMIC CHAPTERS ================= -->
+<!-- ================= GITHUB SYNC & WEIGHTAGE ================= -->
 <div id="bank-view" class="view-panel">
     <div class="card">
+        <div class="bank-section">
+            <label class="bank-label">ADRE &amp; Custom Weightage (Multiplier)</label>
+            <div class="bank-sub">Boost chapters, regions, or individual nodes (<code>★</code> in Explore). Formula: <code>Memory × Chapter × Node × Type × Region</code>.</div>
+            <div class="learn-row" style="width: 100%; margin-bottom: 6px;">
+                <select id="wt-ch-select" onchange="loadChapterWeightUI()" style="flex: 1.6; margin: 0;"></select>
+                <select id="wt-ch-val" onchange="saveChapterWeight()" style="flex: 0.7; margin: 0;">
+                    <option value="0.5">0.5x</option>
+                    <option value="1">1x</option>
+                    <option value="2">2x</option>
+                    <option value="3">3x</option>
+                    <option value="5">5x</option>
+                </select>
+            </div>
+            <div class="weight-strip" style="width: 100%; margin-bottom: 6px;">
+                <label>India:
+                    <select id="wt-reg-india" onchange="saveRegionWeights()">
+                        <option value="0.5">0.5x</option>
+                        <option value="1">1x</option>
+                        <option value="2">2x</option>
+                        <option value="3">3x</option>
+                        <option value="5">5x</option>
+                    </select>
+                </label>
+                <label>World:
+                    <select id="wt-reg-world" onchange="saveRegionWeights()">
+                        <option value="0.5">0.5x</option>
+                        <option value="1">1x</option>
+                        <option value="2">2x</option>
+                        <option value="3">3x</option>
+                        <option value="5">5x</option>
+                    </select>
+                </label>
+                <label>Assam:
+                    <select id="wt-reg-assam" onchange="saveRegionWeights()">
+                        <option value="1">1x</option>
+                        <option value="2">2x</option>
+                        <option value="3">3x</option>
+                        <option value="5">5x</option>
+                    </select>
+                </label>
+            </div>
+            <div class="btn-row">
+                <button type="button" class="action-btn adre-btn" onclick="applyAdrePreset()">Apply ADRE Preset</button>
+                <button type="button" class="action-btn secondary" onclick="resetAllPriorityWeights()">Reset All 1x</button>
+            </div>
+        </div>
+
+        <hr style="border: 0; border-top: 1px solid var(--border); margin: 12px 0;">
+
         <div class="bank-section">
             <label class="bank-label">1. Target Chapter (or Add a New Topic)</label>
             <select id="import-chapter-select" style="width: 100%; margin-bottom: 8px;" onchange="clearPreview()"></select>
@@ -613,7 +760,7 @@
             </div>
         </div>
 
-        <div id="stats" style="margin-top: 10px;">
+        <div class="stats-bar" style="margin-top: 10px;">
             <span>Chapters Loaded: <span id="loaded-ch-count">0</span></span>
             <button type="button" class="reset-btn" onclick="downloadCurrentChapterJson()">Download Chapter JSON</button>
         </div>
@@ -677,6 +824,11 @@
     const STORAGE_MANIFEST_KEY = 'gk_web_manifest_v2';
     const STORAGE_CACHE_KEY = 'gk_web_cache_v2';
     const STORAGE_WEIGHTS_KEY = 'gk_web_weights_v1';
+    const STORAGE_CH_WEIGHTS_KEY = 'gk_web_ch_weights_v1';
+    const STORAGE_NODE_WEIGHTS_KEY = 'gk_web_node_weights_v1';
+    const STORAGE_TYPE_WEIGHTS_KEY = 'gk_web_type_weights_v1';
+    const STORAGE_REG_WEIGHTS_KEY = 'gk_web_reg_weights_v1';
+    const STORAGE_SKIP_YEARS_KEY = 'gk_web_skip_years_v1';
     const STORAGE_GH_CREDS_KEY = 'gk_web_gh_creds_v1';
     const MANIFEST_FILE = 'data/manifest.json';
 
@@ -684,68 +836,47 @@
         "GK-04": [
             {
                 name: "Sattriya", type: "Dance",
-                props: { Classification: "Classical", Recognised: "2000", Founder: "Srimanta Sankardev" },
+                props: { Classification: "Classical", Recognised: "2000", Founder: "Srimanta Sankardev", Region: "India" },
                 links: [{ rel: "state", to: "Assam" }]
             },
             {
                 name: "Odissi", type: "Dance",
-                props: { Classification: "Classical", Origin: "Natya Shastra / Odra" },
+                props: { Classification: "Classical", Origin: "Natya Shastra / Odra", Region: "India" },
                 links: [{ rel: "state", to: "Odisha" }, { rel: "exponent", to: "Kelucharan Mohapatra" }]
             }
         ],
         "GK-07": [
             {
                 name: "Mahanadi", type: "River",
-                props: { Length: "851 km", Origin: "Sihawa Mountain, Chhattisgarh", Mouth: "Bay of Bengal" },
+                props: { Length: "851 km", Origin: "Sihawa Mountain, Chhattisgarh", Mouth: "Bay of Bengal", Region: "India" },
                 links: [
                     { rel: "flows_through", to: "Chhattisgarh" },
                     { rel: "flows_through", to: "Odisha" },
-                    { rel: "tributary", to: "Seonath", note: "Left, 383 km" },
-                    { rel: "tributary", to: "Tel", note: "Right, 296 km" },
+                    { rel: "tributary_of", to: "Mahanadi" },
                     { rel: "dam", to: "Hirakud Dam", note: "Sambalpur" }
                 ],
                 hook: "Sihawa -> Seonath & Tel -> Hirakud in Odisha"
             },
             {
                 name: "Brahmaputra", type: "River",
-                props: { Length: "2900 km (916 km in India)", Origin: "Angsi Glacier, Tibet", Mouth: "Bay of Bengal" },
+                props: { Length: "2900 km (916 km in India)", Origin: "Angsi Glacier, Tibet", Mouth: "Bay of Bengal", Region: "India" },
                 links: [
                     { rel: "flows_through", to: "Arunachal Pradesh" },
                     { rel: "flows_through", to: "Assam" },
                     { rel: "tributary", to: "Subansiri", note: "Right bank, largest tributary" },
-                    { rel: "tributary", to: "Lohit", note: "Left bank" },
                     { rel: "temple", to: "Kamakhya Temple", note: "Nilachal Hill, Guwahati" }
                 ]
             }
         ],
-        "GK-13": [
-            {
-                name: "Hirakud Dam", type: "Dam",
-                props: { Length: "25.79 km", Year: "1957", Note: "Longest earthen dam in India" },
-                links: [{ rel: "river", to: "Mahanadi" }, { rel: "state", to: "Odisha" }]
-            }
-        ],
         "GK-14": [
             {
-                name: "Kaziranga National Park", type: "Sanctuary",
-                props: { Status: "UNESCO (1985)", Famous_For: "One-horned rhinoceros" },
+                name: "Kaziranga National Park", type: "National Park",
+                props: { Status: "UNESCO (1985)", Famous_For: "One-horned rhinoceros", Region: "India" },
                 links: [{ rel: "state", to: "Assam" }, { rel: "river", to: "Brahmaputra" }]
             },
             {
-                name: "Simlipal National Park", type: "Sanctuary",
-                props: { Status: "Biosphere & Tiger Reserve" },
-                links: [{ rel: "state", to: "Odisha" }]
-            }
-        ],
-        "GK-17": [
-            {
-                name: "Digboi Refinery", type: "Refinery",
-                props: { Founded: "1901", Operator: "IOCL", Note: "Oldest operating refinery in Asia" },
-                links: [{ rel: "state", to: "Assam" }]
-            },
-            {
-                name: "Paradip Refinery", type: "Refinery",
-                props: { Operator: "IOCL", Capacity: "15 MMTPA" },
+                name: "Simlipal National Park", type: "National Park",
+                props: { Status: "Biosphere & Tiger Reserve", Region: "India" },
                 links: [{ rel: "state", to: "Odisha" }]
             }
         ]
@@ -756,6 +887,7 @@
         river: "on_this_river",
         flows_through: "river",
         tributary: "tributary_of",
+        tributary_of: "tributary",
         dam: "dam_on",
         refinery: "refinery_in",
         sanctuary: "sanctuary_in",
@@ -770,7 +902,15 @@
     let graphNodes = {};
     let questionBank = [];
     let weightsMap = {};
+    let chWeights = {};
+    let nodeWeights = {};
+    let typeWeights = { prop: 1, link: 3, odd: 2 };
+    let regionWeights = { india: 1, world: 1, assam: 1 };
+    let skipYears = true;
+
     let browseMode = 'chapter';
+    let exploreRegion = 'ALL';
+    let testRegion = 'ALL';
     let activeHubKey = null;
     let hubHistory = [];
     let editingNodeKey = null;
@@ -805,11 +945,26 @@
         }
         try {
             weightsMap = JSON.parse(localStorage.getItem(STORAGE_WEIGHTS_KEY) || '{}');
+            chWeights = JSON.parse(localStorage.getItem(STORAGE_CH_WEIGHTS_KEY) || '{}');
+            nodeWeights = JSON.parse(localStorage.getItem(STORAGE_NODE_WEIGHTS_KEY) || '{}');
+            typeWeights = JSON.parse(localStorage.getItem(STORAGE_TYPE_WEIGHTS_KEY) || '{"prop":1,"link":3,"odd":2}');
+            regionWeights = JSON.parse(localStorage.getItem(STORAGE_REG_WEIGHTS_KEY) || '{"india":1,"world":1,"assam":1}');
+            const savedSkip = localStorage.getItem(STORAGE_SKIP_YEARS_KEY);
+            skipYears = savedSkip === null ? true : savedSkip === 'true';
+
             const creds = JSON.parse(localStorage.getItem(STORAGE_GH_CREDS_KEY) || '{}');
             if (creds.repo) document.getElementById('gh-repo-input').value = creds.repo;
             if (creds.branch) document.getElementById('gh-branch-input').value = creds.branch;
             if (creds.token) document.getElementById('gh-token-input').value = creds.token;
         } catch (e) {}
+
+        document.getElementById('wt-prop').value = String(typeWeights.prop ?? 1);
+        document.getElementById('wt-link').value = String(typeWeights.link ?? 3);
+        document.getElementById('wt-odd').value = String(typeWeights.odd ?? 2);
+        document.getElementById('wt-reg-india').value = String(regionWeights.india ?? 1);
+        document.getElementById('wt-reg-world').value = String(regionWeights.world ?? 1);
+        document.getElementById('wt-reg-assam').value = String(regionWeights.assam ?? 1);
+        document.getElementById('skip-years-toggle').checked = skipYears;
 
         initSelectors();
         rebuildGraphAndQuestions();
@@ -819,6 +974,102 @@
     function saveCache() { try { localStorage.setItem(STORAGE_CACHE_KEY, JSON.stringify(chapterDataMap)); } catch (e) {} }
     function saveWeights() { try { localStorage.setItem(STORAGE_WEIGHTS_KEY, JSON.stringify(weightsMap)); } catch (e) {} }
 
+    function saveTypeWeights() {
+        typeWeights = {
+            prop: parseFloat(document.getElementById('wt-prop').value),
+            link: parseFloat(document.getElementById('wt-link').value),
+            odd: parseFloat(document.getElementById('wt-odd').value)
+        };
+        localStorage.setItem(STORAGE_TYPE_WEIGHTS_KEY, JSON.stringify(typeWeights));
+    }
+
+    function saveRegionWeights() {
+        regionWeights = {
+            india: parseFloat(document.getElementById('wt-reg-india').value),
+            world: parseFloat(document.getElementById('wt-reg-world').value),
+            assam: parseFloat(document.getElementById('wt-reg-assam').value)
+        };
+        localStorage.setItem(STORAGE_REG_WEIGHTS_KEY, JSON.stringify(regionWeights));
+    }
+
+    function loadChapterWeightUI() {
+        const ch = document.getElementById('wt-ch-select').value;
+        document.getElementById('wt-ch-val').value = String(chWeights[ch] ?? 1);
+    }
+
+    function saveChapterWeight() {
+        const ch = document.getElementById('wt-ch-select').value;
+        const val = parseFloat(document.getElementById('wt-ch-val').value);
+        chWeights[ch] = val;
+        localStorage.setItem(STORAGE_CH_WEIGHTS_KEY, JSON.stringify(chWeights));
+        document.getElementById('sync-status').innerText = `Set ${ch} weight to ${val}x.`;
+    }
+
+    function cycleNodeWeight(key) {
+        const steps = [1, 2, 3, 5];
+        const cur = nodeWeights[key] || 1;
+        const next = steps[(steps.indexOf(cur) + 1) % steps.length];
+        nodeWeights[key] = next;
+        localStorage.setItem(STORAGE_NODE_WEIGHTS_KEY, JSON.stringify(nodeWeights));
+        renderExplore();
+    }
+
+    function toggleSkipYears() {
+        skipYears = document.getElementById('skip-years-toggle').checked;
+        localStorage.setItem(STORAGE_SKIP_YEARS_KEY, String(skipYears));
+        buildQuestionBank();
+        document.getElementById('pool-size').innerText = questionBank.length;
+        nextQuestion();
+    }
+
+    function applyAdrePreset() {
+        const highWorldCh = ['GK-07', 'GK-12', 'GK-19', 'GK-22', 'GK-23', 'GK-25', 'GK-26'];
+        highWorldCh.forEach(c => { chWeights[c] = 4; });
+        chapterManifest.forEach(m => {
+            if (m.title.toLowerCase().includes('assam')) chWeights[m.code] = 5;
+        });
+        nodeWeights['assam'] = 5;
+        nodeWeights['brahmaputra'] = 5;
+        nodeWeights['kaziranga national park'] = 3;
+        regionWeights = { india: 1, world: 3, assam: 5 };
+        typeWeights = { prop: 1, link: 3, odd: 2 };
+
+        localStorage.setItem(STORAGE_CH_WEIGHTS_KEY, JSON.stringify(chWeights));
+        localStorage.setItem(STORAGE_NODE_WEIGHTS_KEY, JSON.stringify(nodeWeights));
+        localStorage.setItem(STORAGE_REG_WEIGHTS_KEY, JSON.stringify(regionWeights));
+        localStorage.setItem(STORAGE_TYPE_WEIGHTS_KEY, JSON.stringify(typeWeights));
+
+        document.getElementById('wt-prop').value = '1';
+        document.getElementById('wt-link').value = '3';
+        document.getElementById('wt-odd').value = '2';
+        document.getElementById('wt-reg-india').value = '1';
+        document.getElementById('wt-reg-world').value = '3';
+        document.getElementById('wt-reg-assam').value = '5';
+        loadChapterWeightUI();
+        renderExplore();
+        document.getElementById('sync-status').innerText = 'ADRE Preset applied: Assam 5x, World 3x, World Geo chapters 4x, Links 3x.';
+    }
+
+    function resetAllPriorityWeights() {
+        chWeights = {};
+        nodeWeights = {};
+        regionWeights = { india: 1, world: 1, assam: 1 };
+        typeWeights = { prop: 1, link: 1, odd: 1 };
+        localStorage.setItem(STORAGE_CH_WEIGHTS_KEY, '{}');
+        localStorage.setItem(STORAGE_NODE_WEIGHTS_KEY, '{}');
+        localStorage.setItem(STORAGE_REG_WEIGHTS_KEY, JSON.stringify(regionWeights));
+        localStorage.setItem(STORAGE_TYPE_WEIGHTS_KEY, JSON.stringify(typeWeights));
+        document.getElementById('wt-prop').value = '1';
+        document.getElementById('wt-link').value = '1';
+        document.getElementById('wt-odd').value = '1';
+        document.getElementById('wt-reg-india').value = '1';
+        document.getElementById('wt-reg-world').value = '1';
+        document.getElementById('wt-reg-assam').value = '1';
+        loadChapterWeightUI();
+        renderExplore();
+        document.getElementById('sync-status').innerText = 'Reset all chapter, node, region, and type weights to 1x.';
+    }
+
     function ensureNode(name, fallbackType = "Entity") {
         const k = normKey(name);
         if (!graphNodes[k]) {
@@ -826,14 +1077,19 @@
                 key: k,
                 name: name.trim(),
                 type: fallbackType,
+                types: new Set(fallbackType !== "Entity" ? [fallbackType] : []),
                 chapters: new Set(),
                 props: {},
+                propChapters: {},
                 outLinks: [],
                 inLinks: [],
                 hooks: []
             };
-        } else if (graphNodes[k].type === "Entity" && fallbackType !== "Entity") {
-            graphNodes[k].type = fallbackType;
+        } else {
+            if (fallbackType !== "Entity") {
+                graphNodes[k].types.add(fallbackType);
+                if (graphNodes[k].type === "Entity") graphNodes[k].type = fallbackType;
+            }
         }
         return graphNodes[k];
     }
@@ -841,7 +1097,7 @@
     function guessTypeFromRel(rel) {
         const r = String(rel || '').toLowerCase();
         if (r === 'state' || r === 'flows_through') return 'State';
-        if (r === 'river') return 'River';
+        if (r === 'river' || r === 'tributary_of') return 'River';
         if (r === 'dam') return 'Dam';
         if (r === 'refinery') return 'Refinery';
         if (r === 'sanctuary') return 'Sanctuary';
@@ -872,6 +1128,8 @@
                     Object.entries(raw.props).forEach(([pk, pv]) => {
                         if (pv !== null && pv !== undefined && String(pv).trim() !== '') {
                             node.props[pk] = String(pv).trim();
+                            if (!node.propChapters[pk]) node.propChapters[pk] = new Set();
+                            node.propChapters[pk].add(meta.code);
                         }
                     });
                 }
@@ -888,12 +1146,13 @@
                         target.chapters.add(meta.code);
                         const note = lk.note ? String(lk.note).trim() : '';
 
-                        if (!node.outLinks.some(e => e.rel === rel && e.toKey === target.key)) {
+                        if (!node.outLinks.some(e => e.rel === rel && e.toKey === target.key && e.ch === meta.code)) {
                             node.outLinks.push({ rel, toKey: target.key, toName: target.name, note, ch: meta.code });
                             totalEdges++;
                         }
-                        if (!target.inLinks.some(e => e.fromKey === node.key && e.rel === rel)) {
-                            target.inLinks.push({ rel, fromKey: node.key, fromName: node.name, fromType: node.type, note, ch: meta.code });
+                        if (!target.inLinks.some(e => e.fromKey === node.key && e.rel === rel && e.ch === meta.code)) {
+                            const fromTypeLabel = (raw.type && raw.type !== 'Entity') ? raw.type : node.type;
+                            target.inLinks.push({ rel, fromKey: node.key, fromName: node.name, fromType: fromTypeLabel, note, ch: meta.code });
                         }
                     });
                 }
@@ -912,7 +1171,12 @@
 
     function populateWebDropdowns() {
         const typeSel = document.getElementById('web-type-select');
-        const types = Array.from(new Set(Object.values(graphNodes).map(n => n.type))).sort();
+        const allTypes = new Set();
+        Object.values(graphNodes).forEach(n => {
+            if (n.types.size) n.types.forEach(t => allTypes.add(t));
+            else allTypes.add(n.type);
+        });
+        const types = Array.from(allTypes).sort();
         const prevType = typeSel.value;
         typeSel.innerHTML = `<option value="ALL">All Types</option>` + types.map(t => `<option value="${t}">${t}</option>`).join('');
         if (types.includes(prevType)) typeSel.value = prevType;
@@ -925,11 +1189,16 @@
         testHubSel.innerHTML = hubs.map(h => `<option value="${h.key}">${h.name} (${h.type})</option>`).join('');
     }
 
+    function nodeHasType(node, t) {
+        if (t === 'ALL') return true;
+        return node.type === t || node.types.has(t);
+    }
+
     function onWebTypeChange(doRender = true) {
         const selectedType = document.getElementById('web-type-select').value;
         const hubSel = document.getElementById('web-hub-select');
         const hubs = Object.values(graphNodes)
-            .filter(n => selectedType === 'ALL' || n.type === selectedType)
+            .filter(n => nodeHasType(n, selectedType))
             .sort((a, b) => a.name.localeCompare(b.name));
 
         hubSel.innerHTML = `<option value="">Pick a Hub (${hubs.length})</option>` +
@@ -983,7 +1252,19 @@
         renderExplore();
     }
 
-    // ================= INLINE NODE EDITOR (REFLECTS DIRECTLY IN DATA FILE) =================
+    function setExploreRegion(reg) {
+        exploreRegion = reg;
+        document.querySelectorAll('[data-exreg]').forEach(b => b.classList.toggle('active', b.dataset.exreg === reg));
+        renderExplore();
+    }
+
+    function setTestRegion(reg) {
+        testRegion = reg;
+        document.querySelectorAll('[data-treg]').forEach(b => b.classList.toggle('active', b.dataset.treg === reg));
+        nextQuestion();
+    }
+
+    // ================= INLINE NODE EDITOR =================
     function toggleEditNode(key) {
         editingNodeKey = (editingNodeKey === key) ? null : key;
         renderExplore();
@@ -1015,7 +1296,7 @@
         const chOpts = chapterManifest.map(c => `<option value="${c.code}" ${c.code === chCode ? 'selected' : ''}>${c.code}</option>`).join('');
         const propRows = Object.entries(raw.props || {}).map(([k, v]) => `
             <div class="editor-row prop-edit-row">
-                <input type="text" class="ep-key" value="${escAttr(k)}" placeholder="Key (e.g., Length)" style="flex: 0.9;">
+                <input type="text" class="ep-key" value="${escAttr(k)}" placeholder="Key (e.g., Region)" style="flex: 0.9;">
                 <input type="text" class="ep-val" value="${escAttr(v)}" placeholder="Value" style="flex: 1.4;">
                 <button type="button" class="tiny-del-btn" onclick="this.parentElement.remove()">×</button>
             </div>
@@ -1216,16 +1497,28 @@
         }
     }
 
-    function renderNodeCard(node, chLabel) {
+    function renderNodeCard(node, chLabel, filterCh = null) {
         const isEditing = editingNodeKey === node.key;
-        const propHtml = Object.entries(node.props || {}).length
-            ? `<div class="props-grid">${Object.entries(node.props).map(([k, v]) => `<span class="prop-chip"><strong>${niceRel(k)}:</strong>${v}</span>`).join('')}</div>`
+        const w = nodeWeights[node.key] || 1;
+        const typesList = node.types.size ? Array.from(node.types) : [node.type];
+        const typeBadges = typesList.map(t => `<span class="type-badge">${t}</span>`).join('');
+
+        const propEntries = Object.entries(node.props || {}).filter(([k]) => {
+            if (!filterCh) return true;
+            const pcs = node.propChapters[k];
+            return pcs && pcs.has(filterCh);
+        });
+        const propHtml = propEntries.length
+            ? `<div class="props-grid">${propEntries.map(([k, v]) => `<span class="prop-chip"><strong>${niceRel(k)}:</strong>${v}</span>`).join('')}</div>`
             : '';
 
+        const outLinksToShow = filterCh ? node.outLinks.filter(l => l.ch === filterCh) : node.outLinks;
+        const inLinksToShow = filterCh ? node.inLinks.filter(l => l.ch === filterCh) : node.inLinks;
+
         const outByRel = {};
-        node.outLinks.forEach(l => {
+        outLinksToShow.forEach(l => {
             if (!outByRel[l.rel]) outByRel[l.rel] = [];
-            outByRel[l.rel].push(l);
+            if (!outByRel[l.rel].some(x => x.toKey === l.toKey)) outByRel[l.rel].push(l);
         });
         const outHtml = Object.entries(outByRel).map(([rel, items]) => `
             <div class="rel-group">
@@ -1237,10 +1530,10 @@
         `).join('');
 
         const inByType = {};
-        node.inLinks.forEach(l => {
+        inLinksToShow.forEach(l => {
             const label = l.fromType !== 'Entity' ? l.fromType : (REVERSE_REL_MAP[l.rel] || 'Related');
             if (!inByType[label]) inByType[label] = [];
-            inByType[label].push(l);
+            if (!inByType[label].some(x => x.fromKey === l.fromKey)) inByType[label].push(l);
         });
         const inHtml = Object.entries(inByType).map(([lbl, items]) => `
             <div class="rel-group">
@@ -1255,23 +1548,31 @@
             ? `<div class="gk-hook">💡 ${node.hooks.join(' | ')}</div>`
             : '';
 
-        const speech = `${node.name}, ${node.type}. ${Object.entries(node.props).map(([k, v]) => `${niceRel(k)}: ${v}`).join('. ')}. ${node.outLinks.map(l => `${niceRel(l.rel)}: ${l.toName}`).join('. ')}`;
+        const speech = `${node.name}, ${typesList.join(' and ')}. ${propEntries.map(([k, v]) => `${niceRel(k)}: ${v}`).join('. ')}. ${outLinksToShow.map(l => `${niceRel(l.rel)}: ${l.toName}`).join('. ')}`;
 
         return `
             <div class="gk-item" data-speech="${escAttr(speech)}">
                 <div class="gk-item-top">
                     <div class="gk-title-group">
                         <span class="gk-term" onclick="openHub('${node.key}')">${node.name}</span>
-                        <span class="type-badge">${node.type}</span>
+                        ${typeBadges}
                     </div>
                     <div class="gk-top-right">
                         <span class="gk-ch-tag">${chLabel}</span>
+                        <button type="button" class="star-chip-btn ${w > 1 ? 'boosted' : ''}" title="Question priority multiplier" onclick="cycleNodeWeight('${escAttr(node.key)}')">★ ${w}x</button>
                         <button type="button" class="edit-chip-btn" onclick="toggleEditNode('${escAttr(node.key)}')">${isEditing ? 'Close' : '✎ Edit'}</button>
                     </div>
                 </div>
                 ${isEditing ? renderEditorHtml(node) : `${propHtml}${outHtml}${inHtml}${hookHtml}`}
             </div>
         `;
+    }
+
+    function matchesExploreRegion(n) {
+        if (exploreRegion === 'ALL') return true;
+        const reg = (n.props.Region || '').toLowerCase();
+        if (reg) return reg === exploreRegion.toLowerCase();
+        return exploreRegion === 'India';
     }
 
     function renderExplore() {
@@ -1285,15 +1586,16 @@
                 crumbEl.classList.remove('hidden');
                 document.getElementById('hub-crumb-text').innerText = `Hub: ${node.name} (${node.outLinks.length + node.inLinks.length} connections)`;
                 document.getElementById('visible-count-label').innerText = `Showing 1 hub across ${node.chapters.size} chapter(s)`;
-                listEl.innerHTML = renderNodeCard(node, Array.from(node.chapters).join(', '));
+                listEl.innerHTML = renderNodeCard(node, Array.from(node.chapters).join(', '), null);
                 return;
             }
             crumbEl.classList.add('hidden');
             const selectedType = document.getElementById('web-type-select').value;
             const nodes = Object.values(graphNodes).filter(n => {
-                if (selectedType !== 'ALL' && n.type !== selectedType) return false;
+                if (!nodeHasType(n, selectedType)) return false;
+                if (!matchesExploreRegion(n)) return false;
                 if (search) {
-                    const hay = `${n.name} ${n.type} ${Object.values(n.props).join(' ')} ${n.outLinks.map(l => l.toName + ' ' + l.note).join(' ')}`.toLowerCase();
+                    const hay = `${n.name} ${Array.from(n.types).join(' ')} ${Object.values(n.props).join(' ')} ${n.outLinks.map(l => l.toName + ' ' + l.note).join(' ')}`.toLowerCase();
                     if (!hay.includes(search)) return false;
                 }
                 return true;
@@ -1301,17 +1603,19 @@
 
             document.getElementById('visible-count-label').innerText = `Showing ${nodes.length} hubs`;
             listEl.innerHTML = nodes.length
-                ? nodes.map(n => renderNodeCard(n, Array.from(n.chapters).join(', '))).join('')
+                ? nodes.map(n => renderNodeCard(n, Array.from(n.chapters).join(', '), null)).join('')
                 : `<div class="gk-item">No matching hubs yet.</div>`;
             return;
         }
 
         crumbEl.classList.add('hidden');
         const chCode = document.getElementById('learn-chapter-select').value;
+        const filterCh = chCode === 'ALL' ? null : chCode;
         const nodes = Object.values(graphNodes).filter(n => {
-            if (chCode !== 'ALL' && !n.chapters.has(chCode)) return false;
+            if (filterCh && !n.chapters.has(filterCh)) return false;
+            if (!matchesExploreRegion(n)) return false;
             if (search) {
-                const hay = `${n.name} ${n.type} ${Object.values(n.props).join(' ')} ${n.outLinks.map(l => l.toName + ' ' + l.note).join(' ')}`.toLowerCase();
+                const hay = `${n.name} ${Array.from(n.types).join(' ')} ${Object.values(n.props).join(' ')} ${n.outLinks.map(l => l.toName + ' ' + l.note).join(' ')}`.toLowerCase();
                 if (!hay.includes(search)) return false;
             }
             return true;
@@ -1319,34 +1623,49 @@
 
         document.getElementById('visible-count-label').innerText = `Showing ${nodes.length} entries`;
         listEl.innerHTML = nodes.length
-            ? nodes.map(n => renderNodeCard(n, chCode === 'ALL' ? Array.from(n.chapters).join(', ') : chCode)).join('')
+            ? nodes.map(n => renderNodeCard(n, chCode === 'ALL' ? Array.from(n.chapters).join(', ') : chCode, filterCh)).join('')
             : `<div class="gk-item">No entries in this chapter yet. Paste a page in GitHub Sync to add it.</div>`;
     }
 
-    // ================= GRAPH-AWARE MCQ GENERATOR =================
+    // ================= GRAPH-AWARE, REGION-AWARE, STRICT-CHAPTER MCQ GENERATOR =================
+    function detectQuestionRegion(node, chList) {
+        if (node.key === 'assam' || chList.some(c => (chapterManifest.find(m => m.code === c)?.title || '').toLowerCase().includes('assam'))) {
+            return 'assam';
+        }
+        if (node.outLinks.some(l => l.toKey === 'assam')) return 'assam';
+        const reg = (node.props.Region || '').toLowerCase();
+        if (reg === 'world') return 'world';
+        return 'india';
+    }
+
     function buildQuestionBank() {
         questionBank = [];
         const allNodes = Object.values(graphNodes);
 
         allNodes.forEach(node => {
-            Object.entries(node.props).forEach(([pk, pv]) => {
-    const keyLow = pk.toLowerCase();
-    if (keyLow === 'note' || keyLow === 'region') return;
-    if (keyLow === 'established' && node.type === 'National Park') return;
+            const nodeReg = (node.props.Region || '').toLowerCase();
 
+            Object.entries(node.props).forEach(([pk, pv]) => {
+                const keyLow = pk.toLowerCase();
+                if (keyLow === 'note' || keyLow === 'region' || keyLow === 'includes') return;
+                if (skipYears && (keyLow === 'established' || keyLow === 'unesco_year')) return;
+
+                const propChList = Array.from(node.propChapters[pk] || node.chapters);
                 const peerVals = Array.from(new Set(
                     allNodes
-                        .filter(o => o.key !== node.key && o.props[pk] && o.props[pk] !== pv)
+                        .filter(o => o.key !== node.key && o.props[pk] && o.props[pk] !== pv &&
+                            (!nodeReg || (o.props.Region || '').toLowerCase() === nodeReg))
                         .map(o => o.props[pk])
                 ));
                 if (peerVals.length >= 2) {
                     questionBank.push({
                         id: `prop_${node.key}_${pk}`,
                         kind: 'prop',
-                        chList: Array.from(node.chapters),
+                        region: detectQuestionRegion(node, propChList),
+                        chList: propChList,
                         hubKeys: [node.key],
                         prompt: `${niceRel(pk)} of ${node.name}?`,
-                        hint: `${node.type} · Property`,
+                        hint: `${node.type} · Property${nodeReg ? ' · ' + niceRel(nodeReg) : ''}`,
                         answer: pv,
                         distractors: shuffle(peerVals).slice(0, 3),
                         hook: node.hooks[0] || ''
@@ -1358,14 +1677,16 @@
                 const targetNode = graphNodes[lk.toKey];
                 const peerTargets = Array.from(new Set(
                     allNodes
+                        .filter(o => !nodeReg || (o.props.Region || '').toLowerCase() === nodeReg)
                         .flatMap(o => o.outLinks)
                         .filter(ol => ol.rel === lk.rel && ol.toKey !== lk.toKey)
                         .map(ol => ol.toName)
                 ));
                 if (peerTargets.length >= 2) {
                     questionBank.push({
-                        id: `link_${node.key}_${lk.rel}_${lk.toKey}`,
+                        id: `link_${node.key}_${lk.rel}_${lk.toKey}_${lk.ch}`,
                         kind: 'link',
+                        region: detectQuestionRegion(node, [lk.ch]),
                         chList: [lk.ch],
                         hubKeys: [node.key, lk.toKey],
                         prompt: `${node.name} — ${niceRel(lk.rel)}?`,
@@ -1378,37 +1699,48 @@
             });
 
             const groups = {};
-            [...node.outLinks.map(l => ({ rel: l.rel, name: l.toName, key: l.toKey })),
-             ...node.inLinks.map(l => ({ rel: l.fromType, name: l.fromName, key: l.fromKey }))
+            [...node.outLinks.map(l => ({ rel: l.rel, name: l.toName, key: l.toKey, ch: l.ch })),
+             ...node.inLinks.map(l => ({ rel: l.fromType, name: l.fromName, key: l.fromKey, ch: l.ch }))
             ].forEach(item => {
                 if (!groups[item.rel]) groups[item.rel] = [];
-                if (!groups[item.rel].some(x => x.key === item.key)) groups[item.rel].push(item);
+                if (!groups[item.rel].some(x => x.key === item.key && x.ch === item.ch)) groups[item.rel].push(item);
             });
 
             Object.entries(groups).forEach(([grp, items]) => {
                 if (items.length < 2) return;
                 const outsiderPool = allNodes
-                    .filter(o => !items.some(i => i.key === o.key) && o.key !== node.key && (o.type === grp || o.type === guessTypeFromRel(grp)))
+                    .filter(o => !items.some(i => i.key === o.key) && o.key !== node.key && (nodeHasType(o, grp) || nodeHasType(o, guessTypeFromRel(grp))))
                     .map(o => o.name);
                 if (outsiderPool.length >= 1) {
                     const correctOut = shuffle(outsiderPool)[0];
-                    const insiders = shuffle(items).slice(0, 3).map(i => i.name);
+                    const insiders = shuffle(items).slice(0, 3);
                     if (insiders.length >= 2) {
+                        const groupChList = Array.from(new Set(insiders.map(i => i.ch)));
                         questionBank.push({
                             id: `odd_${node.key}_${grp}`,
                             kind: 'odd',
-                            chList: Array.from(node.chapters),
+                            region: detectQuestionRegion(node, groupChList),
+                            chList: groupChList,
                             hubKeys: [node.key],
                             prompt: `Which of these is NOT linked to ${node.name} (${niceRel(grp)})?`,
                             hint: `Odd-One-Out`,
                             answer: correctOut,
-                            distractors: insiders,
+                            distractors: insiders.map(i => i.name),
                             hook: node.hooks[0] || ''
                         });
                     }
                 }
             });
         });
+    }
+
+    function getQuestionWeight(q) {
+        const memW = weightsMap[q.id] || 1;
+        const chW = Math.max(...q.chList.map(c => chWeights[c] ?? 1), 0.1);
+        const nodeW = Math.max(...q.hubKeys.map(k => nodeWeights[k] ?? 1), 0.1);
+        const typeW = typeWeights[q.kind] ?? 1;
+        const regW = regionWeights[q.region] ?? 1;
+        return memW * chW * nodeW * typeW * regW;
     }
 
     function shuffle(arr) {
@@ -1440,7 +1772,14 @@
         document.getElementById('submit-btn').innerText = 'Submit';
 
         const scope = document.getElementById('test-scope-select').value;
-        let pool = questionBank.filter(q => quizKind === 'mixed' || q.kind === quizKind);
+        let pool = questionBank.filter(q => {
+            if (quizKind !== 'mixed' && q.kind !== quizKind) return false;
+            if (quizKind === 'mixed' && (typeWeights[q.kind] ?? 1) <= 0) return false;
+            if (testRegion === 'World' && q.region !== 'world') return false;
+            if (testRegion === 'India' && q.region === 'world') return false;
+            return true;
+        });
+
         if (scope === 'chapter') {
             const ch = document.getElementById('test-chapter-select').value;
             pool = pool.filter(q => q.chList.includes(ch));
@@ -1452,17 +1791,17 @@
         if (pool.length === 0) {
             currentQ = null;
             document.getElementById('type-indicator').innerText = 'ADD MORE LINKS';
-            document.getElementById('question').innerText = 'Not enough peers to generate distractors in this filter yet.';
-            document.getElementById('sub-hint').innerText = 'Try "Full Web Random" or add another page via GitHub Sync.';
+            document.getElementById('question').innerText = 'No questions match this filter yet.';
+            document.getElementById('sub-hint').innerText = 'Try "All Regions", "Full Web Random", or adjust your 0x type weights.';
             document.getElementById('mcq-input-area').innerHTML = '';
             return;
         }
 
-        const totalW = pool.reduce((s, q) => s + (weightsMap[q.id] || 1), 0);
+        const totalW = pool.reduce((s, q) => s + getQuestionWeight(q), 0);
         let r = Math.random() * totalW;
         let chosen = pool[0];
         for (const q of pool) {
-            r -= (weightsMap[q.id] || 1);
+            r -= getQuestionWeight(q);
             if (r <= 0) { chosen = q; break; }
         }
 
@@ -1472,7 +1811,7 @@
         ]);
         currentQ = { ...chosen, options };
 
-        document.getElementById('type-indicator').innerText = chosen.chList.join(', ') + ' · ' + chosen.kind.toUpperCase();
+        document.getElementById('type-indicator').innerText = `${chosen.chList.join(', ')} · ${chosen.kind.toUpperCase()} · ${chosen.region.toUpperCase()}`;
         document.getElementById('question').innerText = chosen.prompt;
         document.getElementById('sub-hint').innerText = chosen.hint;
         document.getElementById('mcq-input-area').innerHTML = options.map((o, i) => `
@@ -1864,19 +2203,24 @@
         const learnSel = document.getElementById('learn-chapter-select');
         const testSel = document.getElementById('test-chapter-select');
         const importSel = document.getElementById('import-chapter-select');
+        const wtChSel = document.getElementById('wt-ch-select');
 
         const prevLearn = learnSel.value;
         const prevTest = testSel.value;
         const prevImport = selectImportCode || importSel.value;
+        const prevWtCh = wtChSel.value;
 
         const opts = chapterManifest.map(c => `<option value="${c.code}">${c.title}</option>`).join('');
         learnSel.innerHTML = `<option value="ALL">All Loaded Chapters</option>` + opts;
         testSel.innerHTML = opts;
         importSel.innerHTML = opts;
+        wtChSel.innerHTML = opts;
 
         if (prevLearn && (prevLearn === 'ALL' || chapterManifest.some(c => c.code === prevLearn))) learnSel.value = prevLearn;
         if (prevTest && chapterManifest.some(c => c.code === prevTest)) testSel.value = prevTest;
         if (prevImport && chapterManifest.some(c => c.code === prevImport)) importSel.value = prevImport;
+        if (prevWtCh && chapterManifest.some(c => c.code === prevWtCh)) wtChSel.value = prevWtCh;
+        loadChapterWeightUI();
     }
 
     loadLocalState();
